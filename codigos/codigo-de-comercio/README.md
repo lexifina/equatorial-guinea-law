@@ -1,6 +1,6 @@
-# Código de Comercio español de 1885 (aplicable en Guinea Ecuatorial)
+# Real Decreto de 22 de agosto de 1885 por el que se publica el Código de Comercio
 
-- Source: www.boe.es (copie) (copy: www.boe.es (secondary copy)), <https://www.boe.es/eli/es/rd/1885/08/22/(1)>
-- Date: 1885-08-22 (Date stated in text: '22 de agosto de 1885')
+- Source: Agencia Estatal Boletín Oficial del Estado (España) (copie) (copy: BOE España (texto original aplicable en Guinea Ecuatorial)), <https://www.boe.es/buscar/doc.php?id=BOE-A-1885-6627>
+- Date: 1885-10-16 (Publicado en la Gaceta de Madrid núm. 289, de 16 de octubre de 1885 (en vigor desde el 1 de enero de 1886 según su art. 1.º; aplicable en Guinea Ecuatorial).)
 - Text layer: html
 - Units: full text (no article headings found)
