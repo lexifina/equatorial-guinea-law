@@ -1,6 +1,6 @@
-# Ley Fundamental de Guinea Ecuatorial (1991)
+# Ley Fundamental de Guinea Ecuatorial de 1991 (reforma de 1995)
 
-- Source: Guinea Ecuatorial Press (Gobierno de Guinea Ecuatorial), <https://www.guineaecuatorialpress.com/pdf/Ley_Fundamental_Guinea_Ecuatorial.pdf>
-- Date: 1991-11-16 (Approved by referendum on 16 November 1991.)
-- Text layer: born-digital
-- Units: 134
+- Source: Wikisource (copy) (copy: Wikisource (es.wikisource.org)), <https://es.wikisource.org/wiki/Constituci%C3%B3n_de_Guinea_Ecuatorial_de_1991_(reforma_de_1995)>
+- Date: 1995-01-17 (Ley Constitucional núm. 1/1995 de reforma de la Ley Fundamental, 17 de enero de 1995.)
+- Text layer: html
+- Units: 102
