@@ -1,87 +1,3 @@
-## Agencia Estatal Boletín Oficial del Estado
-
-- Ir a contenido
-
-- Consultar el diario oficial BOE
-
-- Idioma actual: Castellano / es Puede seleccionar otro idioma: es / Castellano ca / Català gl / Galego eu / Euskara va / Valencià en / English fr / Français
-
-Puede seleccionar otro idioma:
-
-- es / Castellano
-
-- ca / Català
-
-- gl / Galego
-
-- eu / Euskara
-
-- va / Valencià
-
-- en / English
-
-- fr / Français
-
-- Buscar
-
-- Mi BOE Desconectado. Pulse para acceder al servicio 'Mi BOE'
-
-- Menú Menú Diarios Oficiales BOE BORME Otros diarios oficiales Información Jurídica Todo el Derecho Biblioteca Jurídica Digital Otros servicios Notificaciones Edictos judiciales Portal de subastas Anunciantes Datos abiertos
-
-- Diarios Oficiales BOE BORME Otros diarios oficiales
-
-Diarios Oficiales
-
-- BOE
-
-- BORME
-
-- Otros diarios oficiales
-
-- Información Jurídica Todo el Derecho Biblioteca Jurídica Digital
-
-Información Jurídica
-
-- Todo el Derecho
-
-- Biblioteca Jurídica Digital
-
-- Otros servicios Notificaciones Edictos judiciales Portal de subastas Anunciantes Datos abiertos
-
-Otros servicios
-
-- Notificaciones
-
-- Edictos judiciales
-
-- Portal de subastas
-
-- Anunciantes
-
-- Datos abiertos
-
-- Inicio
-
-- Buscar
-
-- Documento BOE-A-1885-6627
-
-### Documento BOE-A-1885-6627
-
-#### Real Decreto de 22 de agosto de 1885 por el que se publica el Código de Comercio. Ver texto consolidado
-
-Publicado en: «Gaceta de Madrid» núm. 289, de 16 de octubre de 1885, páginas 169 a 170 (2 págs. ) Departamento: Ministerio de Gracia y Justicia Referencia: BOE-A-1885-6627 Permalink ELI: https://www.boe.es/eli/es/rd/1885/08/22/(1)
-
-- Otros formatos:
-
-- PDF
-
-- Disposición completa PDF
-
-- XML
-
-##### TEXTO ORIGINAL
-
 Teniendo presente lo dispuesto en la Ley sancionada por Mí con esta fecha, que autoriza al Gobierno para publicar como Ley el proyecto de Código de Comercio, y conformándome con el parecer del Consejo de Ministros, vengo en decretar lo siguiente:
 
 Artículo 1.º El Código de Comercio referido se observará como Ley en la Península e islas adyacentes del el 1 de enero de 1886.
@@ -110,7 +26,7 @@ FRANCISCO SILVELA
 
 ###### De los comerciantes y de los actos de comercio
 
-###### Art. 1.
+Art. 1.
 
 Son comerciantes para los efectos de este Código:
 
@@ -118,53 +34,53 @@ Son comerciantes para los efectos de este Código:
 
 2.º Las compañías mercantiles o industriales que se constituyeren con arreglo a este Código.
 
-###### Art. 2.
+Art. 2.
 
 Los actos de comercio, sean o no comerciantes los que los ejecuten, y estén o no especificados en este Código, se regirán por las disposiciones contenidas en él; en su defecto, por los usos del comercio observados generalmente en cada plaza, y, a falta de ambas reglas, por las del Derecho común.
 
 Serán reputados actos de comercio los comprendidos en este Código y cualesquiera otros de naturaleza análoga.
 
-###### Art. 3.
+Art. 3.
 
 Existirá la presunción legal del ejercicio habitual del comercio desde que la persona que se proponga ejercerlo anunciare por circulares, periódicos, carteles, rótulos expuestos al público, o de otro modo cualquiera, un establecimiento que tenga por objeto alguna operación mercantil.
 
-###### Art. 4.
+Art. 4.
 
 Tendrán capacidad legal para el ejercicio habitual del comercio las personas mayores de edad y que tengan la libre disposición de sus bienes.
 
-###### Art. 5.
+Art. 5.
 
 Los menores de dieciocho años y los incapacitados podrán continuar, por medio de sus guardadores, el comercio que hubieran ejercido sus padres o sus causantes. Si los guardadores carecieren de capacidad legal para comerciar, o tuvieran alguna incompatibilidad, estarán obligados a nombrar uno o más factores que reúnan las condiciones legales, quienes les suplirán en el ejercicio del comercio.
 
-###### Art. 6.
+Art. 6.
 
 En caso de ejercicio del comercio por persona casada, quedarán obligados a las resultas del mismo los bienes propios del cónyuge que lo ejerza y los adquiridos con esas resultas, pudiendo enajenar e hipotecar los unos y los otros. Para que los demás bienes comunes queden obligados, será necesario el consentimiento de ambos cónyuges.
 
-###### Art. 7.
+Art. 7.
 
 Se presumirá otorgado el consentimiento a que se refiere el artículo anterior cuando se ejerza el comercio con conocimiento y sin oposición expresa del cónyuge que deba prestarlo.
 
-###### Art. 8.
+Art. 8.
 
 También se presumirá prestado el consentimiento a que se refiere el artículo 6.º cuando al contraer matrimonio se hallare uno de los cónyuges ejerciendo el comercio y lo continuare sin oposición del otro.
 
-###### Art. 9.
+Art. 9.
 
 El consentimiento para obligar los bienes propios del cónyuge del comerciante habrá de ser expreso en cada caso.
 
-###### Art. 10.
+Art. 10.
 
 El cónyuge del comerciante podrá revocar libremente el consentimiento expreso o presunto a que se refieren los artículos anteriores.
 
-###### Art. 11.
+Art. 11.
 
 Los actos de consentimiento, oposición y revocación a que se refieren los artículos 7.º, 9.º y 10 habrán de constar, a los efectos de tercero, en escritura pública inscrita en el Registro Mercantil. Los de revocación no podrán, en ningún caso, perjudicar derechos adquiridos con anterioridad.
 
-###### Art. 12.
+Art. 12.
 
 Lo dispuesto en los artículos anteriores se entiende sin perjuicio de pactos en contrario contenidos en capitulaciones matrimoniales debidamente inscritas en el Registro Mercantil.
 
-###### Art. 13.
+Art. 13.
 
 No podrán ejercer el comercio ni tener cargo ni intervención directa administrativa o económica en compañías mercantiles o industriales:
 
@@ -174,7 +90,7 @@ No podrán ejercer el comercio ni tener cargo ni intervención directa administr
 
 3.º Los que, por Leyes o disposiciones especiales, no puedan comerciar.
 
-###### Art. 14.
+Art. 14.
 
 No podrán ejercer la profesión mercantil por sí ni por otro, ni obtener cargo ni intervención directa administrativa o económica en sociedades mercantiles o industriales, dentro de los límites de los distritos, provincias o pueblos en que desempeñan sus funciones:
 
@@ -192,7 +108,7 @@ Exceptúanse los que administren y recauden por asiento, y sus representantes.
 
 5.º Los que por leyes o disposiciones especiales no puedan comerciar en determinado territorio.
 
-###### Art. 15.
+Art. 15.
 
 Los extranjeros y las compañías constituidas en el extran­jero podrán ejercer el comercio en España; con sujeción a las leyes de su país, en lo que se refiera a su capacidad para contratar, y a las disposiciones de este Código, en todo cuanto concierna a la ­creación de sus establecimientos dentro del territorio español, a sus ope­raciones mercantiles y a la jurisdicción de los Tribunales de la nación.
 
@@ -202,7 +118,7 @@ Lo prescrito en este artículo se entenderá sin perjuicio de lo que en casos pa
 
 ###### Del Registro Mercantil
 
-###### Art. 16.
+Art. 16.
 
 1. El Registro Mercantil tiene por objeto la inscripción de:
 
@@ -222,7 +138,7 @@ Lo prescrito en este artículo se entenderá sin perjuicio de lo que en casos pa
 
 2. Igualmente corresponderá al Registro Mercantil la legalización de los libros de los empresarios, el depósito y la publicidad de los documentos contables y cualesquiera otras funciones que le atribuyan las Leyes.
 
-###### Art. 17.
+Art. 17.
 
 1. El Registro Mercantil se llevará bajo la dependencia del Ministerio de Justicia con el sistema de hoja personal.
 
@@ -232,7 +148,7 @@ Lo prescrito en este artículo se entenderá sin perjuicio de lo que en casos pa
 
 4. El cargo de Registrador Mercantil se proveerá de conformidad con lo dispuesto en el Reglamento del Registro Mercantil.
 
-###### Art. 18.
+Art. 18.
 
 1. La inscripción en el Registro Mercantil se practicará en virtud de documento público. Sólo podrá practicarse en virtud de documento privado en los casos expresamente prevenidos en las Leyes y en el Reglamento del Registro Mercantil.
 
@@ -240,7 +156,7 @@ Lo prescrito en este artículo se entenderá sin perjuicio de lo que en casos pa
 
 3. Practicados los asientos en el Registro Mercantil, se comunicarán sus datos esenciales al Registro Central, en cuyo boletín serán objeto de publicación. De esta publicación se tomará razón en el Registro correspondiente.
 
-###### Art. 19.
+Art. 19.
 
 1. La inscripción en el Registro Mercantil será potestativa para los empresarios individuales, con excepción del naviero.
 
@@ -250,13 +166,13 @@ El empresario individual no inscrito no podrá pedir la inscripción de ningún 
 
 3. El naviero no inscrito responderá con todo su patrimonio de las obligaciones contraídas.
 
-###### Art. 20.
+Art. 20.
 
 1. El contenido del Registro se presume exacto y válido. Los asientos del Registro están bajo la salvaguarda de los Tribunales y producirán sus efectos mientras no se inscriba la declaración judicial de su inexactitud o nulidad.
 
 2. La inscripción no convalida los actos o contratos que sean nulos con arreglo a las Leyes. La declaración de inexactitud o nulidad no perjudicará los derechos de terceros de buena fe, adquiridos conforme a derecho.
 
-###### Art. 21.
+Art. 21.
 
 1. Los actos sujetos a inscripción sólo serán oponibles a terceros de buena fe desde su publicación en el «Boletín Oficial del Registro Mercantil». Quedan a salvo los efectos propios de la inscripción.
 
@@ -268,7 +184,7 @@ Quienes hayan ocasionado la discordancia estarán obligados a resarcir al perjud
 
 4. La buena fe del tercero se presume en tanto no se pruebe que conocía el acto sujeto a inscripción y no inscrito, el acto inscrito y no publicado o la discordancia entre la publicación y la inscripción.
 
-###### Art. 22.
+Art. 22.
 
 1. En la hoja abierta a cada empresario individual se inscribirán los datos identificativos del mismo, así como su nombre comercial y, en su caso, el rótulo de su establecimiento, la sede de éste y de las sucursales, si las tuviere, el objeto de su empresa, la fecha de comienzo de las operaciones, los poderes generales que otorgue, el consentimiento, la oposición y la revocación a que se refieren los artícu­los 6 a 10; las capitulaciones matrimoniales, así como las sentencias firmes en materia de nulidad, de separación y de divorcio, y los demás extremos que establezan las Leyes o el Reglamento.
 
@@ -276,7 +192,7 @@ Quienes hayan ocasionado la discordancia estarán obligados a resarcir al perjud
 
 3. A las sucursales se abrirá, además, hoja propia en el Registro de la provincia en que se hallen establecidas, en la forma y con el contenido y los efectos que reglamentariamente se determinen.
 
-###### Art. 23.
+Art. 23.
 
 1. El Registro Mercantil es público. La publicidad se hará efectiva por certificación del contenido de los asientos expedida por los Registradores o por simple nota informativa o copia de los asientos y de los documentos depositados en el Registro. La certificación será el único medio de acreditar fehacientemente el contenido de los asientos del Registro.
 
@@ -284,7 +200,7 @@ Quienes hayan ocasionado la discordancia estarán obligados a resarcir al perjud
 
 3. El Registro Central no expedirá certificaciones de los datos de su archivo, salvo con relación con las razones y denominaciones de sociedades y demás entidades inscribibles.
 
-###### Art. 24.
+Art. 24.
 
 1. Los empresarios individuales, sociedades y entidades sujetos a inscripción obligatoria harán constar en toda su documentación, correspondencia, notas de pedido y facturas, el domicilio y los datos identificadores de su inscripción en el Registro Mercantil. Las sociedades mercantiles y demás entidades harán constar, además, su forma jurídica y, en su caso, la situación de liquidación en que se encuentren. Si mencionan el capital, deberá hacerse referencia al capital suscrito y al desembolsado.
 
@@ -296,13 +212,13 @@ Quienes hayan ocasionado la discordancia estarán obligados a resarcir al perjud
 
 ###### Sección primera. De los libros de los empresarios
 
-###### Art. 25.
+Art. 25.
 
 1. Todo empresario deberá llevar una contabilidad ordenada, adecuada a la actividad de su empresa que permita un seguimiento cronológico de todas sus operaciones, así como la elaboración periódica de balances e inventarios. Llevará necesariamente, sin perjuicio de lo establecido en las Leyes o disposiciones especiales, un libro de Inventarios y Cuentas anuales y otro Diario.
 
 2. La contabilidad será llevada directamente por los empresarios o por otras personas debidamente autorizadas, sin perjuicio de la responsabilidad de aquéllos. Se presumirá concedida la autorización, salvo prueba en contrario.
 
-###### Art. 26.
+Art. 26.
 
 1. Las sociedades mercantiles llevarán también un libro o libros de actas, en las que constarán, al menos, todos los acuerdos tomados por las Juntas generales y especiales y los demás órganos colegiados de la sociedad, con expresión de los datos relativos a la convocatoria y a la constitución del órgano, un resumen de los asuntos debatidos, las intervenciones de las que se haya solicitado constancia, los acuerdos adoptados y los resultados de las votaciones.
 
@@ -310,7 +226,7 @@ Quienes hayan ocasionado la discordancia estarán obligados a resarcir al perjud
 
 3. Los administradores deberán presentar en el Registro Mercantil, dentro de los ocho días siguientes a la aprobación del acta, testimonio notarial de los acuerdos inscribibles.
 
-###### Art. 27.
+Art. 27.
 
 1. Los empresarios presentarán los libros que obligatoriamente deben llevar en el Registro Mercantil del lugar donde tuvieren su domicilio, para que antes de su utilización, se ponga en el primer folio de cada uno diligencia de los que tuviere el libro y, en todas las hojas de cada libro, el sello del Registro. En los supuestos de cambio de domicilio tendrá pleno valor la legalización efectuada por el Registro de origen.
 
@@ -320,29 +236,29 @@ Quienes hayan ocasionado la discordancia estarán obligados a resarcir al perjud
 
 4. Cada Registro Mercantil llevará un libro de legalizaciones.
 
-###### Art. 28.
+Art. 28.
 
 1. El libro de Inventarios y Cuentas anuales se abrirá con el balance inicial detallado de la empresa. Al menos trimestralmente se transcribirán con sumas y saldos los balances de comprobación. Se transcribirán también el inventario de cierre de ejercicio y las cuentas anuales.
 
 2. El libro Diario registrará día a día todas las operaciones relativas a la actividad de la empresa. Será válida, sin embargo, la anotación conjunta de los totales de las operaciones por períodos no superiores al mes, a condición de que su detalle aparezca en otros libros o registros concordantes, de acuerdo con la naturaleza de la actividad de que se trate.
 
-###### Art. 29.
+Art. 29.
 
 1. Todos los libros y documentos contables deben ser llevados, cualquiera que sea el procedimiento utilizado, con claridad, por orden de fechas, sin espacios en blanco, interpolaciones, tachaduras ni raspaduras. Deberán salvarse a continuación, inmediatamente que se adviertan, los errores u omisiones padecidos en las anotaciones contables. No podrán utilizarse abreviaturas o símbolos cuyo significado no sea preciso con arreglo a la Ley, el Reglamento o la práctica mercantil de general aplicación.
 
 2. Las anotaciones contables deberán ser hechas expresando los valores en pesetas.
 
-###### Art. 30.
+Art. 30.
 
 1. Los empresarios conservarán los libros, correspondencia, documentación y justificantes concernientes a su negocio, debidamente ordenados, durante seis años, a partir del último asiento realizado en los libros, salvo lo que se establezca por disposiciones generales o especiales.
 
 2. El cese del empresario en el ejercicio de sus actividades no le exime del deber a que se refiere el párrafo anterior y si hubiese fallecido recaerá sobre sus herederos. En caso de disolución de sociedades, serán sus liquidadores los obligados a cumplir lo prevenido en dicho párrafo.
 
-###### Art. 31.
+Art. 31.
 
 El valor probatorio de los libros de los empresarios y demás documentos contables será apreciado por los Tribunales conforme a las reglas generales del Derecho.
 
-###### Art. 32.
+Art. 32.
 
 1. La contabilidad de los empresarios es secreta, sin perjuicio de lo que se derive de lo dispuesto en las Leyes.
 
@@ -350,7 +266,7 @@ El valor probatorio de los libros de los empresarios y demás documentos contabl
 
 3. En todo caso, fuera de los casos prefijados en el párrafo anterior, podrá decretarse la exhibición de los libros y documentos de los empresarios a instancia de parte o de oficio, cuando la persona a quien pertenezcan tenga interés o responsabilidad en el asunto en que proceda la exhibición. El reconocimiento se contraerá exclusivamente a los puntos que tengan relación con la cuestión de que se trate.
 
-###### Art. 33.
+Art. 33.
 
 1. El reconocimiento al que se refiere el artículo anterior, ya sea general o particular, se hará en el establecimiento del empresario, en su presencia o en la de la persona que comisione, debiendo adoptarse las medidas oportunas para la debida conservación y custodia de los libros y documentos.
 
@@ -358,7 +274,7 @@ El valor probatorio de los libros de los empresarios y demás documentos contabl
 
 ###### Sección segunda. De las cuentas anuales
 
-###### Art. 34.
+Art. 34.
 
 1. Al cierre del ejercicio, el empresario deberá formular las cuentas anuales de su empresa, que comprenderán el balance, la cuenta de pérdidas y ganancias y la memoria. Estos documentos forman una unidad.
 
@@ -370,7 +286,7 @@ El valor probatorio de los libros de los empresarios y demás documentos contabl
 
 5. Las cuentas anuales deberán ser fomuladas expresando los valores en pesetas.
 
-###### Art. 35.
+Art. 35.
 
 1. El balance comprenderá, con la debida separación, los bienes y derechos que constituyen el activo de la empresa y las obligaciones que forman el pasivo de la misma, especificando los fondos propios. El balance de apertura de un ejercicio debe corresponder con el balance de cierre del ejercicio anterior.
 
@@ -386,11 +302,11 @@ El valor probatorio de los libros de los empresarios y demás documentos contabl
 
 7. A falta de disposición legal específica, la estructura del balance y de la cuenta de pérdidas y ganancias se ajustará a los modelos aprobados reglamentariamente.
 
-###### Art. 36.
+Art. 36.
 
 La estructura del balance y de la cuenta de pérdidas y ganancias no podrán modificarse de un ejercicio a otro. Sin embargo, en casos excepcionales, podrá no aplicarse esta norma, haciéndolo constar en la memoria con la debida justificación.
 
-###### Art. 37.
+Art. 37.
 
 1. Las cuentas anuales deberán ser firmadas:
 
@@ -404,7 +320,7 @@ La estructura del balance y de la cuenta de pérdidas y ganancias no podrán mod
 
 3. En la antefirma se expresará la fecha en que las cuentas se hubieran formulado.
 
-###### Art. 38.
+Art. 38.
 
 1. La valoración de los elementos integrantes de las distintas partidas que figuren en las cuentas anuales deberá realizarse conforme a los principios de contabilidad generalmente aceptados. En particular, se observarán las siguientes reglas:
 
@@ -422,7 +338,7 @@ f) Los elementos del inmovilizado y del circulante se contabilizarán, sin perju
 
 2. En casos excepcionales se admitirá la no aplicación de estos principios. En tales casos, en la memoria deberá señalarse esa falta de aplicación, motivarse suficientemente y explicarse su influencia sobre el patrimonio, la situación financiera y los resultados de la empresa.
 
-###### Art. 39.
+Art. 39.
 
 1. Los elementos del inmovilizado y circulante cuya utilización tenga un límite temporal deberán amortizarse sistemáticamente durante el tiempo de su utilización. No obstante, aun cuando su utilización no esté temporalmente limitada, cuando se prevea que la depreciación de esos bienes sea duradera, se efectuarán las correcciones valorativas necesarias para atribuirles el valor inferior que les corresponda en la fecha de cierre del balance.
 
@@ -436,13 +352,13 @@ f) Los elementos del inmovilizado y del circulante se contabilizarán, sin perju
 
 6. El fondo de comercio únicamente podrá figurar en el activo del balance cuando se haya adquirido a título oneroso.
 
-###### Art. 40.
+Art. 40.
 
 1. Sin perjuicio de lo establecido en otras Leyes que obliguen a someter las cuentas anuales a la auditoría de una persona que tenga la condición legal de auditor de cuentas, y de lo dispuesto en los artículos 32 y 33 de este Código, todo empresario vendrá obligado a someter a auditoría las cuentas anuales de su empresa, cuando así lo acuerde el Juzgado competente, incluso en vía de jurisdicción voluntaria, si acoge la petición fundada de quien acredite un interés legítimo.
 
 2. En este caso, el Juzgado exigirá al peticionario caución adecuada para responder del pago de las costas procesales y de los gastos de la auditoría, que serán a su cargo cuando no resulten vicios o irregularidades esenciales en las cuentas anuales revisadas, a cuyo efecto presentará el auditor en el Juzgado un ejemplar del informe realizado.
 
-###### Art. 41.
+Art. 41.
 
 1. Para la formulación, sometimiento a la auditoría y publicación de sus cuentas anuales, las sociedades anónimas, de responsabilidad limitada y en comandita por acciones se regirán por sus respectivas normas.
 
@@ -450,7 +366,7 @@ f) Los elementos del inmovilizado y del circulante se contabilizarán, sin perju
 
 ###### Sección tercera. Presentación de las cuentas de los grupos de sociedades
 
-###### Art. 42.
+Art. 42.
 
 1. Toda sociedad mercantil estará obligada a formular las cuentas anuales y el informe de gestión consolidados, en la forma prevista en este Código y en la Ley de Régimen Jurídico de las Sociedades Anónimas cuando, siendo socio de otra sociedad, se encuentre con relación a ésta en alguno de los casos siguientes:
 
@@ -474,7 +390,7 @@ d) Haya nombrado exclusivamente con sus votos la mayoría de los miembros del ó
 
 7. Lo dispuesto en la presente Sección será de aplicación a los casos en que voluntariamente cualquier persona física o jurídica dominante formule y publique cuentas consolidadas. Igualmente se aplicarán estas normas, en cuanto sea posible, a los supuestos de formulación y publicación de cuentas consolidadas por cualquier persona física o jurídica distinta de las contempladas en los párrafos 1 y 2 del presente artículo.
 
-###### Art. 43.
+Art. 43.
 
 1. No obstante lo dispuesto en el artículo anterior, las sociedades en él mencionadas no estarán obligadas a efectuar la consolidación, salvo que alguna de ellas haya emitido valores admitidos a negociación en un mercado bursátil, si concurre alguna de las circunstancias siguientes:
 
@@ -500,7 +416,7 @@ d) Aquellas cuyas participaciones se posean exclusivamente al objeto de su cesi�
 
 e) Las que tengan actividades tan diferentes que su inclusión resulte contraria a la obtención de la finalidad propia de las cuentas consolidadas. Este apartado no será aplicable por el solo hecho de que las sociedades incluidas en la consolidación sean parcialmente industriales, parcialmente comerciales y parcialmente dedicadas a la prestación de servicios o de que ejerzan actividades industriales o comerciales o realicen prestaciones de servicios diferentes.
 
-###### Art. 44.
+Art. 44.
 
 1. Las cuentas anuales consolidadas comprenderán el balance, la cuenta de pérdidas y ganancias y la memoria consolidados. Estos documentos forman una unidad. A las cuentas anuales consolidadas se unirá el informe de gestión consolidado.
 
@@ -520,7 +436,7 @@ En casos excepcionales, si la aplicación de una disposición contenida en los a
 
 8. Las cuentas y el informe de gestión consolidados serán firmados por todos los administradores de la sociedad dominante, que responderán de la veracidad de los mismos.
 
-###### Art. 45.
+Art. 45.
 
 1. La estructura de las cuentas consolidadas se regirá por lo dispuesto en la Ley sobre Régimen Jurídico de las Sociedades Anónimas, sin perjuicio de la aplicación de las disposiciones específicas y de las adaptaciones indispensables que proceda realizar teniendo en cuenta las características propias de estas cuentas o de las personas o entidades a que se refiere el artículo 42.7.
 
@@ -528,7 +444,7 @@ En casos excepcionales, si la aplicación de una disposición contenida en los a
 
 3. La cuenta de pérdidas y ganancias consolidada comprenderá, también con la debida separación, los ingresos y los gastos del citado conjunto correspondientes al ejercicio y, por diferencia, el resultado del mismo con expresión, en su caso, de la parte correspondiente a los accionistas o socios externos al grupo, que figurará en una partida específica con denominación adecuada.
 
-###### Art. 46.
+Art. 46.
 
 La consolidación de las cuentas anuales se realizará mediante la aplicación de las siguientes reglas:
 
@@ -556,7 +472,7 @@ b) Cuando corresponda a una plusvalía realizada.
 
 8.ª Deberán eliminarse generalmente los débitos y créditos entre sociedades comprendidas en la consolidación, los ingresos y los gastos relativos a las transacciones entre dichas sociedades y los resultados generados a consecuencia de tales transacciones. Sin perjuicio de las eliminaciones indicadas, deberán ser objeto, en su caso, de los ajustes procedentes las transferencias de resultados entre sociedades incluidas en la consolidación.
 
-###### Art. 47.
+Art. 47.
 
 1. Cuando una sociedad incluida en la consolidación gestione conjuntamente con una o varias sociedades ajenas al grupo otra sociedad, ésta podrá incluirse en las cuentas consolidadas en proporción al porcentaje que de su capital social posea la sociedad incluida en la consolidación.
 
@@ -582,7 +498,7 @@ f) Los beneficios distribuidos por la sociedad asociada a las demás comprendida
 
 5. Podrá prescindirse de la aplicación de lo dispuesto en el presente artículo, cuando las participaciones en el capital de la sociedad asociada no tengan un interés significativo para la imagen fiel que deben expresar las cuentas consolidadas.
 
-###### Art. 48.
+Art. 48.
 
 Además de las menciones prescritas por otras disposiciones de este Código y por la Ley sobre Régimen Jurídico de las Sociedades Anónimas, la memoria consolidada deberá incluir, al menos, las indicaciones siguientes:
 
@@ -616,7 +532,7 @@ Se indicará por separado el número medio de personas empleadas en el curso del
 
 13.ª El importe de los anticipos y créditos concedidos a los miembros de los órganos de administración de la sociedad dominante, por ésta o por una sociedad dominada, con indicación del tipo de interés, sus características esenciales y los importes eventuales devueltos, así como las obligaciones asumidas por cuenta de ellos a título de una garantía cualquiera. Igualmente se indicarán los anticipos y créditos concedidos a los administradores de la sociedad dominante por las sociedades ajenas al grupo a que se refieren los párrafos 1 y 3 del artículo 47. Estas informaciones se darán de forma global por cada categoría.
 
-###### Art. 49.
+Art. 49.
 
 1. El informe de gestión consolidado deberá contener la exposición fiel sobre la evolución de los negocios y la situación del conjunto de las sociedades incluidas en la consolidación.
 
@@ -634,17 +550,17 @@ d) El número y valor nominal o, en su defecto, el valor contable del conjunto d
 
 ###### Disposiciones generales sobre los contratos de comercio
 
-###### Art. 50.
+Art. 50.
 
 Los contratos mercantiles, en todo lo relativo a sus requisitos, modificaciones, excepciones, interpretación y extinción y a la capacidad de los contratantes, se regirán, en todo lo que no se halle expresamente establecido en este Código o en las Leyes especiales, por las reglas generales del Derecho común.
 
-###### Art. 51.
+Art. 51.
 
 Serán válidos y producirán obligación y acción en juicio los contratos mercantiles, cualesquiera que sean la forma y el idioma en que se celebren, la clase a que correspondan y la cantidad que tengan por objeto, con tal que conste su existencia por alguno de los medios que el Derecho civil tenga establecidos. Sin embargo, la declaración de testigos no será por sí sola bastante para probar la existencia de un contrato cuya cuantía exceda de 1.500 pesetas, a no concurrir con alguna otra prueba.
 
 La correspondencia telegráfica sólo producirá obligación entre los contratantes que hayan admitido este medio previamente y en contrato escrito, y siempre que los telegramas reúnan las condiciones o signos convencionales que previamente hayan establecido los contratantes, si así lo hubiesen pactado.
 
-###### Art. 52.
+Art. 52.
 
 Se exceptuarán de lo dispuesto en el artículo que precede:
 
@@ -654,49 +570,49 @@ Se exceptuarán de lo dispuesto en el artículo que precede:
 
 En uno y otro casos, los contratos que no llenen las circunstancias respectivamente requeridas no producirán obligación ni acción en ­juicio.
 
-###### Art. 53.
+Art. 53.
 
 Las convenciones ilícitas no producen obligación ni acción, aunque recaigan sobre operaciones de comercio.
 
-###### Art. 54.
+Art. 54.
 
 Los contratos que se celebren por correspondencia quedarán perfeccionados desde que se conteste aceptando la propuesta o las condiciones con que ésta fuere modificada.
 
-###### Art. 55.
+Art. 55.
 
 Los contratos en que intervenga Agente o Corredor quedarán perfeccionados cuando los contratantes hubieren aceptado su pro­puesta.
 
-###### Art. 56.
+Art. 56.
 
 En el contrato mercantil en que se fijare pena de indemnización contra el que no lo cumpliere, la parte perjudicada podrá exigir el cumplimiento del contrato por los medios de derecho o la pena prescrita; pero utilizando una de estas dos acciones quedará extinguida la otra, a no mediar pacto en contrario.
 
-###### Art. 57.
+Art. 57.
 
 Los contratos de comercio se ejecutarán y cumplirán de buena fe, según los términos en que fueren hechos y redactados, sin tergiversar con interpretaciones arbitrarias el sentido recto, propio y usual de las palabras dichas o escritas, ni restringir los efectos que naturalmente se deriven del modo con que los contratantes hubieren explicado su voluntad y contraído sus obligaciones.
 
-###### Art. 58.
+Art. 58.
 
 Si apareciere divergencia entre los ejemplares de un contrato que presenten los contratantes, y en su celebración hubiere intervenido Agente o Corredor, se estará a lo que resulte de los libros de éstos, siempre que se encuentren arreglados a derecho.
 
-###### Art. 59.
+Art. 59.
 
 Si se originaren dudas que no puedan resolverse con arreglo a lo establecido en el artículo 2.º de este Código, se decidirá la cuestión a favor del deudor.
 
-###### Art. 60.
+Art. 60.
 
 En todos los cómputos de días, meses y años, se entenderán: el día, de veinticuatro horas; los meses, según están designados en el calendario gregoriano, y el año, de trescientos sesenta y cinco días.
 
 Exceptúanse las letras de cambio, los pagarés y los cheques, así como los préstamos respecto a los cuales se estará a lo que especialmente para ellos establecen la Ley Cambiaria y del Cheque y este Código respectivamente.
 
-###### Art. 61.
+Art. 61.
 
 No se reconocerán términos de gracia, cortesía u otros, que bajo cualquier denominación, difieran el cumplimiento de las obligaciones mercantiles, sino los que las partes hubieren prefijado en el contrato, o se apoyaren en una disposición terminante de Derecho.
 
-###### Art. 62.
+Art. 62.
 
 Las obligaciones que no tuvieren término prefijado por las partes o por las disposiciones de este Código, serán exigibles a los diez días después de contraídas, si sólo produjeren acción ordinaria, y al día inmediato, si llevaren aparejada ejecución.
 
-###### Art. 63.
+Art. 63.
 
 Los efectos de la morosidad en el cumplimiento de las obligaciones mercantiles comenzarán:
 
@@ -718,27 +634,27 @@ Los efectos de la morosidad en el cumplimiento de las obligaciones mercantiles c
 
 ###### Sección tercera. De los demás lugares públicos de contratación. De las ferias, mercados y tiendas
 
-###### Art. 81.
+Art. 81.
 
 Tanto el Gobierno como las sociedades mercantiles que estuvieren dentro de las condiciones que señala el artículo 65 de este Código podrán establecer lonjas o casas de contratación.
 
-###### Art. 82.
+Art. 82.
 
 La autoridad competente anunciará el sitio y la época en que habrán de celebrarse las ferias y las condiciones de policía que deberán observarse en ellas.
 
-###### Art. 83.
+Art. 83.
 
 Los contratos de compraventa celebrados en feria podrán ser al contado o a plazos; los primeros habrán de cumplirse en el mismo día de su celebración, o, a lo más, en las veinticuatro horas siguientes.
 
 Pasadas éstas sin que ninguno de los contratantes haya reclamado su cumplimiento, se considerarán nulos, y los gajes, señal o arras que mediaren quedarán a favor del que los hubiere recibido.
 
-###### Art. 84.
+Art. 84.
 
 Las cuestiones que se susciten en las ferias sobre contratos celebrados en ellas, se decidirán en juicio verbal por el Juez municipal del pueblo en que se verifique la feria, con arreglo a las prescripciones de este Código, siempre que el valor de la cosa litigiosa no exceda de 1.500 pesetas.
 
 Si hubiere más de un Juez municipal, será competente el que eligiere el demandante.
 
-###### Art. 85.
+Art. 85.
 
 La compra de mercaderías en almacenes o tiendas abiertas al público causará prescripción de derecho a favor del comprador, respecto de las mercaderías adquiridas, quedando a salvo, en su caso, los derechos del propietario de los objetos vendidos para ejercitar las acciones civiles o criminales que puedan corresponderle contra el que los vendiere indebidamente.
 
@@ -748,11 +664,11 @@ Para los efectos de esta prescripción, se reputarán almacenes o tiendas abiert
 
 2.º Los que establezcan los comerciantes no inscritos, siempre que los almacenes o tiendas permanezcan abiertas al público por espacio de ocho días consecutivos, o se hayan anunciado, por medio de rótulos, muestras o títulos, en el local mismo, o por avisos repartidos al público o insertos en los diarios de la localidad.
 
-###### Art. 86.
+Art. 86.
 
 La moneda en que se verifique el pago de las mercaderías compradas al contado en las tiendas de establecimientos públicos no será reivindicable.
 
-###### Art. 87.
+Art. 87.
 
 Las compras y ventas verificadas en establecimiento se presumirán siempre hechas al contado, salvo la prueba en contrario.
 
@@ -762,7 +678,7 @@ Las compras y ventas verificadas en establecimiento se presumirán siempre hecha
 
 ###### Sección primera. Disposiciones comunes a los Agentes mediadores del comercio
 
-###### Art. 88.
+Art. 88.
 
 Estarán sujetos a las Leyes mercantiles como Agentes mediadores del comercio:
 
@@ -772,25 +688,25 @@ Los Corredores de Comercio.
 
 Los Corredores Intérpretes de Buques.
 
-###### Art. 89.
+Art. 89.
 
 Podrán prestar los servicios de Agentes de Bolsa y Corredores, cualquiera que sea su clase, los españoles y los extranjeros; pero sólo tendrán fe pública los Agentes y los Corredores colegiados.
 
 Los modos de probar la existencia y circunstancias de los actos o contratos en que intervengan Agentes que no sean colegiados, serán los establecidos por el Derecho Mercantil o común para justificar las obligaciones.
 
-###### Art. 90.
+Art. 90.
 
 En cada plaza de comercio se podrá establecer un Colegio de Agentes de Bolsa, otro de Corredores de Comercio, y en las plazas marítimas, uno de Corredores Intérpretes de Buques.
 
-###### Art. 91.
+Art. 91.
 
 Los Colegios de que trata el artículo anterior se compondrán de los individuos que hayan obtenido el título correspondiente, por reunir las condiciones exigidas en este Código.
 
-###### Art. 92.
+Art. 92.
 
 Al frente de cada Colegio habrá una Junta Sindical elegida por los colegiados.
 
-###### Art. 93.
+Art. 93.
 
 Los Agentes colegiados tendrán el carácter de Notarios en cuanto se refiera a la contratación de efectos públicos, valores industriales y mercantiles, mercaderías y demás actos de comercio comprendidos en su oficio, en la plaza respectiva.
 
@@ -798,7 +714,7 @@ Llevarán un libro-registro con arreglo a lo que determina el artículo 27, asen
 
 Los libros y pólizas de los Agentes colegiados harán fe en juicio.
 
-###### Art. 94.
+Art. 94.
 
 Para ingresar en cualquiera de los Colegios de Agentes a que se refiere el artículo 90, será necesario:
 
@@ -814,7 +730,7 @@ Para ingresar en cualquiera de los Colegios de Agentes a que se refiere el artí
 
 6.º Obtener del Ministerio de Fomento el título correspondiente, oída la Junta Sindical del Colegio respectivo.
 
-###### Art. 95.
+Art. 95.
 
 Será obligación de los Agentes colegiados:
 
@@ -828,7 +744,7 @@ Cuando éstos no tuvieran la libre administración de sus bienes, no podrán los
 
 4.º Expedir, a costa de los interesados que la pidieren, certificación de los asientos respectivos de sus contratos.
 
-###### Art. 96.
+Art. 96.
 
 No podrán los Agentes colegiados:
 
@@ -844,13 +760,13 @@ No podrán los Agentes colegiados:
 
 6.º Desempeñar los cargos de cajeros, tenedores de libros o dependientes de cualquier comerciante o establecimiento mercantil.
 
-###### Art. 97.
+Art. 97.
 
 Los que contravinieren a las disposiciones del artículo anterior serán privados de su oficio por el Gobierno, previa audiencia de la Junta sindical y del interesado, el cual podrá reclamar contra esta resolución por la vía contencioso-administrativa.
 
 Serán, además, responsables civilmente del daño que se siguiere por faltar a las obligaciones de su cargo.
 
-###### Art. 98.
+Art. 98.
 
 La fianza de los Agentes de Bolsa, de los Corredores de Comercio y de los Corredores Intérpretes de Buques estará especialmente afecta a las resultas de las operaciones de su oficio, teniendo los perjudicados una acción real preferente contra la misma, sin perjuicio de las demás que procedan en Derecho.
 
@@ -860,7 +776,7 @@ Sólo estará sujeta la fianza a responsabilidades ajenas al cargo, cuando las d
 
 Si la fianza se desmembrare por las responsabilidades a que está afecta, o se disminuyere por cualquier causa su valor efectivo, deberá reponerse por el Agente en el término de veinte días.
 
-###### Art. 99.
+Art. 99.
 
 En los casos de inhabilitación, incapacidad o suspensión de oficio de los Agentes de Bolsa, Corredores de Comercio y Corredores Intérpretes de Buques, los libros que con arreglo a este Código deben llevar se depositarán en el Registro Mercantil.
 
@@ -870,7 +786,7 @@ En los casos de inhabilitación, incapacidad o suspensión de oficio de los Agen
 
 ###### Sección tercera. De los Corredores colegiados de Comercio
 
-###### Art. 106.
+Art. 106.
 
 Además de las obligaciones comunes a todos los Agentes mediadores del comercio, que enumera el artículo 95, los Corredores colegiados de Comercio estarán obligados:
 
@@ -882,7 +798,7 @@ Además de las obligaciones comunes a todos los Agentes mediadores del comercio,
 
 4.º A recoger del tomador y entregar al cedente el importe de las letras o valores endosables negociados.
 
-###### Art. 107.
+Art. 107.
 
 Los Corredores colegiados anotarán en sus libros, y en asientos separados, todas las operaciones en que hubieren intervenido, expresando los nombres y el domicilio de los contratantes, la materia y las condiciones de los contratos.
 
@@ -892,29 +808,29 @@ En las negociaciones de letras anotarán las fechas, puntos de ­expedición y d
 
 En los seguros con referencia a la póliza se expresarán, además del número y fecha de la misma, los nombres del asegurador y del asegurado, objeto del seguro, su valor según los contratantes, la prima convenida y, en su caso, el lugar de carga y descarga, y precisa y exacta designación del buque o del medio en que haya de efectuarse el transporte.
 
-###### Art. 108.
+Art. 108.
 
 Dentro del día en que se verifique el contrato entregarán los Corredores colegiados, a cada uno de los contratantes, una minuta firmada, comprensiva de cuanto éstos hubieren convenido.
 
-###### Art. 109.
+Art. 109.
 
 En los casos en que por conveniencia de las partes se extienda un contrato escrito, el Corredor certificará al pie de los duplicados y conservará el original.
 
-###### Art. 110.
+Art. 110.
 
 Los Corredores colegiados podrán, en concurrencia con los Corredores Intérpretes de Buques, desempeñar las funciones propias de estos últimos, sometiéndose a las prescripciones de la sección siguiente de este título.
 
-###### Art. 111.
+Art. 111.
 
 El Colegio de Corredores, donde no lo hubiere de Agentes, extenderá cada día de negociación una nota de los cambios corrientes y de los precios de las mercaderías; a cuyo efecto, dos individuos de la Junta sindical asistirán a las reuniones de la Bolsa, debiendo remitir una copia autorizada de dicha nota al Registro Mercantil.
 
 ###### Sección cuarta. De los Corredores colegiados Intérpretes de Buques
 
-###### Art. 112.
+Art. 112.
 
 Para ejercer el cargo de Corredor Intérprete de Buques, además de reunir las circunstancias que se exigen a los Agentes mediadores en el artículo 94, será necesario acreditar, bien por examen o bien por certificado de establecimiento público, el conocimiento de dos lenguas vivas extranjeras.
 
-###### Art. 113.
+Art. 113.
 
 Las obligaciones de los Corredores Intérpretes de Buques serán:
 
@@ -926,7 +842,7 @@ Las obligaciones de los Corredores Intérpretes de Buques serán:
 
 4.º Representar a los mismos en juicio cuando no comparezcan ellos, el naviero o el consignatario del buque.
 
-###### Art. 114.
+Art. 114.
 
 Será, asimismo, obligación de los Corredores Intérpretes de Buques llevar:
 
@@ -936,7 +852,7 @@ Será, asimismo, obligación de los Corredores Intérpretes de Buques llevar:
 
 3.º Un libro diario de los contratos de fletamento en que hubieren intervenido, expresando en cada asiento el nombre del buque, su pabellón, matrícula y porte; los del capitán y del fletador; precio y destino del flete; moneda en que haya de pagarse; anticipos sobre el mismo, si los hubiere; los efectos en que consista el cargamento; condiciones pactadas entre el fletador y el capitán sobre estadías, y el plazo prefijado para comenzar y concluir la carga.
 
-###### Art. 115.
+Art. 115.
 
 El Corredor Intérprete de Buques conservará un ejemplar del contrato o contratos que hayan mediado entre el capitán y el fletador.
 
@@ -950,23 +866,23 @@ El Corredor Intérprete de Buques conservará un ejemplar del contrato o contrat
 
 ###### Sección primera. De la constitución de las compañías y de sus clases
 
-###### Art. 116.
+Art. 116.
 
 El contrato de compañía, por el cual dos o más personas se obligan a poner en fondo común bienes, industria o alguna de estas cosas, para obtener lucro, será mercantil, cualquiera que fuese su clase, siempre que se haya constituido con arreglo a las disposiciones de este Código.
 
 Una vez constituida la compañía mercantil, tendrá personalidad jurídica en todos sus actos y contratos.
 
-###### Art. 117.
+Art. 117.
 
 El contrato de compañía mercantil celebrado con los requisitos esenciales del Derecho será válido y obligatorio entre los que lo celebren, cualesquiera que sean la forma, condiciones y combinaciones lícitas y honestas con que lo constituyan, siempre que no estén expresamente prohibidas en este Código.
 
 Será libre la creación de Bancos territoriales, agrícolas y de emisión y descuento; de sociedades de crédito, de préstamos hipotecarios, concesionarias de obras públicas, fabriles, de almacenes generales de depósito, de minas, de formación de capitales y rentas vitalicias, de seguros y demás asociaciones que tuvieren por objeto cualquiera empresa industrial o de comercio.
 
-###### Art. 118.
+Art. 118.
 
 Serán igualmente válidos y eficaces los contratos entre las compañías mercantiles y cualesquiera personas capaces de obligarse, siempre que fueren lícitos y honestos y aparecieren cumplidos los requisitos que expresa el artículo siguiente.
 
-###### Art. 119.
+Art. 119.
 
 Toda compañía de comercio, antes de dar principio a sus operaciones, deberá hacer constar su constitución, pactos y condiciones, en escritura pública que se presentará para su inscripción en el Registro Mercantil, conforme a lo dispuesto en el artículo 17.
 
@@ -974,15 +890,15 @@ A las mismas formalidades quedarán sujetas, con arreglo a lo dispuesto en el ar
 
 Los socios no podrán hacer pactos reservados, sino que todos deberán constar en la escritura social.
 
-###### Art. 120.
+Art. 120.
 
 Los encargados de la gestión social que contravinieren a lo dispuesto en el artículo anterior serán solidariamente responsables para con las personas extrañas a la compañía con quienes hubieren contratado en nombre de la misma.
 
-###### Art. 121.
+Art. 121.
 
 Las compañías mercantiles se regirán por las cláusulas y condiciones de sus contratos y, en cuanto en ellas no esté determinado y prescrito, por las disposiciones de este Código.
 
-###### Art. 122.
+Art. 122.
 
 Por regla general, las sociedades mercantiles se constituirán adoptando algunas de las formas siguientes:
 
@@ -994,7 +910,7 @@ Por regla general, las sociedades mercantiles se constituirán adoptando algunas
 
 4. La de responsabilidad limitada.
 
-###### Art. 123.
+Art. 123.
 
 Por la índole de sus operaciones podrán ser las compañías mercantiles:
 
@@ -1014,13 +930,13 @@ De almacenes generales de depósito.
 
 Y de otras especies, siempre que sus pactos sean lícitos y su fin la industria o el comercio.
 
-###### Art. 124.
+Art. 124.
 
 Las compañías mutuas de seguros contra incendios, de combinaciones tontinas sobre la vida para auxilios a la vejez, y de cualquiera otra clase, y las cooperativas de producción, de crédito o de consumo, sólo se considerarán mercantiles y quedarán sujetas a las disposiciones de este Código cuando se dedicaren a actos de comercio extraños a la mutualidad o se convirtieren en sociedades a prima fija.
 
 ###### Sección segunda. De las compañías colectivas
 
-###### Art. 125.
+Art. 125.
 
 La escritura social de la compañía colectiva deberá expresar:
 
@@ -1038,7 +954,7 @@ Las cantidades que, en su caso, se asignen a cada socio gestor anualmente para s
 
 Se podrán también consignar en la escritura todos los demás pactos lícitos y condiciones especiales que los socios quieran establecer.
 
-###### Art. 126.
+Art. 126.
 
 La compañía colectiva habrá de girar bajo el nombre de todos sus socios, de algunos de ellos o de uno solo, debiéndose añadir, en estos dos últimos casos, al nombre o nombres que se expresen, las palabras «y Compañía».
 
@@ -1046,99 +962,99 @@ Este nombre colectivo constituirá la razón o firma social, en la que no podrá
 
 Los que, no perteneciendo a la compañía, incluyan su nombre en la razón social, quedarán sujetos a responsabilidad solidaria, sin perjuicio de la penal, si a ella hubiere lugar.
 
-###### Art. 127.
+Art. 127.
 
 Todos los socios que formen la compañía colectiva, sean o no gestores de la misma, estarán obligados personal y solidariamente, con todos sus bienes, a las resultas de las operaciones que se hagan a nombre y por cuenta de la compañía, bajo la firma de ésta y por persona autorizada para usarla.
 
-###### Art. 128.
+Art. 128.
 
 Los socios no autorizados debidamente para usar de la firma social no obligarán con sus actos y contratos a la compañía, aunque los ejecuten a nombre de ésta y bajo su firma.
 
 La responsabilidad de tales actos en el orden civil o penal recaerá exclusivamente sobre sus autores.
 
-###### Art. 129.
+Art. 129.
 
 Si la administración de las compañías colectivas no se hubiere limitado por un acto especial a alguno de los socios, todos tendrán la facultad de concurrir a la dirección y manejo de los negocios comunes, y los socios presentes se pondrán de acuerdo para todo contrato u obligación que interese a la sociedad.
 
-###### Art. 130.
+Art. 130.
 
 Contra la voluntad de uno de los socios administradores que expresamente la manifieste, no deberá contraerse ninguna obligación nueva, pero si, no obstante, llegare a contraerse, no se anulará por esta razón y surtirá sus efectos, sin perjuicio de que el socio o socios que la contrajeren respondan a la masa social del quebranto que ocasionaren.
 
-###### Art. 131.
+Art. 131.
 
 Habiendo socios especialmente encargados de la administración, los demás no podrán contrariar ni entorpecer las gestiones de aquéllos ni impedir sus efectos.
 
-###### Art. 132.
+Art. 132.
 
 Cuando la facultad privativa de administrar y de usar de la firma de la compañía haya sido conferida en condición expresa del contrato social, no se podrá privar de ella al que la obtuvo; pero si éste usare mal de dicha facultad y de su gestión resultare perjuicio manifiesto a la masa común, podrán los demás socios nombrar de entre ellos un coadministrador que intervenga en todas las operaciones o promover la rescisión del contrato ante el Juez o Tribunal competente, que deberá declararla, si se probare aquel perjuicio.
 
-###### Art. 133.
+Art. 133.
 
 En las compañías colectivas, todos los socios, administren o no, tendrán derecho a examinar el estado de la administración y de la contabilidad y hacer, con arreglo a los pactos consignados en la escritura de la sociedad o las disposiciones generales del Derecho, las reclamaciones que creyeren convenientes al interés común.
 
-###### Art. 134.
+Art. 134.
 
 Las negociaciones hechas por los socios en nombre propio y con sus fondos particulares no se comunicarán a la compañía ni la constituirán en responsabilidad alguna, siendo de la clase de aquellas que los socios puedan hacer lícitamente por su cuenta y riesgo.
 
-###### Art. 135.
+Art. 135.
 
 No podrán los socios aplicar los fondos de la compañía ni usar de la firma social para negocios por cuenta propia; y en el caso de hacerlo, perderán en beneficio de la compañía la parte de ganancias que, en la operación u operaciones hechas de este modo, les pueda corresponder, y podrá haber lugar a la rescisión del contrato social en cuanto a ellos, sin perjuicio del reintegro de los fondos de que hubieren hecho uso, y de indemnizar, además, a la sociedad de todos los daños y perjuicios que se le hubieren seguido.
 
-###### Art. 136.
+Art. 136.
 
 En las sociedades colectivas que no tengan género de comercio determinado, no podrán sus individuos hacer operaciones por cuenta propia sin que preceda consentimiento de la sociedad, la cual no podrá negarlo sin acreditar que de ello le resulta un perjuicio efectivo y manifiesto.
 
 Los socios que contravengan a esta disposición aportarán al acervo común el beneficio que les resulte de estas operaciones y sufrirán individualmente las pérdidas, si las hubiere.
 
-###### Art. 137.
+Art. 137.
 
 Si la compañía hubiere determinado en su contrato de constitución el género de comercio en que haya de ocuparse, los socios podrán hacer lícitamente por su cuenta toda operación mercantil que les acomode, con tal que no pertenezca a la especie de negocios a que se dedique la compañía de que fueren socios, a no existir pacto especial en contrario.
 
-###### Art. 138.
+Art. 138.
 
 El socio industrial no podrá ocuparse en negociaciones de especie alguna, salvo si la compañía se lo permitiere expresamente; y en caso de verificarlo, quedará al arbitrio de los socios capitalistas excluirlo de la compañía, privándole de los beneficios que le correspondan en ella, o aprovecharse de los que hubiere obtenido contraviniendo a esta disposición.
 
-###### Art. 139.
+Art. 139.
 
 En las compañías colectivas o en comandita ningún socio podrá separar o distraer del acervo común más cantidad que la designada a cada uno para sus gastos particulares; y si lo hiciere, podrá ser compelido a su reintegro como si no hubiese completado la porción del capital que se obligó a poner en la sociedad.
 
-###### Art. 140.
+Art. 140.
 
 No habiéndose determinado en el contrato de compañía la parte correspondiente a cada socio en las ganancias, se dividirán éstas a prorrata de la porción de interés que cada cual tuviere en la compañía, figurando en la distribución los socios industriales, si los hubiere, en la clase del socio capitalista de menor participación.
 
-###### Art. 141.
+Art. 141.
 
 Las pérdidas se imputarán en la misma proporción entre los socios capitalistas, sin comprender a los industriales, a menos que por pacto expreso se hubieren éstos constituido partícipes en ellas.
 
-###### Art. 142.
+Art. 142.
 
 La compañía deberá abonar a los socios los gastos que hicieren, e indemnizarles de los perjuicios que experimentaren, con ocasión inmediata y directa de los negocios que aquélla pusiere a su cargo; pero no estará obligada a la indemnización de los daños que los socios experimenten, por culpa suya, caso fortuito ni otra causa independiente de los negocios, mientras se hubieren ocupado en desempeñarlos.
 
-###### Art. 143.
+Art. 143.
 
 Ningún socio podrá transmitir a otra persona el interés que tenga en la compañía, ni sustituirla en su lugar para que desempeñe los oficios que a él le tocaren en la administración social, sin que preceda el consentimiento de los socios.
 
-###### Art. 144.
+Art. 144.
 
 El daño que sobreviene a los intereses de la compañía por malicia, abuso de facultades o negligencia grave de uno de los socios, constituirá a su causante en la obligación de indemnizarlo, si los demás socios lo exigieren, con tal que no pueda inducirse de acto alguno la aprobación o la ratificación expresa o virtual del hecho en que se funde la reclamación.
 
 ###### Sección tercera. De las compañías en comandita
 
-###### Art. 145.
+Art. 145.
 
 En la escritura social de la compañía en comandita constarán las mismas circunstancias que en la colectiva.
 
-###### Art. 146.
+Art. 146.
 
 La compañía en comandita girará bajo el nombre de todos los socios colectivos, de algunos de ellos o de uno solo, debiendo añadirse, en estos dos últimos casos, al nombre o nombres que se expresen, la palabra «y Compañía», y en todos, las de «Sociedad en comandita».
 
-###### Art. 147.
+Art. 147.
 
 Este nombre colectivo constituirá la razón social, en la que nunca podrán incluirse los nombres de los socios comanditarios.
 
 Si algún comanditario incluyese su nombre o consintiese su inclusión en la razón, quedará sujeto, respecto a las personas extrañas a la compañía, a las mismas responsabilidades que los gestores, sin adquirir más derechos que los correspondientes a su calidad de comanditario.
 
-###### Art. 148.
+Art. 148.
 
 Todos los socios colectivos, sean o no gestores de la compañía en comandita, quedarán obligados personal y solidariamente a las resultas de las operaciones de ésta, en los propios términos y con igual extensión que los de la colectiva, según dispone el artículo 127.
 
@@ -1148,11 +1064,11 @@ La responsabilidad de los socios comanditarios por las obligaciones y pérdidas 
 
 Los socios comanditarios no podrán hacer acto alguno de administración de los intereses de la compañía, ni aun en calidad de apoderados de los socios gestores.
 
-###### Art. 149.
+Art. 149.
 
 Será aplicable a los socios de las compañías en comandita lo dispuesto en el artículo 144.
 
-###### Art. 150.
+Art. 150.
 
 Los socios comanditarios no podrán examinar el estado y situación de la administración social sino en las épocas y bajo las penas que se hallen prescritas en el contrato de constitución o sus adicionales.
 
@@ -1160,23 +1076,23 @@ Si el contrato no contuviese tal prescripción, se comunicará necesariamente a 
 
 ###### Sección cuarta. De las sociedades en comandita por acciones
 
-###### Art. 151.
+Art. 151.
 
 La sociedad en comandita por acciones tendrá el capital dividido en acciones, que se formará por las aportaciones de todos los socios, uno de los cuales, al menos, responderá personalmente de las deudas sociales como socio colectivo en los términos previstos por los artículos 127 y 137.
 
-###### Art. 152.
+Art. 152.
 
 Se aplicará a la sociedad en comandita por acciones la Ley de Sociedades Anónimas, salvo en lo que resulte incompatible con las disposiciones de esta Sección.
 
-###### Art. 153.
+Art. 153.
 
 Podrá utilizarse una razón social, con el nombre de todos los socios colectivos, de alguno de ellos o de uno solo, o bien, una denominación objetiva, con la necesaria indicación de «Sociedad en comandita por acciones» o su abreviatura «S. Com. por A.».
 
-###### Art. 154.
+Art. 154.
 
 En los estatutos sociales figurará el nombre de los socios colectivos.
 
-###### Art. 155.
+Art. 155.
 
 1. La administración de la sociedad ha de estar necesariamente a cargo de los socios colectivos, quienes tendrán las facultades, los derechos y deberes de los administradores en la sociedad anónima. El nuevo administrador asumirá la condición de socio colectivo desde el momento en que acepte el nombramiento.
 
@@ -1184,7 +1100,7 @@ En los estatutos sociales figurará el nombre de los socios colectivos.
 
 3. El cese del socio colectivo como administrador pone fin a su responsabilidad ilimitada con relación a las deudas sociales que se contraigan con posterioridad a la publicación de su inscripción en el Registro Mercantil.
 
-###### Art. 156.
+Art. 156.
 
 1. La modificación de estatutos se efectuará mediante acuerdo de la Junta general, que se adoptará con arreglo a lo prevenido por la Ley de Sociedades Anónimas.
 
@@ -1192,7 +1108,7 @@ En los estatutos sociales figurará el nombre de los socios colectivos.
 
 3. En los acuerdos que tengan por objeto la separación de un administrador el socio afectado deberá abstenerse de participar en la votación.
 
-###### Art. 157.
+Art. 157.
 
 Con independencia de las causas de disolución previstas en la Ley de Sociedades Anónimas, la sociedad se disolverá por fallecimiento, cese, incapacidad o quiebra de todos los socios colectivos, salvo que en el plazo de seis meses y mediante modificación de los estatutos, se incorpore algún socio colectivo o se acuerde la transformación de la sociedad en otro tipo social.
 
@@ -1200,31 +1116,31 @@ Con independencia de las causas de disolución previstas en la Ley de Sociedades
 
 ###### Sección quinta. De las acciones
 
-###### Art. 169.
+Art. 169.
 
 No estarán sujetos a represalias en caso de guerra los fondos que de la pertenencia de los extranjeros existieren en las sociedades anónimas.
 
 ###### Sección sexta. Derechos y obligaciones de los socios
 
-###### Art. 170.
+Art. 170.
 
 Si dentro del plazo convenido algún socio no aportare a la masa común la porción del capital a que se hubiere obligado, la compañía podrá optar entre proceder ejecutivamente contra sus bienes para hacer efectiva la porción del capital que hubiere dejado de entregar o rescindir el contrato en cuanto al socio remiso, reteniendo las cantidades que le correspondan en la masa social.
 
-###### Art. 171.
+Art. 171.
 
 El socio que por cualquier causa retarde la entrega total de su capital, transcurrido el término prefijado en el contrato de sociedad, o en el caso de no haberse prefijado, desde que se establezca la caja, abonará a la masa común el interés legal del dinero que no hubiere entregado a su debido tiempo y el importe de los daños y perjuicios que hubiere ocasionado con su morosidad.
 
-###### Art. 172.
+Art. 172.
 
 Cuando el capital o la parte de él que un socio haya de aportar consista en efectos, se hará su valuación en la forma prevenida en el contrato de sociedad, y a falta de pacto especial sobre ello, se hará por peritos elegidos por ambas partes y según los precios de la plaza, corriendo sus aumentos o disminuciones ulteriores por cuenta de la compañía.
 
 En caso de divergencia entre los peritos, se designará un tercero, a la suerte, entre los de su clase que figuren como mayores contribuyentes en la localidad para que dirima la discordia.
 
-###### Art. 173.
+Art. 173.
 
 Los gerentes o administradores de las compañías mercantiles no podrán negar a los socios el examen de todos los documentos comprobantes de los balances que se formen para manifestar el estado de la administración social, salvo lo prescrito en los artículos 150 y 158.
 
-###### Art. 174.
+Art. 174.
 
 Los acreedores de un socio no tendrán, respecto a la compañía, ni aun en el caso de quiebra del mismo, otro derecho que el de embargar y percibir lo que por beneficios o liquidación pudiera corresponder al socio deudor.
 
@@ -1232,7 +1148,7 @@ Lo dispuesto al final del párrafo anterior no será aplicable a las compañías
 
 ###### Sección séptima. De las reglas especiales de las compañías de crédito
 
-###### Art. 175.
+Art. 175.
 
 Corresponderán principalmente a la índole de estas compañías las operaciones siguientes:
 
@@ -1256,7 +1172,7 @@ Corresponderán principalmente a la índole de estas compañías las operaciones
 
 10.ª Girar y descontar letras u otros documentos de cambio.
 
-###### Art. 176.
+Art. 176.
 
 Las compañías de crédito podrán emitir obligaciones por una cantidad igual a la que hayan empleado y exista representada por valores en cartera, sometiéndose a lo prescrito en el título sobre Registro Mercantil.
 
@@ -1264,43 +1180,43 @@ Estas obligaciones serán nominativas o al portador y a plazo fijo, que no baje,
 
 ###### Sección octava. Bancos de emisión y descuento
 
-###### Art. 177.
+Art. 177.
 
 Corresponderán principalmente a la índole de estas compañías las operaciones siguientes:
 
 Descuentos, depósitos, cuentas corrientes, cobranzas, préstamos, giros y los contratos con el Gobierno o corporaciones públicas.
 
-###### Art. 178.
+Art. 178.
 
 Los bancos no podrán hacer operaciones a más de noventa días.
 
 Tampoco podrán descontar letras, pagarés u otros valores de comercio sin la garantía de dos firmas de responsabilidad.
 
-###### Art. 179.
+Art. 179.
 
 Los bancos podrán emitir billetes al portador, pero su admisión en las transacciones no será forzosa. Esta libertad de emitir billetes al portador continuará, sin embargo, en suspenso mientras subsista el privilegio de que actualmente disfruta por Leyes especiales el Banco Nacional de España.
 
-###### Art. 180.
+Art. 180.
 
 Los bancos conservarán en metálico en sus cajas la cuarta parte, cuando menos, del importe de los depósitos y cuentas corrientes a metálico y de los billetes en circulación.
 
-###### Art. 181.
+Art. 181.
 
 Los bancos tendrán la obligación de cambiar a metálico sus billetes en el acto mismo de su presentación por el portador.
 
 La falta de cumplimiento de esta obligación producirá acción ejecutiva a favor del portador, previo un requerimiento al pago, por medio de Notario.
 
-###### Art. 182.
+Art. 182.
 
 El importe de los billetes en circulación, unido a la suma representada por los depósitos y las cuentas corrientes, no podrá exceder, en ningún caso, del importe de la reserva metálica y de los valores en cartera realizables en el plazo máximo de noventa días.
 
-###### Art. 183.
+Art. 183.
 
 Los bancos de emisión y descuento publicarán, mensualmente al menos, y bajo la responsabilidad de sus administradores, en la Gaceta y «Boletín Oficial» de la provincia, el estado de su situación.
 
 ###### Sección novena. Compañías de ferrocarriles y demás obras públicas
 
-###### Art. 184.
+Art. 184.
 
 Corresponderán principalmente a la índole de estas compañías las operaciones siguientes:
 
@@ -1308,13 +1224,13 @@ Corresponderán principalmente a la índole de estas compañías las operaciones
 
 2.ª La explotación de las mismas, bien a perpetuidad o bien durante el plazo señalado en la concesión.
 
-###### Art. 185.
+Art. 185.
 
 El capital social de las compañías, unido a la subvención, si la hubiere, representará por lo menos la mitad del importe del presupuesto total de la obra.
 
 Las compañías no podrán constituirse mientras no tuvieren suscrito todo el capital social y realizado el 25 por 100 del mismo.
 
-###### Art. 186.
+Art. 186.
 
 Las compañías de ferrocarriles y demás obras públicas podrán emitir obligaciones al portador o nominativas, libremente y sin más limitaciones que las consignadas en este Código y las que establezcan en sus respectivos estatutos.
 
@@ -1322,13 +1238,13 @@ Estas emisiones se anotarán necesariamente en el Registro Mercantil de la provi
 
 Las emisiones de fecha anterior tendrán preferencia sobre las sucesivas para el pago del cupón y para la amortización de las obligaciones, si las hubiere.
 
-###### Art. 187.
+Art. 187.
 
 Las obligaciones que las compañías emitieren serán o no amortizables, a su voluntad y con arreglo a lo determinado en sus estatutos.
 
 Siempre que se trate de ferrocarriles u otras obras públicas que gocen subvención del Estado, o para cuya construcción hubiese precedido concesión legislativa o administrativa, si la concesión fuese temporal, las obligaciones que la compañía concesionaria emitiere quedarán amortizadas o extinguidas dentro del plazo de la misma concesión, y el Estado recibirá la obra, al terminar este plazo, libre de todo gra­vamen.
 
-###### Art. 188.
+Art. 188.
 
 Las compañías de ferrocarriles y demás obras públicas podrán vender, ceder y traspasar sus derechos en las respectivas empresas y podrán también fundirse con otras análogas.
 
@@ -1338,21 +1254,21 @@ Para que estas transferencias y fusiones tengan efecto será preciso:
 
 2.º Que lo consientan asimismo todos los acreedores. Este consentimiento no será necesario cuando la compra o la fusión se lleven a cabo sin confundir las garantías e hipotecas y conservando los acreedores la integridad de sus respectivos derechos.
 
-###### Art. 189.
+Art. 189.
 
 Para las transferencias y fusión de compañías a que se refiere el artículo anterior no será necesaria autorización alguna del Gobierno, aun cuando la obra hubiere sido declarada de utilidad pública para los efectos de la expropiación, a no ser que la empresa gozare de subvención directa del Estado, o hubiese sido concedida por una Ley u otra disposición gubernativa.
 
-###### Art. 190.
+Art. 190.
 
 La acción ejecutiva a que se refiere la Ley de Enjuiciamiento Civil respecto a los cupones vencidos de las obligaciones emitidas por las compañías de ferrocarriles y demás obras públicas, así como a las mismas obligaciones a que haya cabido la suerte de la amortización, cuando la hubiere, sólo podrá dirigirse contra los rendimientos líquidos que obtenga la compañía y contra los demás bienes que la misma posea, no formando parte del camino o de la obra ni siendo necesarios para la explotación.
 
-###### Art. 191.
+Art. 191.
 
 Las compañías de ferrocarriles y demás obras públicas podrán dar a los fondos que dejen sobrantes la construcción, explotación y pago de créditos a sus respectivos vencimientos, el empleo que juzguen conveniente, a tenor de sus estatutos.
 
 La colocación de dichos sobrantes se hará combinando los plazos de manera que no queden en ningún caso desatendidas la construcción, conservación, explotación y pago de los créditos, bajo la responsabilidad de los administradores.
 
-###### Art. 192.
+Art. 192.
 
 Declarada la caducidad de la concesión, los acreedores de la compañía tendrán por garantía:
 
@@ -1364,7 +1280,7 @@ Declarada la caducidad de la concesión, los acreedores de la compañía tendrá
 
 ###### Sección décima. Compañías de almacenes generales de depósito
 
-###### Art. 193.
+Art. 193.
 
 Corresponderán principalmente a la índole de estas compañías las operaciones siguientes:
 
@@ -1372,31 +1288,31 @@ Corresponderán principalmente a la índole de estas compañías las operaciones
 
 2.ª La emisión de sus resguardos nominativos o al portador.
 
-###### Art. 194.
+Art. 194.
 
 Los resguardos que las compañías de almacenes generales de depósito expidan por los frutos y mercancías que admitan para su custodia serán negociables, se transferirán por endoso, cesión u otro cualquier título traslativo de dominio, según que sean nominativos o al portador, y tendrán la fuerza y el valor del conocimiento mercantil.
 
 Estos resguardos expresarán necesariamente la especie de mercaderías, con el número o la cantidad que cada uno represente.
 
-###### Art. 195.
+Art. 195.
 
 El poseedor de los resguardos tendrá pleno dominio sobre los efectos depositados en los almacenes de la compañía y estará exento de responsabilidad por las reclamaciones que se dirijan contra el depositante, los endosantes o poseedores anteriores, salvo si procedieren del transporte, almacenaje y conservación de las mercancías.
 
-###### Art. 196.
+Art. 196.
 
 El acreedor que, teniendo legítimamente en prenda un resguardo, no fuere pagado el día del vencimiento de su crédito, podrá requerir a la compañía para que enajene los efectos depositados, en cantidad bastante para el pago, y tendrá preferencia sobre los demás débitos del depositante, excepto los expresados en el artículo anterior, que gozarán de prelación.
 
-###### Art. 197.
+Art. 197.
 
 Las ventas a que se refiere el artículo anterior se harán en el depósito de la compañía, sin necesidad de decreto judicial, en subasta pública anunciada previamente, y con intervención de Corredor colegiado, donde lo hubiere, y, en su defecto, de Notario.
 
-###### Art. 198.
+Art. 198.
 
 Las compañías de almacenes generales de depósito serán en todo caso responsables de la identidad y conservación de los efectos depositados, a ley de depósito retribuido.
 
 ###### Sección undécima. Compañías o bancos de crédito territorial
 
-###### Art. 199.
+Art. 199.
 
 Corresponderán principalmente a la índole de estas compañías las operaciones siguientes:
 
@@ -1404,15 +1320,15 @@ Corresponderán principalmente a la índole de estas compañías las operaciones
 
 2.ª Emitir obligaciones y cédulas hipotecarias.
 
-###### Art. 200.
+Art. 200.
 
 Los préstamos se harán sobre hipoteca de bienes inmuebles cuya propiedad esté inscrita en el Registro a nombre del que constituya aquélla, y serán reembolsables por anualidades.
 
-###### Art. 201.
+Art. 201.
 
 Estas compañías no podrán emitir obligaciones ni cédulas al portador mientras subsista el privilegio de que actualmente disfruta por Leyes especiales el Banco Hipotecario de España.
 
-###### Art. 202.
+Art. 202.
 
 Exceptúanse de la hipoteca exigida en el artículo 200 los préstamos a las provincias y a los pueblos, cuando estén autorizados legalmente para contratar empréstitos dentro del límite de dicha autorización y siempre que el reembolso del capital prestado, sus intereses y gastos, estén asegurados con rentas, derechos y capitales o recargos o impuestos especiales.
 
@@ -1420,57 +1336,57 @@ Exceptúanse, asimismo, los préstamos al Estado, los cuales podrán hacerse, ad
 
 Los préstamos al Estado, a las provincias y a los pueblos podrán ser reembolsables a un plazo menor que el de cinco años.
 
-###### Art. 203.
+Art. 203.
 
 En ningún caso podrán los préstamos exceder de la mitad del valor de los inmuebles en que se hubiere de constituir la hipoteca.
 
 Las bases y forma de la valuación de los inmuebles se determinarán precisamente en los Estatutos o Reglamentos.
 
-###### Art. 204.
+Art. 204.
 
 El importe del cupón y el tanto de amortización de las cédulas hipotecarias que se emitan por razón de préstamo no será nunca mayor que el importe de la renta líquida anual que por término medio produzcan en un quinquenio los inmuebles ofrecidos y tomados en hipoteca como garantía del mismo préstamo. El cómputo se hará siempre relacionando entre sí el préstamo, el rendimiento del inmueble hipotecado y la anualidad de las cédulas que con ocasión de aquél se emitan. Esta anualidad podrá ser, en cualquier tiempo, inferior a la renta líquida anual de los respectivos inmuebles hipotecados como garantía del préstamo y para la emisión de las cédulas.
 
-###### Art. 205.
+Art. 205.
 
 Cuando los inmuebles hipotecados disminuyan de valor en un 40 por 100, el banco podrá pedir el aumento de la hipoteca hasta cubrir la depreciación, o la rescisión del contrato, y entre estos dos extremos optará el deudor.
 
-###### Art. 206.
+Art. 206.
 
 Los bancos de crédito territorial podrán emitir cédulas hipotecarias por una suma igual al importe total de los préstamos sobre inmuebles.
 
 Podrán, además, emitir obligaciones especiales por el importe de los préstamos al Estado, a las provincias y a los pueblos.
 
-###### Art. 207.
+Art. 207.
 
 Las cédulas hipotecarias y obligaciones especiales de que trata el artículo anterior serán nominativas o al portador, con amortización o sin ella, a corto o a largo plazo, con prima o sin prima.
 
 Estas cédulas y obligaciones, sus cupones y las primas, si las tuvieren, producirán acción ejecutiva en los términos prevenidos en la Ley de Enjuiciamiento Civil.
 
-###### Art. 208.
+Art. 208.
 
 Las cédulas hipotecarias y obligaciones especiales, lo mismo que sus intereses o cupones y las primas que les estén asignadas, tendrán por garantía, con preferencia sobre todo otro acreedor u obligación, los créditos y préstamos a favor del banco o compañía que las haya emitido y en cuya representación estuvieren creadas, quedando, en consecuencia, afectos especial y singularmente a su pago esos mismos préstamos y créditos.
 
 Sin perjuicio de esta garantía especial, gozarán la general del capital de la compañía, con preferencia también, en cuanto a éste, sobre los créditos resultantes de las demás operaciones.
 
-###### Art. 209.
+Art. 209.
 
 Los bancos de crédito territorial podrán hacer también préstamos con hipoteca, reembolsables en un período menor de cinco años.
 
 Estos préstamos a corto término serán sin amortización y no autorizarán la emisión de obligaciones o cédulas hipotecarias, debiendo hacerse con los capitales procedentes de la realización del fondo social y de sus beneficios.
 
-###### Art. 210.
+Art. 210.
 
 Los bancos de crédito territorial podrán recibir, con interés o sin él, capitales en depósito, y emplear la mitad de los mismos en hacer anticipos por un plazo que no exceda de noventa días, así sobre sus obligaciones y cédulas hipotecarias como sobre cualesquiera otros títulos de los que reciben en garantía los bancos de emisión y descuento.
 
 A falta de pago por parte del mutuario, el banco podrá pedir, con arreglo a lo dispuesto en el artículo 323, la venta de las cédulas o títulos pignorados.
 
-###### Art. 211.
+Art. 211.
 
 Todas las combinaciones de crédito territorial, inclusas las asociaciones mutuas de propietarios, estarán sujetas, en cuanto a la emisión de obligaciones y cédulas hipotecarias, a las reglas contenidas en esta Sección.
 
 ###### Sección duodécima. De las reglas especiales para los bancos y sociedades agrícolas
 
-###### Art. 212.
+Art. 212.
 
 Corresponderá principalmente a la índole de estas compañías:
 
@@ -1480,29 +1396,29 @@ Corresponderá principalmente a la índole de estas compañías:
 
 3.º Las demás operaciones que tuvieren por objeto favorecer la roturación y mejora del suelo, la desecación y saneamiento de terrenos y el desarrollo de la agricultura y otras industrias relacionadas con ella.
 
-###### Art. 213.
+Art. 213.
 
 Los bancos o sociedades de crédito agrícola podrán tener fuera de su domicilio agentes que respondan por sí de la solvencia de los propietarios o colonos que soliciten el auxilio de la compañía, poniendo su firma en el pagaré que ésta hubiere de descontar o en­dosar.
 
-###### Art. 214.
+Art. 214.
 
 El aval o el endoso puestos por estas compañías o sus representantes, o por los agentes a que se refiere el artículo precedente, en los pagarés del propietario o cultivador, darán derecho al portador para reclamar su pago, directa y ejecutivamente, el día del vencimiento, de cualquiera de los firmantes.
 
-###### Art. 215.
+Art. 215.
 
 Los pagarés del propietario o cultivador, ya los conserve la compañía, ya se negocien por ella, producirán a su vencimiento la acción ejecutiva que corresponda, con arreglo a la Ley de Enjuiciamiento Civil, contra los bienes del propietario o cultivador que los haya suscrito.
 
-###### Art. 216.
+Art. 216.
 
 El interés y la comisión que hubieren de percibir las compañías de crédito agrícola y sus agentes o representantes se estipularán libremente, dentro de los límites señalados por los Estatutos.
 
-###### Art. 217.
+Art. 217.
 
 Las compañías de crédito agrícola no podrán destinar a las operaciones a que se refieren los números 2.º y 3.º del artículo 212 más que el importe del 50 por 100 del capital social, aplicando el 50 por 100 restante a los préstamos de que trata el número 1.º del mismo artículo.
 
 ###### Sección decimotercera. Del término y liquidación de las compañías mercantiles
 
-###### Art. 218.
+Art. 218.
 
 Habrá lugar a la rescisión parcial del contrato de compañía mercantil colectiva o en comandita por cualquiera de los motivos siguientes:
 
@@ -1520,15 +1436,15 @@ Habrá lugar a la rescisión parcial del contrato de compañía mercantil colect
 
 7.º Por faltar de cualquier otro modo uno o varios socios al cumplimiento de las obligaciones que se impusieron en el contrato de compañía.
 
-###### Art. 219.
+Art. 219.
 
 La rescisión parcial de la compañía producirá la ineficacia del contrato con respecto al socio culpable, que se considerará excluido de ella, exigiéndole la parte de pérdida que pueda corresponderle, si la hubiere, y quedando autorizada la sociedad a retener, sin darle participación en las ganancias ni indemnización alguna, los fondos que tuviere en la masa social, hasta que estén terminadas y liquidadas todas las operaciones pendientes al tiempo de la rescisión.
 
-###### Art. 220.
+Art. 220.
 
 Mientras en el Registro Mercantil no se haga el asiento de la rescisión parcial del contrato de sociedad, subsistirá la responsabilidad del socio excluido, así como la de la compañía, por todos los actos y obligaciones que se practiquen, en nombre y por cuenta de ésta, con terceras personas.
 
-###### Art. 221.
+Art. 221.
 
 Las compañías, de cualquier clase que sean, se disolverán totalmente por las causas que siguen:
 
@@ -1538,7 +1454,7 @@ Las compañías, de cualquier clase que sean, se disolverán totalmente por las 
 
 3.ª La quiebra de la compañía.
 
-###### Art. 222.
+Art. 222.
 
 Las compañías colectivas y en comandita se disolverán, además, totalmente por las siguientes causas:
 
@@ -1548,37 +1464,37 @@ Las compañías colectivas y en comandita se disolverán, además, totalmente po
 
 3.ª La quiebra de cualquiera de los socios colectivos.
 
-###### Art. 223.
+Art. 223.
 
 Las compañías mercantiles no se entenderán prorrogadas por la voluntad tácita o presunta de los socios después que se hubiere cumplido el término por el cual fueron constituidas, y, si los socios quieren continuar en compañía, celebrarán un nuevo contrato, sujeto a todas las formalidades prescritas para su establecimiento, según se previene en el artículo 119.
 
-###### Art. 224.
+Art. 224.
 
 En las compañías colectivas o comanditarias por tiempo indefinido, si alguno de los socios exigiere su disolución, los demás no podrán oponerse sino por causa de mala fe en el que lo proponga.
 
 Se entenderá que un socio obra de mala fe cuando, con ocasión de la disolución de la sociedad, pretenda hacer un lucro particular que no hubiera obtenido subsistiendo la compañía.
 
-###### Art. 225.
+Art. 225.
 
 El socio que por su voluntad se separase de la compañía o promoviere su disolución no podrá impedir que se concluyan del modo más conveniente a los intereses comunes las negociaciones pendientes, y mientras no se terminen no se procederá a la división de los bienes y efectos de la compañía.
 
-###### Art. 226.
+Art. 226.
 
 La disolución de la compañía de comercio que proceda de cualquier otra causa que no sea la terminación del plazo por el cual se constituyó no surtirá efecto en perjuicio de tercero hasta que se anote en el Registro Mercantil.
 
-###### Art. 227.
+Art. 227.
 
 En la liquidación y división del haber social se observarán las reglas establecidas en la escritura de la compañía y, en su defecto, las que se expresan en los artículos siguientes.
 
-###### Art. 228.
+Art. 228.
 
 Desde el momento en que la sociedad se declare en liquidación cesará la representación de los socios administradores para hacer nuevos contratos y obligaciones, quedando limitadas sus facultades, en calidad de liquidadores, a percibir los créditos de la compañía, a extinguir las obligaciones contraídas de antemano, según vayan venciendo, y a realizar las operaciones pendientes.
 
-###### Art. 229.
+Art. 229.
 
 En las sociedades colectivas o en comandita, no habiendo contradicción por parte de alguno de los socios, continuarán encargados de la liquidación los que hubiesen tenido la administración del caudal social; pero, si no hubiese conformidad para esto de todos los socios, se convocará sin dilación Junta general y se estará a lo que en ella se resuelva, así en cuanto al nombramiento de liquidadores de dentro o fuera de la sociedad, como en lo relativo a la forma y trámites de la liquidación y a la administración del caudal común.
 
-###### Art. 230.
+Art. 230.
 
 Bajo pena de destitución, deberán los liquidadores:
 
@@ -1586,35 +1502,35 @@ Bajo pena de destitución, deberán los liquidadores:
 
 2.º Comunicar igualmente a los socios todos los meses el estado de la liquidación.
 
-###### Art. 231.
+Art. 231.
 
 Los liquidadores serán responsables ante los socios de cualquier perjuicio que resulte al haber común por fraude o negligencia grave en el desempeño de su encargo, sin que por eso se entiendan autorizados para hacer transacciones ni celebrar compromisos sobre los intereses sociales, a no ser que los socios les hubieren concedido expresamente estas facultades.
 
-###### Art. 232.
+Art. 232.
 
 Terminada la liquidación y llegado el caso de proceder a la división del haber social, según la calificación que hicieren los liquidadores o la Junta de socios que cualquiera de ellos podrá exigir que se celebre para este efecto, los mismos liquidadores verificarán dicha división dentro del término que la Junta determinare.
 
-###### Art. 233.
+Art. 233.
 
 Si alguno de los socios se creyese agraviado en la división acordada, podrá usar de su derecho ante el Juez o Tribunal competente.
 
-###### Art. 234.
+Art. 234.
 
 En la liquidación de sociedades mercantiles en que tengan interés personas menores de edad o incapacitadas, obrarán el padre, madre o tutor de éstas, según los casos, con plenitud de facultades como en negocio propio, y serán válidos e irrevocables, sin beneficio de restitución, todos los actos que dichos representantes otorgaren o consintieren por sus representados, sin perjuicio de la responsabilidad que aquéllos contraigan para con éstos por haber obrado con dolo o negligencia.
 
-###### Art. 235.
+Art. 235.
 
 Ningún socio podrá exigir la entrega del haber que le corresponda en la división de la masa social, mientras no se hallen extinguidas todas las deudas y obligaciones de la compañía, o no se haya depositado su importe, si la entrega no se pudiere verificar de presente.
 
-###### Art. 236.
+Art. 236.
 
 De las primeras distribuciones que se hagan a los socios se descontarán las cantidades que hubiesen percibido para sus gastos particulares, o que bajo otro cualquier concepto les hubiese anticipado la compañía.
 
-###### Art. 237.
+Art. 237.
 
 Los bienes particulares de los socios colectivos que no se incluyeron en el haber de la sociedad al formarse ésta, no podrán ser ejecutados para el pago de las obligaciones contraídas por ella, sino después de haber hecho excusión del haber social.
 
-###### Art. 238.
+Art. 238.
 
 En las compañías anónimas en liquidación continuarán, durante el período de ésta, observándose las disposiciones de sus estatutos en cuanto a la convocatoria de sus juntas generales, ordinarias y extraordinarias, para dar cuenta de los progresos de la misma liquidación y acordar lo que convenga al interés común.
 
@@ -1622,23 +1538,23 @@ En las compañías anónimas en liquidación continuarán, durante el período d
 
 ###### De las cuentas en participación
 
-###### Art. 239.
+Art. 239.
 
 Podrán los comerciantes interesarse los unos en las operaciones de los otros, contribuyendo para ellas con la parte del capital que convinieren, y haciéndose partícipes de sus resultados prósperos o adversos en la proporción que determinen.
 
-###### Art. 240.
+Art. 240.
 
 Las cuentas en participación no estarán sujetas en su formación a ninguna solemnidad, pudiendo contraerse privadamente de palabra o por escrito, y probándose su existencia por cualquiera de los medios reconocidos en Derecho, conforme a lo dispuesto en el artícu­lo 51.
 
-###### Art. 241.
+Art. 241.
 
 En las negociaciones de que tratan los dos artículos anteriores no se podrá adoptar una razón comercial común a todos los partícipes, ni usar de más crédito directo que el del comerciante que las hace y dirige en su nombre y bajo su responsabilidad individual.
 
-###### Art. 242.
+Art. 242.
 
 Los que contraten con el comerciante que lleve el nombre de la negociación, sólo tendrán acción contra él, y no contra los demás interesados, quienes tampoco la tendrán contra el tercero que contrató con el gestor, a no ser que éste les haga cesión formal de sus derechos.
 
-###### Art. 243.
+Art. 243.
 
 La liquidación se hará por el gestor, el cual, terminadas que sean las operaciones, rendirá cuenta justificada de sus resultados.
 
@@ -1648,25 +1564,25 @@ La liquidación se hará por el gestor, el cual, terminadas que sean las operaci
 
 ###### Sección primera. De los comisionistas
 
-###### Art. 244.
+Art. 244.
 
 Se reputará comisión mercantil el mandato, cuando tenga por objeto un acto u operación de comercio y sea comerciante o agente mediador del comercio el comitente o el comisionista.
 
-###### Art. 245.
+Art. 245.
 
 El comisionista podrá desempeñar la comisión contratando en nombre propio o en el de su comitente.
 
-###### Art. 246.
+Art. 246.
 
 Cuando el comisionista contrate en nombre propio, no tendrá necesidad de declarar quién sea el comitente, y quedará obligado de un modo directo, como si el negocio fuese suyo, con las personas con quienes contratare, las cuales no tendrán acción contra el comitente, ni éste contra aquéllas, quedando a salvo siempre las que respectivamente correspondan al comitente y al comisionista entre sí.
 
-###### Art. 247.
+Art. 247.
 
 Si el comisionista contratare en nombre del comitente, deberá manifestarlo; y, si el contrato fuere por escrito, expresarlo en el mismo en la antefirma, declarando el nombre, apellido y domicilio de dicho comitente.
 
 En el caso prescrito en el párrafo anterior, el contrato y las acciones derivadas del mismo producirán su efecto entre el comitente y la persona o personas que contrataren con el comisionista; pero quedará éste obligado con las personas con quienes contrató, mientras no pruebe la comisión, si el comitente la negare, sin perjuicio de la obligación y acciones respectivas entre el comitente y el comisionista.
 
-###### Art. 248.
+Art. 248.
 
 En el caso de rehusar un comisionista el encargo que se le hiciere, estará obligado a comunicarlo al comitente por el medio más rápido posible, debiendo confirmarlo, en todo caso, por el correo más próximo al día en que recibió la comisión.
 
@@ -1674,69 +1590,69 @@ Lo estará, asimismo, a prestar la debida diligencia en la custodia y conservaci
 
 La falta de cumplimiento de cualquiera de las obligaciones establecidas en los dos párrafos anteriores, constituye al comisionista en la responsabilidad de indemnizar los daños y perjuicios que por ello sobrevengan al comitente.
 
-###### Art. 249.
+Art. 249.
 
 Se entenderá aceptada la comisión siempre que el comisionista ejecute alguna gestión, en el desempeño del encargo que le hizo el comitente, que no se limite a la determinada en el párrafo segundo del artículo anterior.
 
-###### Art. 250.
+Art. 250.
 
 No será obligatorio el desempeño de las comisiones que exijan provisión de fondos, aunque se hayan aceptado, mientras el comitente no ponga a disposición del comisionista la suma necesaria al efecto.
 
 Asimismo podrá el comisionista suspender las diligencias propias de su encargo, cuando, habiendo invertido las sumas recibidas, el comitente rehusare la remisión de nuevos fondos que aquél le pidiere.
 
-###### Art. 251.
+Art. 251.
 
 Pactada la anticipación de fondos para el desempeño de la comisión, el comisionista estará obligado a suplirlos, excepto en el caso de suspensión de pagos o quiebra del comitente.
 
-###### Art. 252.
+Art. 252.
 
 El comisionista que, sin causa legal, no cumpla la comisión aceptada o empezada a evacuar, será responsable de todos los daños que por ello sobrevengan al comitente.
 
-###### Art. 253.
+Art. 253.
 
 Celebrado un contrato por el comisionista con las formalidades de derecho, el comitente deberá aceptar todas las consecuencias de la comisión, salvo el derecho de repetir contra el comisionista por faltas u omisiones cometidas al cumplirla.
 
-###### Art. 254.
+Art. 254.
 
 El comisionista que en el desempeño de su encargo se sujete a las instrucciones recibidas del comitente, quedará exento de toda responsabilidad para con él.
 
-###### Art. 255.
+Art. 255.
 
 En lo no previsto y prescrito expresamente por el comitente, deberá el comisionista consultarle, siempre que lo permita la naturaleza del negocio.
 
 Mas si estuviere autorizado para obrar a su arbitrio, o no fuere posible la consulta, hará lo que dicte la prudencia y sea más conforme al uso del comercio, cuidando del negocio como propio. En el caso de que un accidente no previsto hiciere, a juicio del comisionista, arriesgada o perjudicial la ejecución de las instrucciones recibidas, podrá suspender el cumplimiento de la comisión, comunicando al comitente, por el medio más rápido posible, las causas que hayan motivado su conducta.
 
-###### Art. 256.
+Art. 256.
 
 En ningún caso podrá el comisionista proceder contra disposición expresa del comitente, quedando responsable de todos los daños y perjuicios que por hacerlo le ocasionare.
 
 Igual responsabilidad pesará sobre el comisionista en los casos de malicia o de abandono.
 
-###### Art. 257.
+Art. 257.
 
 Serán de cuenta del comisionista los riesgos del numerario que tenga en su poder por razón de la comisión.
 
-###### Art. 258.
+Art. 258.
 
 El comisionista que, sin autorización expresa del comitente, concertare una operación a precios o condiciones más onerosas que las corrientes en la plaza a la fecha en que se hizo, será responsable al comitente del perjuicio que por ello le haya irrogado, sin que le sirva de excusa alegar que al mismo tiempo y en iguales circunstancias hizo operaciones por su cuenta.
 
-###### Art. 259.
+Art. 259.
 
 El comisionista deberá observar lo establecido en las Leyes y Reglamentos respecto a la negociación que se le hubiere confiado, y será responsable de los resultados de su contravención u omisión. Si hubiere procedido en virtud de órdenes expresas del comitente, las responsabilidades a que haya lugar pesarán sobre ambos.
 
-###### Art. 260.
+Art. 260.
 
 El comisionista comunicará frecuentemente al comitente las noticias que interesen al buen éxito de la negociación, participándole por el correo del mismo día, o del siguiente, en que hubieren tenido lugar, los contratos que hubiere celebrado.
 
-###### Art. 261.
+Art. 261.
 
 El comisionista desempeñará por sí los encargos que reciba, y no podrá delegarlos sin previo consentimiento del comitente, a no estar de antemano autorizado para hacer la delegación; pero podrá, bajo su responsabilidad, emplear sus dependientes en aquellas operaciones subalternas que, según la costumbre general del comercio, se confían a éstos.
 
-###### Art. 262.
+Art. 262.
 
 Si el comisionista hubiere hecho delegación o sustitución con autorización del comitente, responderá de las gestiones del sustituto, si quedare a su elección la persona en quien había de delegar, y en caso contrario, cesará su responsabilidad.
 
-###### Art. 263.
+Art. 263.
 
 El comisionista estará obligado a rendir, con relación a sus libros, cuenta especificada y justificada de las cantidades que percibió para la comisión, reintegrando al comitente, en el plazo y forma que éste le prescriba, del sobrante que resulte a su favor.
 
@@ -1744,63 +1660,63 @@ En caso de morosidad abonará el interés legal.
 
 Serán de cargo del comitente el quebranto y extravío de fondos sobrantes, siempre que el comisionista hubiere observado las instrucciones de aquél respecto a la devolución.
 
-###### Art. 264.
+Art. 264.
 
 El comisionista que, habiendo recibido fondos para evacuar un encargo, les diere inversión o destino distinto del de la comisión, abonará al comitente el capital y su interés legal, y será responsable, desde el día en que los recibió, de los daños y perjuicios originados a consecuencia de haber dejado de cumplir la comisión, sin perjuicio de la acción criminal a que hubiere lugar.
 
-###### Art. 265.
+Art. 265.
 
 El comisionista responderá de los efectos y mercaderías que recibiere, en los términos y con las condiciones y calidades con que se le avisare la remesa, a no ser que haga constar, al encargarse de ellos, las averías y deterioros que resulten, comparando su estado con el que conste en las cartas de porte o fletamento, o en las instrucciones recibidas del comitente.
 
-###### Art. 266.
+Art. 266.
 
 El comisionista que tuviere en su poder mercaderías o efectos por cuenta ajena responderá de su conservación en el estado que los recibió. Cesará esta responsabilidad cuando la destrucción o el menoscabo sean debidos a casos fortuitos, fuerza mayor, transcurso de tiempo o vicio propio de la cosa.
 
 En los casos de pérdida parcial o total por el transcurso del tiempo o vicio propio de la cosa, el comisionista estará obligado a acreditar en forma legal el menoscabo de las mercaderías, poniéndolo, tan luego como lo advierta, en conocimiento del comitente.
 
-###### Art. 267.
+Art. 267.
 
 Ningún comisionista comprará para sí ni para otro lo que se le haya mandado vender, ni venderá lo que se le haya encargado comprar, sin licencia del comitente.
 
 Tampoco podrá alterar las marcas de los efectos que hubiere comprado o vendido por cuenta ajena.
 
-###### Art. 268.
+Art. 268.
 
 Los comisionistas no pueden tener efectos de una misma especie pertenecientes a distintos dueños, bajo una misma marca, sin distinguirlos por una contramarca que evite confusión y designe la propiedad respectiva de cada comitente.
 
-###### Art. 269.
+Art. 269.
 
 Si ocurriere en los efectos encargados a un comisionista alguna alteración que hiciere urgente su venta para salvar la parte posible de su valor, y fuere tal la premura que no hubiere tiempo para dar aviso al comitente y aguardar sus órdenes, acudirá el comisionista al Juez o Tribunal competente, que autorizará la venta con las solemnidades y precauciones que estime más beneficiosas para el comitente.
 
-###### Art. 270.
+Art. 270.
 
 El comisionista no podrá, sin autorización del comitente, prestar ni vender al fiado o a plazos, pudiendo en estos casos el comitente exigirle el pago al contado, dejando a favor del comisionista cualquier interés, beneficio o ventaja que resulte de dicho crédito a plazo.
 
-###### Art. 271.
+Art. 271.
 
 Si el comisionista, con la debida autorización, vendiere a plazo, deberá expresarlo en la cuenta o avisos que dé al comitente, participándole los nombres de los compradores; y, no haciéndolo así, se entenderá, respecto al comitente, que las ventas fueron al contado.
 
-###### Art. 272.
+Art. 272.
 
 Si el comisionista percibiere sobre una venta además de la comisión ordinaria, otra, llamada de garantía, correrán de su cuenta los riesgos de la cobranza, quedando obligado a satisfacer al comitente el producto de la venta en los mismos plazos pactados por el comprador.
 
-###### Art. 273.
+Art. 273.
 
 Será responsable de los perjuicios que ocasionen su omisión o demora, el comisionista que no verificare la cobranza de los créditos de su comitente en las épocas en que fueron exigibles, a no ser que acredite que usó oportunamente de los medios legales para conseguir el pago.
 
-###### Art. 274.
+Art. 274.
 
 El comisionista encargado de una expedición de efectos, que tuviere orden para asegurarlos, será responsable, si no lo hiciere, de los daños que a éstos sobrevengan, siempre que estuviere hecha la provisión de fondos necesaria para pagar el premio del seguro, o se hubiere obligado a anticiparlos y dejare de dar aviso inmediato, al comitente, de la imposibilidad de contratarle.
 
 Si durante el riesgo el asegurador se declarase en quiebra, tendrá el comisionista obligación de renovar el seguro, a no haberle prevenido cosa en contrario el comitente.
 
-###### Art. 275.
+Art. 275.
 
 El comisionista que en concepto de tal hubiere de remitir efectos a otro punto, deberá contratar el transporte, cumpliendo las obligaciones que se imponen al cargador en las conducciones terrestres y marítimas.
 
 Si contratare en nombre propio el transporte, aunque lo haga por cuenta ajena, quedará sujeto para con el porteador a todas las obligaciones que se imponen a los cargadores en las conducciones terrestres y marítimas.
 
-###### Art. 276.
+Art. 276.
 
 Los efectos que se remitieren en consignación se entenderán especialmente obligados al pago de los derechos de comisión, anticipaciones y gastos que el comisionista hubiere hecho por cuenta de su valor y producto.
 
@@ -1812,57 +1728,57 @@ Como consecuencia de esta obligación:
 
 Para gozar de la preferencia consignada en este artículo, será condición necesaria que los efectos estén en poder del consignatario o comisionista, o que se hallen a su disposición en depósito o almacén público, o que se haya verificado la expedición consignándola a su nombre, habiendo recibido el conocimiento, talón o carta de transporte firmada por el encargado de verificarlo.
 
-###### Art. 277.
+Art. 277.
 
 El comitente estará obligado a abonar al comisionista el premio de comisión, salvo pacto en contrario.
 
 Faltando pacto expresivo de la cuota, se fijará ésta con arreglo al uso y práctica mercantil de la plaza donde se cumpliere la comisión.
 
-###### Art. 278.
+Art. 278.
 
 El comitente estará, asimismo, obligado a satisfacer al contado, al comisionista, mediante cuenta justificada, el importe de todos sus gastos y desembolsos, con el interés legal desde el día en que los hubiere hecho hasta su total reintegro.
 
-###### Art. 279.
+Art. 279.
 
 El comitente podrá revocar la comisión conferida al comisionista, en cualquier estado del negocio, poniéndolo en su noticia, pero quedando siempre obligado a las resultas de las gestiones practicadas antes de haberle hecho saber la revocación.
 
-###### Art. 280.
+Art. 280.
 
 Por muerte del comisionista o su inhabilitación se rescindirá el contrato; pero por muerte o inhabilitación del comitente no se rescindirá, aunque pueden revocarlo sus representantes.
 
 ###### Sección segunda. De otras formas del mandato mercantil. Factores, dependientes y mancebos
 
-###### Art. 281.
+Art. 281.
 
 El comerciante podrá constituir apoderados o mandatarios generales o singulares para que hagan el tráfico en su nombre y por su cuenta en todo o en parte, o para que le auxilien en él.
 
-###### Art. 282.
+Art. 282.
 
 El factor deberá tener la capacidad necesaria para obligarse con arreglo a este Código, y poder de la persona por cuya cuenta haga el tráfico.
 
-###### Art. 283.
+Art. 283.
 
 El gerente de una empresa o establecimiento fabril o comercial por cuenta ajena, autorizado para administrarlo, dirigirlo y contratar sobre las cosas concernientes a él, con más o menos facultades, según haya tenido por conveniente el propietario, tendrá el concepto legal de factor, y le serán aplicables las disposiciones contenidas en esta sección.
 
-###### Art. 284.
+Art. 284.
 
 Los factores negociarán y contratarán a nombre de sus principales, y, en todos los documentos que suscriban en tal concepto, expresarán que lo hacen con poder o en nombre de la persona o sociedad que representen.
 
-###### Art. 285.
+Art. 285.
 
 Contratando los factores en los términos que previene el artículo precedente, recaerán sobre los comitentes todas las obligaciones que contrajeren.
 
 Cualquiera reclamación para compelerlos a su cumplimiento se hará efectiva en los bienes del principal, establecimiento o empresa, y no en los del factor, a menos que estén confundidos con aquéllos.
 
-###### Art. 286.
+Art. 286.
 
 Los contratos celebrados por el factor de un establecimiento o empresa fabril o comercial, cuando notoriamente pertenezca a una empresa o sociedad conocida, se entenderán hechos por cuenta del propietario de dicha empresa o sociedad, aun cuando el factor no lo haya expresado al tiempo de celebrarlos, o se alegue abuso de confianza, transgresión de facultades o apropiación por el factor de los efectos objeto del contrato, siempre que estos contratos recaigan sobre objetos comprendidos en el giro y tráfico del establecimiento, o si, aun siendo de otra naturaleza, resultare que el factor obró con orden de su comitente, o que éste aprobó su gestión en términos expresos o por hechos positivos.
 
-###### Art. 287.
+Art. 287.
 
 El contrato hecho por un factor en nombre propio le obligará directamente con la persona con quien lo hubiere celebrado; mas si la negociación se hubiere hecho por cuenta del principal, la otra parte contratante podrá dirigir su acción contra el factor o contra el principal.
 
-###### Art. 288.
+Art. 288.
 
 Los factores no podrán traficar por su cuenta particular, ni interesarse en nombre propio ni ajeno en negociaciones del mismo género de las que hicieren a nombre de sus principales, a menos que éstos los autoricen expresamente para ello.
 
@@ -1872,59 +1788,59 @@ Si el principal hubiere concedido al factor autorización para hacer operaciones
 
 Si el principal hubiere interesado al factor en alguna operación, la participación de éste en las ganancias será, salvo pacto en contrario, proporcionada al capital que aportare; y no aportando capital, será reputado socio industrial.
 
-###### Art. 289.
+Art. 289.
 
 Las multas en que pueda incurrir el factor por contravenciones a las Leyes fiscales o Reglamentos de administración pública en las gestiones de su factoría se harán efectivas desde luego en los bienes que administre, sin perjuicio del derecho del principal contra el factor por su culpabilidad en los hechos que dieren lugar a la multa.
 
-###### Art. 290.
+Art. 290.
 
 Los poderes conferidos a un factor se estimarán subsistentes mientras no le fueren expresamente revocados, no obstante la muerte de su principal o de la persona de quien en debida forma los hubiere recibido.
 
-###### Art. 291.
+Art. 291.
 
 Los actos y contratos ejecutados por el factor serán válidos, respecto de su poderdante, siempre que sean anteriores al momento en que llegue a noticia de aquél por un medio legítimo la revocación de los poderes o la enajenación del establecimiento.
 
 También serán válidos con relación a terceros, mientras no se haya cumplido, en cuanto a la revocación de los poderes, lo prescrito en el número 6.º del artículo 21.
 
-###### Art. 292.
+Art. 292.
 
 Los comerciantes podrán encomendar a otras personas, además de los factores, el desempeño constante, en su nombre y por su cuenta, de alguna o algunas gestiones propias del tráfico a que se dediquen, en virtud de pacto escrito o verbal; consignándolo en sus reglamentos las compañías y comunicándolo los particulares por avisos públicos o por medio de circulares a sus corresponsales.
 
 Los actos de estos dependientes o mandatarios singulares no obligarán a su principal sino en las operaciones propias del ramo que determinadamente les estuviere encomendado.
 
-###### Art. 293.
+Art. 293.
 
 Las disposiciones del artículo anterior serán, igualmente, aplicables a los mancebos de comercio que estén autorizados para regir una operación mercantil o alguna parte del giro y tráfico de su principal.
 
-###### Art. 294.
+Art. 294.
 
 Los mancebos encargados de vender al por menor en un almacén público se reputarán autorizados para cobrar el importe de las ventas que hicieren, y sus recibos serán válidos, expidiéndolos a nombre de sus principales.
 
 Igual facultad tendrán los mancebos que vendan en los almacenes al por mayor, siempre que las ventas fueren al contado y el pago se verifique en el mismo almacén; pero cuando las cobranzas se hubieren de hacer fuera de éste, o procedan de ventas hechas a plazos, los recibos se firmarán necesariamente por el principal o su factor, o por apoderado legítimamente constituido para cobrar.
 
-###### Art. 295.
+Art. 295.
 
 Cuando un comerciante encargare a su mancebo la recepción de mercaderías, y éste las recibiere sin reparo sobre su cantidad o calidad, surtirá su recepción los mismos efectos que si la hubiere hecho el principal.
 
-###### Art. 296.
+Art. 296.
 
 Sin consentimiento de sus principales, ni los factores ni los mancebos de comercio podrán delegar en otros los encargos que recibieren de aquéllos; y en caso de hacerlo sin dicho consentimiento responderán directamente de las gestiones de los sustitutos y de las obligaciones contraídas por éstos.
 
-###### Art. 297.
+Art. 297.
 
 Los factores y mancebos de comercio serán responsables a sus principales de cualquier perjuicio que causen a sus intereses por haber procedido en el desempeño de sus funciones con malicia, negligencia o infracción de las órdenes o instrucciones que hubieren reci­bido.
 
-###### Art. 298.
+Art. 298.
 
 Si, por efecto del servicio que preste un mancebo de comercio, hiciere algún gasto extraordinario o experimentare alguna pérdida, no habiendo mediado sobre ello pacto expreso entre él y su principal, será de cargo de éste indemnizarle del quebranto sufrido.
 
-###### Art. 299.
+Art. 299.
 
 Si el contrato entre los comerciantes y sus mancebos y dependientes se hubiere celebrado por tiempo fijo no podrá ninguna de las partes contratantes separarse sin consentimiento de la otra de su cumplimiento hasta la terminación del plazo convenido.
 
 Los que contravinieren a esta cláusula quedarán sujetos a la indemnización de daños y perjuicios, salvo lo dispuesto en los artículos siguientes.
 
-###### Art. 300.
+Art. 300.
 
 Serán causas especiales para que los comerciantes puedan despedir a sus dependientes, no obstante no haber cumplido el plazo del empeño:
 
@@ -1934,7 +1850,7 @@ Serán causas especiales para que los comerciantes puedan despedir a sus dependi
 
 3.ª Faltar gravemente al respeto y consideración debidos a éste o a las personas de su familia o dependencia.
 
-###### Art. 301.
+Art. 301.
 
 Serán causas para que los dependientes puedan despedirse de sus principales aunque no hayan cumplido el plazo del empeño:
 
@@ -1944,7 +1860,7 @@ Serán causas para que los dependientes puedan despedirse de sus principales aun
 
 3.ª Los malos tratamientos u ofensas graves por parte del principal.
 
-###### Art. 302.
+Art. 302.
 
 En los casos de que el empeño no tuviere tiempo señalado, cualquiera de las partes podrá darlo por fenecido, avisando a la otra con un mes de anticipación.
 
@@ -1954,7 +1870,7 @@ El factor o mancebo tendrá derecho, en este caso, al sueldo que corresponda a d
 
 ###### Del depósito mercantil
 
-###### Art. 303.
+Art. 303.
 
 Para que el depósito sea mercantil se requiere:
 
@@ -1964,23 +1880,23 @@ Para que el depósito sea mercantil se requiere:
 
 3.º Que el depósito constituya por sí una operación mercantil o se haga como causa o a consecuencia de operaciones mercantiles.
 
-###### Art. 304.
+Art. 304.
 
 El depositario tendrá derecho a exigir retribución por el depósito, a no mediar pacto expreso en contrario.
 
 Si las partes contratantes no hubieren fijado la cuota de la retribución se regulará según los usos de la plaza en que el depósito se hubiere constituido.
 
-###### Art. 305.
+Art. 305.
 
 El depósito quedará constituido mediante la entrega al depositario de la cosa que constituya su objeto.
 
-###### Art. 306.
+Art. 306.
 
 El depositario está obligado a conservar la cosa objeto del depósito según la reciba, y a devolverla con sus aumentos, si los tuviere, cuando el depositante se la pida.
 
 En la conservación del depósito responderá el depositario de los menoscabos, daños y perjuicios que las cosas depositadas sufrieren por su malicia o negligencia y también de los que provengan de la naturaleza o vicio de las cosas, si en estos casos no hizo por su parte lo necesario para evitarlos o remediarlos dando aviso de ellos además al depositante inmediatamente que se manifestaren.
 
-###### Art. 307.
+Art. 307.
 
 Cuando los depósitos sean de numerario, con especificación de las monedas que los constituyan, o cuando se entreguen sellados o cerrados, los aumentos o bajas que su valor experimente serán de cuenta del depositante.
 
@@ -1988,15 +1904,15 @@ Los riesgos de dichos depósitos correrán a cargo del depositario, siendo de cu
 
 Cuando los depósitos de numerario se constituyeren sin especificación de monedas o sin cerrar o sellar, el depositario responderá de su conservación y riesgos en los términos establecidos por el párrafo segundo del artículo 306.
 
-###### Art. 308.
+Art. 308.
 
 Los depositarios de títulos, valores, efectos o documentos que devenguen intereses quedan obligados a realizar el cobro de éstos en las épocas de sus vencimientos, así como también a practicar cuantos actos sean necesarios para que los efectos depositados conserven el valor y los derechos que les correspondan con arreglo a las disposiciones legales.
 
-###### Art. 309.
+Art. 309.
 
 Siempre que con asentimiento del depositante dispusiere el depositario de las cosas que fueren objeto de depósito, ya para sí o sus negocios, ya para operaciones que aquél le encomendare, cesarán los derechos y obligaciones propios del depositante y depositario y se observarán las reglas y disposiciones aplicables al préstamo mercantil, a la comisión o al contrato que en sustitución del depósito hubieren celebrado.
 
-###### Art. 310.
+Art. 310.
 
 No obstante lo dispuesto en los artículos anteriores, los depósitos verificados en los bancos, en los almacenes generales, en las sociedades de crédito o en otras cualesquiera compañías, se regirán, en primer lugar, por los estatutos de las mismas; en segundo, por las prescripciones de este Código, y últimamente, por las reglas del Derecho común, que son aplicables a todos los depósitos.
 
@@ -2006,7 +1922,7 @@ No obstante lo dispuesto en los artículos anteriores, los depósitos verificado
 
 ###### Sección primera. Del préstamo mercantil
 
-###### Art. 311.
+Art. 311.
 
 Se reputará mercantil el préstamo concurriendo las circunstancias siguientes:
 
@@ -2014,7 +1930,7 @@ Se reputará mercantil el préstamo concurriendo las circunstancias siguientes:
 
 2.ª Si las cosas prestadas se destinaren a actos de comercio.
 
-###### Art. 312.
+Art. 312.
 
 Consistiendo el préstamo en dinero, pagará el deudor devolviendo una cantidad igual a la recibida, con arreglo al valor legal que tuviere la moneda al tiempo de la devolución, salvo si se hubiere pactado la especie de moneda en que había de hacerse el pago, en cuyo caso la alteración que hubiese experimentado su valor será en daño o en beneficio del prestador.
 
@@ -2022,21 +1938,21 @@ En los préstamos de títulos o valores pagará el deudor devolviendo otros tant
 
 Si los préstamos fueren en especie deberá el deudor devolver, a no mediar pacto en distinto sentido, igual cantidad en la misma especie y calidad, o su equivalente en metálico si se hubiere extinguido la especie debida.
 
-###### Art. 313.
+Art. 313.
 
 En los préstamos por tiempo indeterminado o sin plazo marcado de vencimiento, no podrá exigirse al deudor el pago sino pasados treinta días, a contar desde la fecha del requerimiento notarial que se le hubiere hecho.
 
-###### Art. 314.
+Art. 314.
 
 Los préstamos no devengarán interés si no se hubiere pactado por escrito.
 
-###### Art. 315.
+Art. 315.
 
 Podrá pactarse el interés del préstamo, sin tasa ni limitación de ninguna especie.
 
 Se reputará interés toda prestación pactada a favor del acreedor.
 
-###### Art. 316.
+Art. 316.
 
 Los deudores que demoren el pago de sus deudas después de vencidas deberán satisfacer desde el día siguiente al del vencimiento el interés pactado para este caso o, en su defecto, el legal.
 
@@ -2044,33 +1960,33 @@ Si el préstamo consistiere en especies, para computar el rédito se graduará s
 
 Y si consistiere el préstamo en títulos o valores el rédito por mora será el que los mismos valores o títulos devenguen, o, en su defecto, el legal, determinándose el precio de los valores por el que tengan en Bolsa, si fueren cotizables, o en la plaza en otro caso, el día siguiente al del vencimiento.
 
-###### Art. 317.
+Art. 317.
 
 Los intereses vencidos y no pagados no devengarán intereses. Los contratantes podrán, sin embargo, capitalizar los intereses líquidos y no satisfechos, que, como aumento de capital devengarán nuevos réditos.
 
-###### Art. 318.
+Art. 318.
 
 El recibo del capital por el acreedor, sin reservarse expresamente el derecho a los intereses pactados o debidos, extinguirá la obligación del deudor respecto a los mismos.
 
 Las entregas a cuenta, cuando no resulte expresa su aplicación, se imputarán en primer término al pago de intereses por orden de vencimientos, y después al del capital.
 
-###### Art. 319.
+Art. 319.
 
 Interpuesta una demanda, no podrá hacerse la acumulación de interés al capital para exigir mayores réditos.
 
 ###### Sección segunda. De los préstamos con garantía de valores
 
-###### Art. 320.
+Art. 320.
 
 El préstamo con garantía de valores admitidos a negociación en un mercado secundario oficial, hecho en póliza con intervención de Corredor de Comercio Colegiado o en escritura pública, se reputará siempre mercantil.
 
 El prestador tendrá sobre los valores pignorados, conforme a las disposiciones de esta Sección, derecho a cobrar su crédito con preferencia a los demás acreedores, quienes no podrán disponer de los mismos a no ser satisfaciendo el crédito constituido sobre ellos.
 
-###### Art. 321.
+Art. 321.
 
 En la póliza del contrato deberán expresarse los datos y circunstancias necesarios para la adecuada identificación de los valores dados en garantía.
 
-###### Art. 322.
+Art. 322.
 
 Vencido el plazo del préstamo, el acreedor, salvo pacto en contrario y sin necesidad de requerir al deudor, estará autorizado para pedir la enajenación de los valores dados en garantía, a cuyo fin entregará a los organismos rectores del correspondiente mercado secundario oficial la póliza o escritura de préstamo, acompañada de los títulos pignorados o del certificado acreditativo de la inscripción de la garantía, expedido por la entidad encargada del correspondiente registro con­table.
 
@@ -2078,11 +1994,11 @@ El organismo rector, una vez hechas las oportunas comprobaciones, adoptará las 
 
 El acreedor pignoraticio sólo podrá hacer uso del procedimiento ejecutivo especial regulado en este artículo durante los tres días hábiles siguientes al vencimiento del préstamo.
 
-###### Art. 323.
+Art. 323.
 
 Lo dispuesto en esta Sección será también aplicable a las cuentas corrientes de crédito abiertas por entidades de crédito cuando se hubiere convenido que la cantidad exigible en caso de ejecución será la especificada en certificación expedida por la entidad acreedora, en cuyo caso, además de los documentos contemplados en el artículo anterior, se entregará la mencionada certificación acompañada del documento fehaciente a que se refiere el artículo 1.435 de la Ley de Enjuiciamiento Civil.
 
-###### Art. 324.
+Art. 324.
 
 Los valores pignorados conforme a lo que se establece en los artículos anteriores no estarán sujetos a reivindicación mientras no sea reembolsado el prestador, sin perjuicio de los derechos y acciones del titular desposeído contra las personas responsables según las Leyes, por los actos en virtud de los cuales haya sido privado de los valores dados en garantía.
 
@@ -2092,11 +2008,11 @@ Los valores pignorados conforme a lo que se establece en los artículos anterior
 
 ###### Sección primera. De la compraventa
 
-###### Art. 325.
+Art. 325.
 
 Será mercantil la compraventa de cosas muebles para revenderlas, bien en la misma forma que se compraron, o bien en otra diferente, con ánimo de lucrarse en la reventa.
 
-###### Art. 326.
+Art. 326.
 
 No se reputarán mercantiles:
 
@@ -2108,7 +2024,7 @@ No se reputarán mercantiles:
 
 4.º La reventa que haga cualquier persona no comerciante del resto de los acopios que hizo para su consumo.
 
-###### Art. 327.
+Art. 327.
 
 Si la venta se hiciere sobre muestras o determinando calidad conocida en el comercio, el comprador no podrá rehusar el recibo de los géneros contratados, si fueren conformes a las muestras o a la calidad prefijada en el contrato.
 
@@ -2116,25 +2032,25 @@ En el caso de que el comprador se negare a recibirlos se nombrarán peritos por 
 
 Si los peritos declarasen ser de recibo se estimará consumada la venta, y en el caso contrario, se rescindirá el contrato, sin perjuicio de la indemnización a que tenga derecho el comprador.
 
-###### Art. 328.
+Art. 328.
 
 En las compras de géneros que no se tengan a la vista ni puedan clasificarse por una calidad determinada y conocida en el comercio, se entenderá que el comprador se reserva la facultad de examinarlos y de rescindir libremente el contrato si los géneros no le convinieren.
 
 También tendrá el comprador el derecho de rescisión si por pacto expreso se hubiere reservado ensayar el género contratado.
 
-###### Art. 329.
+Art. 329.
 
 Si el vendedor no entregare en el plazo estipulado los efectos vendidos podrá el comprador pedir el cumplimiento o la rescisión del contrato, con indemnización, en uno y otro casos, de los perjuicios que se le hayan irrogado por la tardanza.
 
-###### Art. 330.
+Art. 330.
 
 En los contratos en que se pacte la entrega de una cantidad determinada de mercancías en un plazo fijo, no estará obligado el comprador a recibir una parte, ni aun bajo promesa de entregar el resto; pero si aceptare la entrega parcial quedará consumada la venta en cuanto a los géneros recibidos, salvo el derecho del comprador a pedir por el resto el cumplimiento del contrato o su rescisión, con arreglo al artículo anterior.
 
-###### Art. 331.
+Art. 331.
 
 La pérdida o deterioro de los efectos antes de su entrega, por accidente imprevisto o sin culpa del vendedor, dará derecho al comprador para rescindir el contrato, a no ser que el vendedor se hubiere constituido en depositario de las mercancías con arreglo al artículo 339, en cuyo caso se limitará su obligación a la que nazca del depósito.
 
-###### Art. 332.
+Art. 332.
 
 Si el comprador rehusare sin justa causa el recibo de los efectos comprados podrá el vendedor pedir el cumplimiento o rescisión del contrato, depositando judicialmente en el primer caso las merca­derías.
 
@@ -2142,11 +2058,11 @@ El mismo depósito judicial podrá constituir el vendedor siempre que el comprad
 
 Los gastos que origine el depósito serán de cuenta de quien hubiere dado motivo para constituirlo.
 
-###### Art. 333.
+Art. 333.
 
 Los daños y menoscabos que sobrevinieren a las mercaderías, perfecto el contrato y teniendo el vendedor los efectos a disposición del comprador en el lugar y tiempo convenidos, serán de cuenta del comprador, excepto en los casos de dolo o negligencia del vendedor.
 
-###### Art. 334.
+Art. 334.
 
 Los daños y menoscabos que sufran las mercaderías, aun por caso fortuito, serán de cuenta del vendedor en los casos siguientes:
 
@@ -2156,11 +2072,11 @@ Los daños y menoscabos que sufran las mercaderías, aun por caso fortuito, ser�
 
 3.º Si el contrato tuviere la condición de no hacer la entrega hasta que la cosa vendida adquiera las condiciones estipuladas.
 
-###### Art. 335.
+Art. 335.
 
 Si los efectos vendidos perecieren o se deterioraren a cargo del vendedor, devolverá al comprador la parte del precio que hubiere recibido.
 
-###### Art. 336.
+Art. 336.
 
 El comprador que al tiempo de recibir las mercaderías las examinare a su contento, no tendrá acción para repetir contra el vendedor alegando vicio o defecto de cantidad o calidad en las mercaderías.
 
@@ -2170,61 +2086,61 @@ En estos casos podrá el comprador optar por la rescisión del contrato o por su
 
 El vendedor podrá evitar esta reclamación exigiendo, en el acto de la entrega, que se haga el reconocimiento, en cuanto a cantidad y calidad, a contento del comprador.
 
-###### Art. 337.
+Art. 337.
 
 Si no se hubiere estipulado el plazo para la entrega de las mercaderías vendidas, el vendedor deberá tenerlas a disposición del comprador dentro de las veinticuatro horas siguientes al contrato.
 
-###### Art. 338.
+Art. 338.
 
 Los gastos de la entrega de los géneros en las ventas mercantiles serán de cargo del vendedor hasta ponerlos, pesados o medidos, a disposición del comprador, a no mediar pacto expreso en contrario.
 
 Los de su recibo y extracción fuera del lugar de la entrega serán de cuenta del comprador.
 
-###### Art. 339.
+Art. 339.
 
 Puestas las mercaderías vendidas a disposición del comprador, y dándose éste por satisfecho, o depositándose aquéllas judicialmente, en el caso previsto en el artículo 332, empezará para el comprador la obligación de pagar el precio al contado o en los plazos convenidos con el vendedor.
 
 Este se constituirá depositario de los efectos vendidos y que­dará obligado a su custodia y conservación según las Leyes del ­depósito.
 
-###### Art. 340.
+Art. 340.
 
 En tanto que los géneros vendidos estén en poder del vendedor, aunque sea en calidad de depósito, tendrá éste preferencia sobre ellos a cualquier otro acreedor para obtener el pago del precio con los intereses ocasionados por la demora.
 
-###### Art. 341.
+Art. 341.
 
 La demora en el pago del precio de la cosa comprada constituirá al comprador en la obligación de pagar el interés legal de la cantidad que adeude al vendedor.
 
-###### Art. 342.
+Art. 342.
 
 El comprador que no haya hecho reclamación alguna fundada en los vicios internos de la cosa vendida, dentro de los treinta días siguientes a su entrega, perderá toda acción y derecho a repetir por esta causa contra el vendedor.
 
-###### Art. 343.
+Art. 343.
 
 Las cantidades que, por vía de señal, se entreguen en las ventas mercantiles, se reputarán siempre dadas a cuenta del precio y en prueba de la ratificación del contrato, salvo pacto en contrario.
 
-###### Art. 344.
+Art. 344.
 
 No se rescindirán las ventas mercantiles por causa de lesión; pero indemnizará daños y perjuicios el contratante que hubiere procedido con malicia o fraude en el contrato o en su cumplimiento, sin perjuicio de la acción criminal.
 
-###### Art. 345.
+Art. 345.
 
 En toda venta mercantil el vendedor quedará obligado a la evicción y saneamiento en favor del comprador, salvo pacto en contrario.
 
 ###### Sección segunda. De las permutas
 
-###### Art. 346.
+Art. 346.
 
 Las permutas mercantiles se regirán por las mismas reglas que van prescritas en este título respecto de las compras y ventas, en cuanto sean aplicables a las circunstancias y condiciones de aquellos contratos.
 
 ###### Sección tercera. De las transferencias de créditos no endosables
 
-###### Art. 347.
+Art. 347.
 
 Los créditos mercantiles no endosables ni al portador, se podrán transferir por el acreedor sin necesidad del consentimiento del deudor, bastando poner en su conocimiento la transferencia.
 
 El deudor quedará obligado para con el nuevo acreedor en virtud de la notificación, y desde que tenga lugar no se reputará pago legítimo sino el que se hiciere a éste.
 
-###### Art. 348.
+Art. 348.
 
 El cedente responderá de la legitimidad del crédito y de la personalidad con que hizo la cesión; pero no de la solvencia del deudor, a no mediar pacto expreso que así lo declare.
 
@@ -2232,7 +2148,7 @@ El cedente responderá de la legitimidad del crédito y de la personalidad con q
 
 ###### Del contrato mercantil de transporte terrestre
 
-###### Art. 349.
+Art. 349.
 
 El contrato de transporte por vías terrestres o fluviales de todo género se reputará mercantil:
 
@@ -2240,7 +2156,7 @@ El contrato de transporte por vías terrestres o fluviales de todo género se re
 
 2.º Cuando, siendo cualquiera su objeto, sea comerciante el portador, o se dedique habitualmente a verificar transportes para el público.
 
-###### Art. 350.
+Art. 350.
 
 Tanto el cargador como el porteador de mercaderías o ­efectos, podrán exigirse mutuamente que se extienda una carta de porte en que se expresarán:
 
@@ -2262,15 +2178,15 @@ Tanto el cargador como el porteador de mercaderías o ­efectos, podrán exigirs
 
 9.º La indemnización que haya de abonar el porteador en caso de retardo, si sobre este punto mediare algún pacto.
 
-###### Art. 351.
+Art. 351.
 
 En los transportes que se verifiquen por ferrocarriles u otras empresas sujetas a tarifas o plazos reglamentarios, bastará que las cartas de porte o declaraciones de expedición facilitadas por el cargador se refieran, en cuanto al precio, plazos y condiciones especiales del transporte, a las tarifas y reglamentos cuya aplicación solicite; y si no determinare tarifa, deberá el porteador aplicar el precio de las que resulten más baratas, con las condiciones que a ellas sean inherentes, consignando siempre su expresión o referencia en la carta de porte que entregue al cargador.
 
-###### Art. 352.
+Art. 352.
 
 Las cartas de porte o billetes en los casos de transporte de viajeros, podrán ser diferentes, unos para las personas y otros para los equipajes; pero todos contendrán la indicación del porteador, la fecha de la expedición, los puntos de salida y llegada, el precio, y, en lo tocante a los equipajes, el número y peso de los bultos, con las demás indicaciones que se crean necesarias para su fácil identificación.
 
-###### Art. 353.
+Art. 353.
 
 Los títulos legales del contrato entre el cargador y el porteador serán las cartas de porte, por cuyo contenido se decidirán las contestaciones que ocurran sobre su ejecución y cumplimiento, sin admitir más excepciones que las de falsedad y error material en su redacción.
 
@@ -2278,19 +2194,19 @@ Cumplido el contrato, se devolverá al porteador la carta de porte que hubiere e
 
 En caso de que por extravío u otra causa no pueda el consignatario devolver, en el acto de recibir los géneros, la carta de porte suscrita por el porteador, deberá darle un recibo de los objetos entregados, produciendo este recibo los mismos efectos que la devolución de la carta de porte.
 
-###### Art. 354.
+Art. 354.
 
 En defecto de carta de porte, se estará al resultado de las pruebas jurídicas que haga cada parte en apoyo de sus respectivas pretensiones, conforme a las disposiciones generales establecidas en este Código para los contratos de comercio.
 
-###### Art. 355.
+Art. 355.
 
 La responsabilidad del porteador comenzará desde el momento en que reciba las mercaderías, por sí o por medio de persona encargada al efecto, en el lugar que se indicó para recibirlas.
 
-###### Art. 356.
+Art. 356.
 
 Los porteadores podrán rechazar los bultos que se presenten mal acondicionados para el transporte; y si hubiere de hacerse por camino de hierro, insistiendo en el envío, la empresa los porteará, quedando exenta de toda responsabilidad si hiciere constar en la carta de porte su oposición.
 
-###### Art. 357.
+Art. 357.
 
 Si, por fundadas sospechas de falsedad en la declaración del contenido de un bulto, determinare el porteador registrarlo, procederá a su reconocimiento ante testigos, con asistencia del remitente o consignatario.
 
@@ -2298,23 +2214,23 @@ No concurriendo el que de éstos hubiere de ser citado, se hará el registro ant
 
 Si resultare cierta la declaración del remitente, los gastos que ocasionare esta operación y la de volver a cerrar cuidadosamente los bultos serán de cuenta del porteador, y, en caso contrario, de cuenta del remitente.
 
-###### Art. 358.
+Art. 358.
 
 No habiendo plazo prefijado para la entrega de los efectos, tendrá el porteador la obligación de conducirlos en las primeras expediciones de mercaderías iguales o análogas, que hiciere al punto en donde deba entregarlos; y, de no hacerlo así, serán de su cargo los perjuicios que se ocasionen por la demora.
 
-###### Art. 359.
+Art. 359.
 
 Si mediare pacto entre el cargador y el porteador sobre el camino por donde deba hacerse el transporte, no podrá el portea­dor variar de ruta, a no ser por causa de fuerza mayor; y en caso de hacerlo sin ella, quedará responsable de todos los daños que por cualquier otra causa sobrevinieren a los géneros que transporta, ­además de pagar la suma que se hubiese estipulado para tal evento.
 
 Cuando por la expresada causa de fuerza mayor el porteador hubiera tenido que tomar otra ruta que produjere aumento de portes, le será abonable este aumento mediante su formal justificación.
 
-###### Art. 360.
+Art. 360.
 
 El cargador podrá, sin variar el lugar donde deba hacerse la entrega, cambiar la consignación de los efectos que entregó al porteador, y éste cumplirá su orden, con tal que, al tiempo de prescribirle la variación de consignatario, le sea devuelta la carta de porte suscrita por el porteador, si se hubiere expedido, canjeándola por otra en que conste la novación del contrato.
 
 Los gastos que esta variación de consignación ocasione serán de cuenta del cargador.
 
-###### Art. 361.
+Art. 361.
 
 Las mercaderías se transportarán a riesgo y ventura del cargador, si expresamente no se hubiere convenido lo contrario.
 
@@ -2322,23 +2238,23 @@ En su consecuencia, serán de cuenta y riesgo del cargador todos los daños y me
 
 La prueba de estos accidentes incumbe al porteador.
 
-###### Art. 362.
+Art. 362.
 
 El porteador, sin embargo, será responsable de las pérdidas y averías que procedan de las causas expresadas en el artículo anterior, si se probare en su contra que ocurrieron por su negligencia o por haber dejado de tomar las precauciones que el uso tiene adaptadas entre personas diligentes, a no ser que el cargador hubiese cometido engaño en la carta de porte, suponiéndolas de género o calidad diferentes de los que realmente tuvieren.
 
 Si, a pesar de las precauciones a que se refiere este artículo, los efectos transportados corrieran riesgo de perderse, por su naturaleza o por accidente inevitable, sin que hubiese tiempo para que sus dueños dispusieran de ellos, el porteador podrá proceder a su venta, poniéndolos con este objeto a disposición de la autoridad judicial o de los funcionarios que determinen disposiciones especiales.
 
-###### Art. 363.
+Art. 363.
 
 Fuera de los casos prescritos en el párrafo segundo del artículo 361, el porteador estará obligado a entregar los efectos cargados, en el mismo estado en que, según la carta de porte, se hallaban al tiempo de recibirlos, sin detrimento ni menoscabo alguno, y no haciéndolo, a pagar el valor que tuvieren los no entregados, en el punto donde debieran serlo y en la época que correspondía hacer su entrega.
 
 Si ésta fuere una parte de los efectos transportados, el consignatario podrá rehusar el hacerse cargo de éstos cuando justifique que no puede utilizarlos con independencia de los otros.
 
-###### Art. 364.
+Art. 364.
 
 Si el efecto de las averías a que se refiere el artículo 361 fuera sólo una disminución en el valor del género, se reducirá la obligación del porteador a abonar lo que importe esa diferencia de valor, a juicio de peritos.
 
-###### Art. 365.
+Art. 365.
 
 Si, por efecto de las averías, quedasen inútiles los géneros para su venta y consumo en los objetos propios de su uso, no estará obligado el consignatario a recibirlos, y podrá dejarlos por cuenta del porteador, exigiéndole su valor al precio corriente en aquel día.
 
@@ -2346,31 +2262,31 @@ Si entre los géneros averiados se hallaren algunas piezas en buen estado y sin 
 
 El mismo precepto se aplicará a las mercaderías embaladas o envasadas, con distinción de los fardos que aparezcan ilesos.
 
-###### Art. 366.
+Art. 366.
 
 Dentro de las veinticuatro horas siguientes al recibo de las mercaderías, podrá hacerse la reclamación contra el porteador, por daño o avería que se encontrase en ellas al abrir los bultos, con tal que no se conozcan por la parte exterior de éstos las señales del daño o avería que diere motivo a la reclamación, en cuyo caso sólo se admitirá ésta en el acto del recibo.
 
 Transcurridos los términos expresados, o pagados los portes, no se admitirá reclamación alguna contra el porteador sobre el estado en que entregó los géneros porteados.
 
-###### Art. 367.
+Art. 367.
 
 Si ocurrieren dudas y contestaciones entre el consignatario y el porteador sobre el estado en que se hallen los efectos transportados al tiempo de hacerse al primero su entrega, serán éstos reconocidos por peritos nombrados por las partes, y un tercero en caso de discordia, designado por la autoridad judicial, haciéndose constar por escrito las resultas; y si los interesados no se conformaren con el dictamen pericial y no transigieren sus diferencias, se procederá por dicha autoridad al depósito de las mercaderías en almacén seguro, y usarán en su derecho como correspondiere.
 
-###### Art. 368.
+Art. 368.
 
 El porteador deberá entregar sin demora ni entorpecimiento alguno al consignatario los efectos que hubiere recibido, por el solo hecho de estar designado en la carta de porte para recibirlos; y, de no hacerlo así, será responsable de los perjuicios que por ello se oca­sionen.
 
-###### Art. 369.
+Art. 369.
 
 No hallándose el consignatario en el domicilio indicado en la carta de porte, negándose al pago de los portes y gastos, o rehusando recibir los efectos, se proveerá su depósito por el Juez municipal, donde no le hubiere de primera instancia, a disposición del cargador o remitente, sin perjuicio de tercero de mejor derecho, surtiendo este depósito todos los efectos de la entrega.
 
-###### Art. 370.
+Art. 370.
 
 Habiéndose fijado plazo para la entrega de los géneros, deberá hacerse dentro de él, y, en su defecto, pagará el porteador la indemnización pactada en la carta de porte, sin que el cargador ni el consignatario tengan derecho a otra cosa.
 
 Si no hubiere indemnización pactada, y la tardanza excediere del tiempo prefijado en la carta de porte, quedará responsable el porteador de los perjuicios que haya podido causar la dilación.
 
-###### Art. 371.
+Art. 371.
 
 En los casos de retraso por culpa del porteador, a que se refieren los artículos precedentes, el consignatario podrá dejar por cuenta de aquél los efectos transportados, comunicándoselo por escrito antes de la llegada de los mismos al punto de su destino.
 
@@ -2378,13 +2294,13 @@ Cuando tuviere lugar este abandono, el porteador satisfará el total importe de 
 
 No verificándose el abandono, la indemnización de daños y perjuicios por los retrasos no podrá exceder del precio corriente que los efectos transportados tendrían en el día y lugar en que debían entregarse; observándose esto mismo en todos los demás casos en que esta indemnización sea debida.
 
-###### Art. 372.
+Art. 372.
 
 La valuación de los efectos que el porteador deba pagar en casos de pérdida o extravío, se determinará con arreglo a lo declarado en la carta de porte, sin admitir al cargador pruebas sobre que, entre el género que en ella declaró, había objetos de mayor valor y dinero me­tálico.
 
 Las caballerías, carruajes, barcos, aparejos y todos los demás medios principales y accesorios de transporte estarán especialmente obligados a favor del cargador, si bien en cuanto a los ferrocarriles dicha obligación quedará subordinada a lo que determinen las leyes de concesión respecto a la propiedad, y a lo que este Código establece sobre la manera y forma de efectuar los embargos y retenciones contra las expresadas compañías.
 
-###### Art. 373.
+Art. 373.
 
 El porteador que hiciere la entrega de las mercaderías al consignatario en virtud de pactos o servicios combinados con otros porteadores, asumirá las obligaciones de los que le hayan precedido en la conducción, salvo su derecho para repetir contra éstos, si no fuere él el responsable directo de la falta que ocasione la reclamación del cargador o consignatario.
 
@@ -2394,31 +2310,31 @@ El remitente y consignatario tendrán expedito su derecho contra el porteador qu
 
 Las reservas hechas por los últimos no les librarán, sin embargo, de las responsabilidades en que hubieren incurrido por sus propios actos.
 
-###### Art. 374.
+Art. 374.
 
 Los consignatarios a quienes se hubiere hecho la remesa no podrán diferir el pago de los gastos y portes de los géneros que recibieron, después de transcurridas las veinticuatro horas siguientes a su entrega, y, en caso de retardo en este pago, podrá el porteador exigir la venta judicial de los géneros que condujo, en cantidad suficiente para cubrir el precio del transporte y los gastos que hubiese suplido.
 
-###### Art. 375.
+Art. 375.
 
 Los efectos porteados estarán especialmente obligados a la responsabilidad del precio del transporte y de los gastos y derechos causados por ellos durante su conducción o hasta el momento de su entrega.
 
 Este derecho especial prescribirá a los ocho días de haberse hecho la entrega, y una vez prescrito, el porteador no tendrá otra acción que la que le corresponda como acreedor ordinario.
 
-###### Art. 376.
+Art. 376.
 
 La preferencia del porteador al pago de lo que se le deba por el transporte y gastos de los efectos entregados al consignatario, no se interrumpirá por la quiebra de éste, siempre que reclamare dentro de los ocho días expresados en el artículo precedente.
 
-###### Art. 377.
+Art. 377.
 
 El porteador será responsable de todas las consecuencias a que pueda dar lugar su omisión en cumplir las formalidades prescritas por las leyes y reglamentos de la Administración pública, en todo el curso del viaje y a su llegada al punto a donde fueren destinadas, salvo cuando su falta proviniese de haber sido inducido a error por falsedad del cargador en la declaración de las mercaderías.
 
 Si el porteador hubiere procedido en virtud de orden formal del cargador o consignatario de las mercaderías, ambos incurrirán en responsabilidad.
 
-###### Art. 378.
+Art. 378.
 
 Los comisionistas de transportes estarán obligados a llevar un registro particular, con las formalidades que exige el artículo 36, en el cual asentarán por orden progresivo de números y fechas todos los efectos de cuyo transporte se encarguen, con expresión de las circunstancias exigidas en los artículos 350 y siguientes para las respectivas cartas de porte.
 
-###### Art. 379.
+Art. 379.
 
 Las disposiciones contenidas desde el artículo 349 en adelante, se entenderán del mismo modo con los que, aun cuando no hicieren por sí mismo el transporte de los efectos de comercio, contrataren hacerlo por medio de otros, ya sea como asentistas de una operación particular y determinada, o ya como comisionistas de transportes y conducciones.
 
@@ -2434,19 +2350,19 @@ En cualquiera de ambos casos quedarán subrogados en el lugar de los mismos port
 
 ###### De los afianzamientos mercantiles
 
-###### Art. 439.
+Art. 439.
 
 Será reputado mercantil todo afianzamiento que tuviere por objeto asegurar el cumplimiento de un contrato mercantil, aun cuando el fiador no sea comerciante.
 
-###### Art. 440.
+Art. 440.
 
 El afianzamiento mercantil deberá constar por escrito, sin lo cual no tendrá valor ni efecto.
 
-###### Art. 441.
+Art. 441.
 
 El afianzamiento mercantil será gratuito, salvo pacto en contrario.
 
-###### Art. 442.
+Art. 442.
 
 En los contratos por tiempo indefinido, pactada una retribución al fiador, subsistirá la fianza hasta que, por la terminación completa del contrato principal que se afiance, se cancelen definitivamente las obligaciones que nazcan de él, sea cual fuere su duración, a no ser que por pacto expreso se hubiere fijado plazo a la fianza.
 
@@ -2468,23 +2384,23 @@ En los contratos por tiempo indefinido, pactada una retribución al fiador, subs
 
 ###### Sección primera. De los efectos al portador
 
-###### Art. 544.
+Art. 544.
 
 Todos los efectos a la orden, de que trata el título anterior, podrán emitirse al portador y llevarán, como aquéllos, aparejada ejecución desde el día de su vencimiento, sin más requisito que el reconocimiento de la firma del responsable a su pago.
 
 El día del vencimiento se contará según las reglas establecidas para los efectos expedidos a la orden, y contra la acción ejecutiva no se admitirán más excepciones que las indicadas en el artículo 523.
 
-###### Art. 545.
+Art. 545.
 
 Los títulos al portador serán transmisibles por la tradición del documento. No estará sujeto a reivindicación el título cuya posesión se adquiera por tercero de buena fe y sin culpa grave. Quedarán a salvo los derechos y acciones del legítimo propietario contra los responsables de los actos que le hayan privado del dominio.
 
-###### Art. 546.
+Art. 546.
 
 El tenedor de un efecto al portador tendrá derecho a confrontarlo con sus matrices siempre que lo crea conveniente.
 
 ###### Sección segunda. Del robo, hurto o extravío de los documentos de crédito y efectos al portador
 
-###### Art. 547.
+Art. 547.
 
 Serán documentos de crédito al portador, para los efectos de esta Sección, según los casos:
 
@@ -2498,19 +2414,19 @@ Serán documentos de crédito al portador, para los efectos de esta Sección, se
 
 5.º Los emitidos por particulares, siempre que sean hipotecarios o estén suficientemente garantizados.
 
-###### Art. 548.
+Art. 548.
 
 El propietario desposeído, sea cual fuere el motivo, podrá acudir ante el Juez o Tribunal competente, para impedir que se pague a tercera persona el capital, los intereses o dividendos vencidos o por vencer, así como también para evitar que se transfiera a otro la propiedad del título o conseguir que se le expida un duplicado.
 
 Será Juez o Tribunal competente el que ejerza jurisdicción en el distrito en que se halle el establecimiento o persona deudora.
 
-###### Art. 549.
+Art. 549.
 
 En la denuncia que al Juez o Tribunal haga el propietario desposeído, deberá indicar el nombre, la naturaleza, el valor nominal, el número, si lo tuviere, y la serie de los títulos; y además, si fuere posible, la época y el lugar en que vino a ser propietario, y el modo de su adquisición; la época y el lugar en que recibió los últimos intereses o dividendos, y las circunstancias que acompañaron a la desposesión.
 
 El desposeído, al hacer la denuncia, señalará, dentro del distrito en que ejerza jurisdicción el Juez o Tribunal competente, el domicilio en que habrán de hacérsele saber todas las notificaciones.
 
-###### Art. 550.
+Art. 550.
 
 Si la denuncia se refiriese únicamente al pago del capital o de los intereses o dividendos vencidos o por vencer, el Juez o Tribunal, justificada que sea en cuanto a la legitimidad de la adquisición del título, deberá estimarla, ordenando en el acto:
 
@@ -2518,15 +2434,15 @@ Si la denuncia se refiriese únicamente al pago del capital o de los intereses o
 
 2.º Que se ponga en conocimiento del centro directivo que haya emitido el título, o de la compañía o del particular de quien proceda, para que retengan el pago de principal e intereses.
 
-###### Art. 551.
+Art. 551.
 
 La solicitud se sustanciará con audiencia del Ministerio Fiscal y en la forma que para los incidentes prescribe la Ley de Enjuiciamiento Civil.
 
-###### Art. 552.
+Art. 552.
 
 Transcurrido un año desde la denuncia sin que nadie la contradiga, y si en el intervalo se hubieren repartido dos dividendos, el denunciante podrá pedir al Juez o Tribunal autorización, no sólo para percibir los intereses o dividendos vencidos o por vencer, en la proporción y medida de su exigibilidad, sino también el capital de los títulos, si hubiere llegado a ser exigible.
 
-###### Art. 553.
+Art. 553.
 
 Acordada la autorización por el Juez o Tribunal, el despo-seído deberá, antes de percibir los intereses o dividendos o el capital, prestar caución bastante y extensiva al importe de las anualidades exigibles y además al doble valor de la última anualidad vencida.
 
@@ -2534,33 +2450,33 @@ Transcurridos dos años desde la autorización sin que el denunciante fuere cont
 
 Si el denunciante no quisiere o no pudiere prestar la caución, podrá exigir de la compañía o particular deudores el depósito de los intereses o dividendos vencidos o del capital exigible, y recibir a los dos años, si no hubiere contradicción, los valores depositados.
 
-###### Art. 554.
+Art. 554.
 
 Si el capital llegare a ser exigible después de la autorización, podrá pedirse bajo caución o exigir el depósito.
 
 Transcurridos cinco años sin oposición desde la autorización, o diez desde la época de la exigibilidad, el desposeído podrá recibir los valores depositados.
 
-###### Art. 555.
+Art. 555.
 
 La solvencia de la caución se apreciará por los Jueces o Tribunales.
 
 El denunciante podrá prestar fianza y constituirla en títulos de renta sobre el Estado, recobrándola al terminar el plazo señalado para la caución.
 
-###### Art. 556.
+Art. 556.
 
 Si en la denuncia se tratare de cupones al portador separados del título, y la oposición no hubiere sido contradicha, el opositor podrá percibir el importe de los cupones, transcurridos tres años a contar desde la declaración judicial estimando la denuncia.
 
-###### Art. 557.
+Art. 557.
 
 Los pagos hechos al desposeído en conformidad con las reglas antes establecidas, eximen de toda obligación al deudor; y el tercero que se considere perjudicado, sólo conservará acción personal contra el opositor que procedió sin justa causa.
 
-###### Art. 558.
+Art. 558.
 
 Si, antes de la liberación del deudor, un tercer portador se presentare con los títulos denunciados, el primero deberá retenerlos y hacerlo saber al Juez o Tribunal y al primer opositor, señalando a la vez el nombre, vecindad o circunstancias por las cuales pueda venirse en conocimiento del tercer portador.
 
 La presentación de un tercero suspenderá los efectos de la oposición hasta que decida el Juez o Tribunal.
 
-###### Art. 559.
+Art. 559.
 
 Si la denuncia tuviere por objeto impedir la negociación o transmisión de títulos cotizables, el desposeído podrá dirigirse a la Junta sindical del Colegio de Agentes, denunciando el robo, hurto o extravío, y acompañando nota expresiva de las series y números de los títulos extraviados, época de su adquisición y título por el cual se adquirieron.
 
@@ -2568,39 +2484,39 @@ La Junta sindical, en el mismo día de Bolsa o en el inmediato, fijará aviso en
 
 Igual anuncio se hará, a costa del denunciante, en la Gaceta de Madrid, en el Boletín Oficial de la provincia y en el Diario Oficial de Avisos de la localidad respectiva.
 
-###### Art. 560.
+Art. 560.
 
 La negociación de los valores robados, hurtados o extraviados, hecha después de los anuncios a que se refiere el artículo anterior, será nula, y el adquirente no gozará del derecho de la no reivindicación; pero sí quedará a salvo el del tercer poseedor contra el vendedor y contra el agente que intervino en la operación.
 
-###### Art. 561.
+Art. 561.
 
 En el término de nueve días, el que hubiere denunciado el robo, hurto o extravío de los títulos deberá obtener el auto correspondiente del Juez o Tribunal, ratificando la prohibición de negociar o enajenar los expresados títulos.
 
 Si este auto no se notificare o pusiere en conocimiento de la Junta sindical en el plazo de los nueve días, anulará la Junta el anuncio y será válida la enajenación de los títulos que se hiciere posteriormente.
 
-###### Art. 562.
+Art. 562.
 
 Transcurridos cinco años, a contar desde las publicaciones hechas en virtud de lo dispuesto en los artículos 550 y 559, y de la ratificación del Juez o Tribunal a que se refiere el 561, sin haber hecho oposición a la denuncia, el Juez o Tribunal declarará la nulidad del título sustraído o extraviado, y lo comunicará al centro directivo oficial, compañía o particular de que proceda, ordenando la emisión de un duplicado a favor de la persona que resultare ser su legítimo dueño.
 
 Si dentro de los cinco años se presentase un tercer opositor, el ­término quedará en suspenso hasta que los Jueces o Tribunales re­suelvan.
 
-###### Art. 563.
+Art. 563.
 
 El duplicado llevará el mismo número que el título primitivo; expresará que se expidió por duplicado; producirá los mismos efectos que aquél, y será negociable con iguales condiciones.
 
 La expedición del duplicado anulará el título primitivo, y se hará constar así en los asientos o registros relativos a éste.
 
-###### Art. 564.
+Art. 564.
 
 Si la denuncia del desposeído tuviere por objeto, no sólo el pago del capital, dividendos o cupones, sino también impedir la negociación o transmisión en Bolsa de los efectos cotizables, se observarán, según los casos, las reglas establecidas para cada uno en los artículos anteriores.
 
-###### Art. 565.
+Art. 565.
 
 No obstante lo dispuesto en esta Sección, si el desposeído hubiese adquirido los títulos en Bolsa, y a la denuncia acompañara el certificado del Agente en el cual se fijasen y determinasen los títulos o efectos de manera que apareciese su identidad, antes de acudir al Juez o Tribunal podrá hacerlo al establecimiento o persona deudora, y aun a la Junta sindical del Colegio de Agentes, oponiéndose al pago y solicitando las publicaciones oportunas. En tal caso, el establecimiento o casa deudora y la Junta sindical estarán obligados a proceder como si el Juzgado o Tribunal les hubiere hecho la notificación de estar admitida y estimada la denuncia.
 
 Si el Juez o Tribunal, dentro del término de un mes, no ordenare la retención o publicación, quedará sin efecto la denuncia hecha por el desposeído, y el establecimiento o persona deudora y Junta sindical estarán libres de toda responsabilidad.
 
-###### Art. 566.
+Art. 566.
 
 Las disposiciones que preceden no serán aplicables a los billetes del Banco de España, ni a los de la misma clase emitidos por establecimientos sujetos a igual régimen, ni a los títulos al portador emitidos por el Estado, que se rijan por Leyes, Decretos o Reglamentos especiales.
 
@@ -2608,11 +2524,11 @@ Las disposiciones que preceden no serán aplicables a los billetes del Banco de 
 
 ###### De las cartas-órdenes de crédito
 
-###### Art. 567.
+Art. 567.
 
 Son cartas-órdenes de crédito las expedidas de comerciante a comerciante o para atender a una operación mercantil.
 
-###### Art. 568.
+Art. 568.
 
 Las condiciones esenciales de las cartas-órdenes de crédito serán:
 
@@ -2622,7 +2538,7 @@ Las condiciones esenciales de las cartas-órdenes de crédito serán:
 
 Las que no tengan alguna de estas últimas circunstancias serán consideradas como simples cartas de recomendación.
 
-###### Art. 569.
+Art. 569.
 
 El dador de una carta de crédito quedará obligado hacia la persona a cuyo cargo la dio, por la cantidad pagada en virtud de ella, dentro del máximum fijado en la misma.
 
@@ -2630,17 +2546,17 @@ Las cartas-órdenes de crédito no podrán ser protestadas aun cuando no fueren 
 
 El pagador tendrá derecho a exigir la comprobación de la identidad de la persona a cuyo favor se expidió la carta de crédito.
 
-###### Art. 570.
+Art. 570.
 
 El dador de una carta de crédito podrá anularla, poniéndolo en conocimiento del portador y de aquel a quien fuere dirigida.
 
-###### Art. 571.
+Art. 571.
 
 El portador de una carta de crédito reembolsará sin demora al dador la cantidad recibida.
 
 Si no lo hiciere, podrá exigírsele por acción ejecutiva, con el interés legal y el cambio corriente en la plaza en que se hizo el pago, sobre el lugar en que se verifique el reembolso.
 
-###### Art. 572.
+Art. 572.
 
 Si el portador de una carta de crédito no hubiere hecho uso de ella en el término convenido con el dador de la misma, o, en defecto de fijación de plazo, en el de seis meses, contados desde su fecha, en cualquier punto de Europa, y de doce en los de fuera de ella, quedará nula de hecho y de derecho.
 
@@ -2652,7 +2568,7 @@ Si el portador de una carta de crédito no hubiere hecho uso de ella en el térm
 
 ###### De los buques
 
-###### Art. 573.
+Art. 573.
 
 Los buques mercantes constituirán una propiedad que se podrá adquirir y transmitir por cualquiera de los medios reconocidos en el Derecho. La adquisición de un buque deberá constar en documento escrito, el cual no producirá efecto respecto a tercero si no se inscribe en el Registro Mercantil.
 
@@ -2662,15 +2578,15 @@ Faltando alguno de estos requisitos, se necesitará la posesión continuada de d
 
 El capitán no podrá adquirir por prescripción el buque que mande.
 
-###### Art. 574.
+Art. 574.
 
 Los constructores de buques podrán emplear los materiales y seguir, en lo relativo a su construcción y aparejos, los sistemas que más convengan a sus intereses. Los navieros y la gente de mar se sujetarán a lo que las Leyes y Reglamentos de Administración pública dispongan sobre navegación, aduanas, sanidad, seguridad de las naves, y demás objetos análogos.
 
-###### Art. 575.
+Art. 575.
 
 Los partícipes en la propiedad de un buque gozarán del derecho de tanteo y retracto en las ventas hechas a extraños; pero sólo podrán utilizarlo dentro de los nueve días siguientes a la inscripción de la venta en el Registro, y consignando el precio en el acto.
 
-###### Art. 576.
+Art. 576.
 
 Se entenderán siempre comprendidos en la venta del buque el aparejo, respetos, pertrechos y máquina, si fuere de vapor, pertenecientes a él, que se hallen a la sazón en el dominio del vendedor.
 
@@ -2678,13 +2594,13 @@ No se considerarán comprendidos en la venta las armas, las municiones de guerra
 
 El vendedor tendrá la obligación de entregar al comprador la certificación de la hoja de inscripción del buque en el Registro hasta la fecha de la venta.
 
-###### Art. 577.
+Art. 577.
 
 Si la enajenación del buque se verificase estando en viaje, corresponderán al comprador íntegramente los fletes que devengare en él desde que recibió el último cargamento, y será de su cuenta el pago de la tripulación y demás individuos que componen su dotación, correspondiente al mismo viaje.
 
 Si la venta se realizase después de haber llegado el buque al puerto de su destino, pertenecerán los fletes al vendedor y será de su cuenta el pago de la tripulación y demás individuos que componen su dotación, salvo, en uno y otro casos, el pacto en contrario.
 
-###### Art. 578.
+Art. 578.
 
 Si, hallándose el buque en viaje o en puerto extranjero, su dueño o dueños lo enajenaren voluntariamente, bien a españoles o a extranjeros con domicilio en capital o puerto de otra nación, la escritura de venta se otorgará ante el Cónsul de España del puerto en que rinda el viaje, y dicha escritura no surtirá efectos respecto de tercero, si no se inscribe en el Registro del Consulado. El Cónsul transmitirá inmediatamente copia auténtica de la escritura de compra y venta de la nave al Registro Mercantil del puerto en que se hallare inscrita y matriculada.
 
@@ -2694,7 +2610,7 @@ Cuando, hallándose el buque en viaje, se inutilizare para navegar, acudirá el 
 
 Si residieren en aquel punto el consignatario o el asegurador, o tuvieren allí representantes, deberán ser citados para que intervengan en las diligencias por cuenta de quien corresponda.
 
-###### Art. 579.
+Art. 579.
 
 Comprobado el daño del buque y la imposibilidad de su rehabilitación para continuar el viaje, se decretará la venta en pública subasta, con sujeción a las reglas siguientes:
 
@@ -2710,7 +2626,7 @@ El plazo que se señale para la subasta no podrá ser menor de veinte días.
 
 5.ª Si la venta se verificase estando la nave en el extranjero, se observarán las prescripciones especiales que rijan para estos casos.
 
-###### Art. 580.
+Art. 580.
 
 En toda venta judicial de un buque para pago de acreedores, tendrán prelación por el orden en que se enumeran:
 
@@ -2736,17 +2652,17 @@ Para gozar de esta preferencia los créditos contenidos en el presente número, 
 
 10.º La indemnización debida a los cargadores por el valor de los géneros embarcados que no se hubieren entregado a los consignatarios, o por averías sufridas de que sea responsable el buque, siempre que una y otras consten en sentencia judicial o arbitral.
 
-###### Art. 581.
+Art. 581.
 
 Si el producto de la venta no alcanzare a pagar a todos los acreedores comprendidos en un mismo número o grado, el remanente se repartirá entre ellos a prorrata.
 
-###### Art. 582.
+Art. 582.
 
 Otorgada e inscrita en el Registro Mercantil la escritura de venta judicial hecha en pública subasta, se reputarán extinguidas todas las demás responsabilidades del buque en favor de los acreedores.
 
 Pero si la venta fuere voluntaria y se hubiere hecho estando en viaje, los acreedores conservarán sus derechos contra el buque hasta que regrese al puerto de matrícula, y tres meses después de la inscripción de la venta en el Registro, o del regreso.
 
-###### Art. 583.
+Art. 583.
 
 Si encontrándose en viaje necesitare el capitán contraer alguna o algunas de las obligaciones expresadas en los números 8.º y 9.º del artículo 580, acudirá al Juez o Tribunal, si fuese en territorio español, y si no, al Cónsul de España, caso de haberlo, y en su defecto, al Juez o Tribunal o autoridad local correspondiente, presentando la certificación de la hoja de inscripción de que trata el artículo 612 y los documentos que acrediten la obligación contraída.
 
@@ -2754,13 +2670,13 @@ El Juez o Tribunal, el Cónsul o la autoridad local, en su caso, en vista del re
 
 La omisión de esta formalidad impondrá al capitán la responsabilidad personal de los créditos perjudicados por su causa.
 
-###### Art. 584.
+Art. 584.
 
 Los buques afectos a la responsabilidad de los créditos expresados en el artículo 580 podrán ser embargados y vendidos judicialmente, en la forma prevenida en el artículo 579, en el puerto en que se encuentren, a instancia de cualquiera de los acreedores; pero si estuvieren cargados y despachados para hacerse a la mar, no podrá verificarse el embargo sino por deudas contraídas para aprestar y avituallar el buque en aquel mismo viaje, y aun entonces cesará el embargo si cualquier interesado en la expedición diese fianza de que regresará el buque dentro del plazo fijado en la patente, obligándose, en caso contrario, aunque fuere fortuito, a satisfacer la deuda en cuanto sea legí­tima.
 
 Por deudas de otra clase cualquiera, no comprendidas en el citado artículo 580, sólo podrá ser embargado el buque en el puerto de su matrícula.
 
-###### Art. 585.
+Art. 585.
 
 Para todos los efectos del derecho sobre los que no se hiciere modificación o restricción por los preceptos de este Código, seguirán los buques su condición de bienes muebles.
 
@@ -2770,23 +2686,23 @@ Para todos los efectos del derecho sobre los que no se hiciere modificación o r
 
 ###### Sección primera. De los propietarios del buque y de los navieros
 
-###### Art. 586.
+Art. 586.
 
 El propietario del buque y el naviero serán civilmente responsables de los actos del capitán y de las obligaciones contraídas por éste para reparar, habilitar y avituallar el buque, siempre que el acreedor justifique que la cantidad reclamada se invirtió en beneficio del mismo.
 
 Se entiende por naviero la persona encargada de avituallar o representar el buque en el puerto en que se halle.
 
-###### Art. 587.
+Art. 587.
 
 El naviero será también civilmente responsable de las indemnizaciones en favor de tercero a que diere lugar la conducta del capitán en la custodia de los efectos que cargó en el buque; pero podrá eximirse de ella, haciendo abandono del buque con todas sus pertenencias y de los fletes que hubiere devengado en el viaje.
 
-###### Art. 588.
+Art. 588.
 
 Ni el propietario del buque ni el naviero responderán de las obligaciones que hubiere contraído el capitán, si éste se excediere de las atribuciones y facultades que le correspondan por razón de su cargo o le fueron conferidas por aquéllos.
 
 No obstante, si las cantidades reclamadas se invirtieron en beneficio del buque, la responsabilidad será de su propietario o naviero.
 
-###### Art. 589.
+Art. 589.
 
 Si dos o más personas fueren partícipes en la propiedad de un buque mercante, se presumirá constituida una compañía por los copropietarios.
 
@@ -2800,19 +2716,19 @@ La representación de la parte menor que haya en la propiedad, tendrá derecho a
 
 Por las deudas particulares de un partícipe en el buque, no podrá ser éste detenido, embargado ni ejecutado en su totalidad, sino que el procedimiento se contraerá a la porción que en el buque tuviere el deudor, sin poner obstáculo a la navegación.
 
-###### Art. 590.
+Art. 590.
 
 Los copropietarios de un buque serán civilmente responsables, en la proporción de su haber social, a las resultas de los actos del capitán, de que habla el artículo 587.
 
 Cada copropietario podrá eximirse de esta responsabilidad por el abandono ante Notario de la parte de propiedad del buque que le corresponda.
 
-###### Art. 591.
+Art. 591.
 
 Todos los copropietarios quedarán obligados, en la proporción de su respectiva propiedad, a los gastos de reparación del buque y a los demás que se lleven a cabo en virtud de acuerdo de la mayoría.
 
 Asimismo, responderán en igual proporción a los gastos de mantenimiento, equipo y pertrechamiento del buque, necesarios para la navegación.
 
-###### Art. 592.
+Art. 592.
 
 Los acuerdos de la mayoría respecto a la reparación, equipo y avituallamiento del buque en el puerto de salida obligarán a la minoría, a no ser que los socios en minoría renuncien a su participación, que deberán adquirir los demás copropietarios, previa tasación judicial del valor de la parte o partes cedidas.
 
@@ -2820,23 +2736,23 @@ También serán obligatorios para la minoría los acuerdos de la mayoría sobre 
 
 La venta del buque deberá verificarse en pública subasta, con sujeción a las prescripciones de la Ley de Enjuiciamiento Civil, a no ser que por unanimidad convengan en otra cosa los copropietarios, quedando siempre a salvo los derechos de tanteo y retracto consignados en el artículo 575.
 
-###### Art. 593.
+Art. 593.
 
 Los propietarios de un buque tendrán preferencia en su fletamento sobre los que no lo sean, en igualdad de condiciones y precio. Si concurriesen dos o más de ellos a reclamar este derecho, será preferido el que tenga mayor participación, y si tuvieren la misma, decidirá la suerte.
 
-###### Art. 594.
+Art. 594.
 
 Los socios copropietarios elegirán el gestor que haya de representarlos con el carácter de naviero.
 
 El nombramiento de director o naviero será revocable a voluntad de los asociados.
 
-###### Art. 595.
+Art. 595.
 
 El naviero, ya sea al mismo tiempo propietario del buque o ya gestor de un propietario o de una asociación de copropietarios, deberá tener aptitud para comerciar y hallarse inscrito en la matrícula de comerciantes de la provincia.
 
 El naviero representará la propiedad del buque y podrá, en nombre propio y con tal carácter, gestionar judicial y extrajudicialmente cuanto interese al comercio.
 
-###### Art. 596.
+Art. 596.
 
 El naviero podrá desempeñar las funciones de capitán del buque con sujeción, en todo caso, a lo dispuesto en el artículo 609.
 
@@ -2844,55 +2760,55 @@ Si dos o más copropietarios solicitaren para sí el cargo de capitán, decidir�
 
 Si la participación de los pretendientes fuere igual y hubiere empate, decidirá la suerte.
 
-###### Art. 597.
+Art. 597.
 
 El naviero elegirá y ajustará al capitán y contratará en nombre de los propietarios, los cuales quedarán obligados en todo lo que se refiere a reparaciones, pormenor de la dotación, armamento, provisiones de víveres y combustible y fletes del buque, y, en general, a cuanto concierna a las necesidades de la navegación.
 
-###### Art. 598.
+Art. 598.
 
 El naviero no podrá ordenar un nuevo viaje, ni ajustar para él nuevo flete, ni asegurar el buque sin autorización de su propietario o acuerdo de la mayoría de los copropietarios, salvo si en el acta de su nombramiento se le hubieren concedido estas facultades.
 
 Si contratare el seguro sin autorización para ello, responderá subsidiariamente de la solvencia del asegurador.
 
-###### Art. 599.
+Art. 599.
 
 El naviero gestor de una asociación rendirá cuenta a sus asociados del resultado de cada viaje del buque, sin perjuicio de tener siempre a disposición de los mismos los libros y la correspondencia relativos al buque y a sus expediciones.
 
-###### Art. 600.
+Art. 600.
 
 Aprobada la cuenta del naviero gestor por mayoría relativa, los copropietarios satisfarán la parte de gastos proporcional a su participación, sin perjuicio de las acciones civiles o criminales que la minoría crea deber entablar posteriormente.
 
 Para hacer efectivo el pago, los navieros gestores tendrán la acción ejecutiva, que se despachará en virtud del acuerdo de la mayoría y sin otro trámite que el reconocimiento de las firmas de los que votaron el acuerdo.
 
-###### Art. 601.
+Art. 601.
 
 Si hubiere beneficios, los copropietarios podrán reclamar del naviero gestor el importe correspondiente a su participación por acción ejecutiva, sin otro requisito que el reconocimiento de las firmas del acta de aprobación de la cuenta.
 
-###### Art. 602.
+Art. 602.
 
 El naviero indemnizará al capitán de todos los gastos que con fondos propios o ajenos hubiere hecho en utilidad del buque.
 
-###### Art. 603.
+Art. 603.
 
 Antes de hacerse el buque a la mar, podrá el naviero despedir a su arbitrio al capitán e individuos de la tripulación cuyo ajuste no tenga tiempo o viaje determinado, pagándoles los sueldos devengados según sus contratas, y sin indemnización alguna, a no mediar sobre ello pacto expreso y determinado.
 
-###### Art. 604.
+Art. 604.
 
 Si el capitán u otro individuo de la tripulación fueren despedidos durante el viaje, percibirán su salario hasta que regresen al puerto donde se hizo el ajuste, a menos que hubiere justo motivo para la despedida; todo con arreglo a los artículos 636 y siguientes de este Código.
 
-###### Art. 605.
+Art. 605.
 
 Si los ajustes de capitán e individuos de la tripulación con el naviero tuvieren tiempo o viaje determinado, no podrán ser despedidos hasta el cumplimiento de sus contratos, sino por causa de insubordinación en materia grave, robo, hurto, embriaguez habitual o perjuicio causado al buque o a su cargamento por malicia o negligencia manifiesta o probada.
 
-###### Art. 606.
+Art. 606.
 
 Siendo copropietario del buque el capitán, no podrá ser despedido sin que el naviero le reintegre del valor de su porción social, que en defecto de convenio de las partes, se estimará por peritos nombrados en la forma que establece la Ley de Enjuiciamiento Civil.
 
-###### Art. 607.
+Art. 607.
 
 Si el capitán copropietario hubiere obtenido el mando del buque por pacto especial expreso en el acta de la sociedad, no podrá ser privado de su cargo sino por las causas comprendidas en el artículo 605.
 
-###### Art. 608.
+Art. 608.
 
 En caso de venta voluntaria del buque, caducará todo contrato entre el naviero y el capitán, reservándose a éste su derecho a la indemnización que le corresponda, según los pactos celebrados con el naviero.
 
@@ -2900,13 +2816,13 @@ El buque vendido quedará afecto a la seguridad del pago de dicha indemnización
 
 ###### Sección segunda. De los capitanes y de los patrones de buque
 
-###### Art. 609.
+Art. 609.
 
 Los capitanes y patrones deberán ser españoles, tener aptitud legal para obligarse con arreglo a este Código, hacer constar la pericia, capacidad y condiciones necesarias para mandar y dirigir el buque, según establezcan las leyes, ordenanzas o reglamentos de marina o navegación, y no estar inhabilitados con arreglo a ellos para el ejercicio del cargo.
 
 Si el dueño de un buque quisiere ser su capitán careciendo de aptitud legal para ello, se limitará a la administración económica del buque y encomendará la navegación a quien tenga la aptitud que exigen dichas ordenanzas y reglamentos.
 
-###### Art. 610.
+Art. 610.
 
 Serán inherentes al cargo de capitán o patrón de buques las facultades siguientes:
 
@@ -2922,7 +2838,7 @@ Serán inherentes al cargo de capitán o patrón de buques las facultades siguie
 
 6.ª Disponer en iguales casos de urgencia, estando en viaje, las reparaciones en el casco y máquinas del buque y su aparejo y pertrechos que sean absolutamente precisas para que pueda continuar y concluir su viaje; pero si llegase a un punto en que existiese consignatario del buque, obrará de acuerdo con éste.
 
-###### Art. 611.
+Art. 611.
 
 Para atender a las obligaciones mencionadas en el artículo anterior, el capitán, cuando no tuviere fondos ni esperase recibirlos del naviero, se los procurará según el orden sucesivo que se expresa:
 
@@ -2938,7 +2854,7 @@ Para atender a las obligaciones mencionadas en el artículo anterior, el capitá
 
 En estos dos últimos casos habrá de acudir a la autoridad judicial del puerto, siendo en España, y al Cónsul español, hallándose en el extranjero; y en donde no le hubiere, a la autoridad local, procediendo con arreglo a lo dispuesto en el artículo 583 y a lo establecido en la Ley de Enjuiciamiento Civil.
 
-###### Art. 612.
+Art. 612.
 
 Serán inherentes al cargo de capitán las obligaciones que siguen:
 
@@ -2982,23 +2898,23 @@ Los peritos serán nombrados, uno por el capitán del buque y otro por los que p
 
 16. Cumplir las obligaciones que impusieren las leyes y los reglamentos de navegación, aduanas, sanidad u otros.
 
-###### Art. 613.
+Art. 613.
 
 El capitán que navegare a flete común o al tercio no podrá hacer por su cuenta negocio alguno separado, y, si lo hiciere, la utilidad que resulte pertenecerá a los demás interesados y las pérdidas cederán en su perjuicio particular.
 
-###### Art. 614.
+Art. 614.
 
 El capitán que, habiendo concertado un viaje, dejare de cumplir su empeño, sin mediar accidente fortuito o caso de fuerza mayor que se lo impida, indemnizará todos los daños que por esta causa irrogue, sin perjuicio de las sanciones penales a que hubiere lugar.
 
-###### Art. 615.
+Art. 615.
 
 Sin consentimiento del naviero, el capitán no podrá hacerse sustituir por otra persona, y, si lo hiciere, además de quedar responsable de todos los actos del sustituto y obligado a las indemnizaciones expresadas en el artículo anterior, podrán ser uno y otro destituidos por el naviero.
 
-###### Art. 616.
+Art. 616.
 
 Si se consumieran las provisiones y combustibles del buque antes de llegar al puerto de su destino, el capitán dispondrá, de acuerdo con los oficiales del mismo, arribar al más inmediato, para reponerse de uno y otro; pero, si hubiera a bordo personas que tuviesen víveres de su cuenta, podrá obligarles a que los entreguen para el consumo común de cuantos se hallen a bordo, abonando su importe en el acto o, a lo más, en el primer puerto donde arribare.
 
-###### Art. 617.
+Art. 617.
 
 El capitán no podrá tomar dinero a la gruesa sobre el cargamento, y si lo hiciere, será ineficaz el contrato.
 
@@ -3006,7 +2922,7 @@ Tampoco podrá tomarlo para sus propias negociaciones sobre el buque, sino por l
 
 En caso de contravención a este artículo, serán de cargo privativo del capitán el capital, réditos y costas, y el naviero podrá, además, despedirlo.
 
-###### Art. 618.
+Art. 618.
 
 El capitán será responsable civilmente para con el naviero y éste para con los terceros que hubieren contratado con él:
 
@@ -3028,33 +2944,33 @@ No le eximirá de esta responsabilidad excepción alguna.
 
 8.º De los que resulten por inobservancia de las prescripciones del Reglamento de situaciones de luces y maniobras para evitar abordajes.
 
-###### Art. 619.
+Art. 619.
 
 El capitán responderá del cargamento desde que se hiciere entrega de él en el muelle o al costado a flote en el puerto en donde se cargue, hasta que lo entregue en la orilla o en el muelle del puerto de la descarga, a no haberse pactado expresamente otra cosa.
 
-###### Art. 620.
+Art. 620.
 
 No será responsable el capitán de los daños que sobrevinieren al buque o al cargamento por fuerza mayor; pero lo será siempre, sin que valga pacto en contrario, de los que se ocasionen por sus propias faltas.
 
 Tampoco será personalmente responsable el capitán de las obligaciones que hubiere contraído para atender a la reparación, habilitación y avituallamiento del buque, las cuales recaerán sobre el naviero, a no ser que aquél hubiere comprometido terminantemente su propia responsabilidad o suscrito letra o pagaré a su nombre.
 
-###### Art. 621.
+Art. 621.
 
 El capitán que tome dinero sobre el casco, máquina o aparejo o pertrecho del buque, o empeñe o venda mercaderías o provisiones, fuera de los casos y sin las formalidades prevenidas en este Código, responderá del capital, réditos y costas, e indemnizará los perjuicios que ocasione.
 
 El que cometa fraude en sus cuentas, reembolsará la cantidad defraudada y quedará sujeto a lo que disponga el Código Penal.
 
-###### Art. 622.
+Art. 622.
 
 Si, estando de viaje, llegare a noticia del capitán que habían aparecido corsarios o buques de guerra contra su pabellón, estará obligado a arribar al puerto neutral más inmediato, dar cuenta a su naviero o cargadores y esperar la ocasión de navegar en conserva, o a que pase el peligro, o a recibir órdenes terminantes del naviero o de los cargadores.
 
-###### Art. 623.
+Art. 623.
 
 Si se viere atacado por algún corsario, y, después de haber procurado evitar el encuentro y de haber resistido la entrega de los efectos del buque o su cargamento, le fueren tomados violentamente, o se viere en la necesidad de entregarlos, formalizará de ello asiento en su libro de cargamento y justificará el hecho ante la autoridad competente en el primer puerto donde arribe.
 
 Justificada la fuerza mayor, quedará exento de responsabilidad.
 
-###### Art. 624.
+Art. 624.
 
 El capitán que hubiese corrido temporal o considerase haber sufrido la carga daño o avería, hará sobre ello protesta ante la autoridad competente, en el primer puerto donde arribe, dentro de las veinticuatro horas siguientes a su llegada, y la ratificará dentro del mismo término luego que llegue al punto de su destino, procediendo enseguida a la justificación de los hechos, sin poder abrir las escotillas hasta haberla verificado.
 
@@ -3064,7 +2980,7 @@ La autoridad, o el Cónsul en el extranjero, comprobará los hechos referidos, r
 
 La declaración del capitán hará fe si estuviere conforme con las de la tripulación y pasajeros; si discordare, se estará a lo que resulte de éstas, salvo siempre la prueba en contrario.
 
-###### Art. 625.
+Art. 625.
 
 El capitán, bajo su responsabilidad personal, así que llegue al puerto de su destino, obtenga el permiso necesario de las oficinas de sanidad y aduanas y cumpla las demás formalidades que los reglamentos de la Administración exijan, hará entrega del cargamento, sin desfalco, a los consignatarios y, en su caso, del buque, aparejos y fletes al naviero.
 
@@ -3072,7 +2988,7 @@ Si, por ausencia del consignatario o por no presentarse portador legítimo de lo
 
 ###### Sección tercera. De los oficiales y tripulación del buque
 
-###### Art. 626.
+Art. 626.
 
 Para ser piloto será necesario:
 
@@ -3080,27 +2996,27 @@ Para ser piloto será necesario:
 
 2.º No estar inhabilitado, con arreglo a ellos, para el desempeño de su cargo.
 
-###### Art. 627.
+Art. 627.
 
 El piloto, como segundo jefe del buque, y mientras el naviero no acuerde otra cosa, sustituirá al capitán en los casos de ausencia, enfermedad o muerte, y entonces asumirá todas sus atribuciones, obligaciones y responsabilidades.
 
-###### Art. 628.
+Art. 628.
 
 El piloto deberá ir provisto de las cartas de los mares en que va a navegar, de las tablas e instrumentos de reflexión que están en uso y son necesarios para el desempeño de su cargo, siendo responsable de los accidentes a que diere lugar por su omisión en esta parte.
 
-###### Art. 629.
+Art. 629.
 
 El piloto llevará particularmente y por sí un libro foliado y sellado en todas sus hojas, denominado «Cuaderno de bitácora», con nota al principio, expresiva del número de las que contenga, firmado por la autoridad competente, y en él registrará diariamente las distancias, los rumbos navegados, la variación de la aguja, el abatimiento, la dirección y fuerza del viento, el estado de la atmósfera y del mar, el aparejo que se lleve largo, la latitud y longitud observadas, el número de hornos encendidos, la presión del vapor, el número de revoluciones y, bajo el nombre de «Acaecimientos», las maniobras que se ejecuten, los encuentros con otros buques y todos los particulares y accidentes que ocurran durante la navegación.
 
-###### Art. 630.
+Art. 630.
 
 Para variar de rumbo y tomar el más conveniente al buen viaje del buque, se pondrá de acuerdo el piloto con el capitán. Si éste se opusiere, el piloto le expondrá las observaciones convenientes en presencia de los demás oficiales de mar. Si todavía insistiere el capitán en su resolución negativa, el piloto hará la oportuna protesta, firmada por él y por otro de los oficiales, en el libro de navegación, y obedecerá al capitán, quien será el único responsable de las consecuencias de su disposición.
 
-###### Art. 631.
+Art. 631.
 
 El piloto responderá de todos los perjuicios que se causaren al buque y al cargamento por su descuido e impericia, sin perjuicio de la responsabilidad criminal a que hubiere lugar, si hubiere mediado delito o falta.
 
-###### Art. 632.
+Art. 632.
 
 Serán obligaciones del contramaestre:
 
@@ -3128,11 +3044,11 @@ Respecto de los maquinistas, regirán las reglas siguientes:
 
 6.ª Llevará un libro o registro titulado «Cuaderno de máquinas», en el cual se anotarán todos los datos referentes al trabajo de las máquinas; como son, por ejemplo, el número de hornos encendidos, las presiones del vapor en las calderas y cilindros, el vacío en el condensador, las temperaturas, el grado de saturación del agua en las calderas, el consumo de combustible y de materias lubricadoras, y, bajo el epígrafe de «Ocurrencias notables», las averías y descom­posiciones que ocurran en máquinas y calderas, las causas que las produjeron y los medios empleados para repararlas; también se indicarán, tomando los datos del «Cuaderno de bitácora», la fuerza y dirección del viento, el aparejo largo y el andar del buque.
 
-###### Art. 633.
+Art. 633.
 
 El contramaestre tomará el mando del buque en caso de imposibilidad o inhabilitación del capitán y piloto, asumiendo entonces sus atribuciones y responsabilidad.
 
-###### Art. 634.
+Art. 634.
 
 El capitán podrá componer la tripulación de su buque con el número de hombres que considere conveniente, y, a falta de marineros españoles, podrá embarcar extranjeros avecindados en el país, sin que su número pueda exceder de la quinta parte de la tripulación. Cuando en puertos extranjeros no encuentre el capitán suficiente número de tripulantes nacionales, podrá completar la tripulación con extranjeros, con anuencia del Cónsul o autoridades de Marina.
 
@@ -3144,7 +3060,7 @@ Teniendo el libro los requisitos prevenidos en el artículo 612, y no apareciend
 
 Cada individuo de la tripulación podrá exigir al capitán una copia, firmada por éste, de la contrata y de la liquidación de sus haberes, tales como resulten del libro.
 
-###### Art. 635.
+Art. 635.
 
 El hombre de mar contratado para servir en un buque no podrá rescindir su empeño ni dejar de cumplirlo sino por impedimento legítimo que le hubiere sobrevenido.
 
@@ -3156,11 +3072,11 @@ Además, perderá los salarios que hubiere devengado en su primer empeño, a ben
 
 El capitán que, sabiendo que el hombre de mar está al servicio de otro buque, le hubiere nuevamente contratado sin exigirle el permiso de que tratan los párrafos anteriores, responderá subsidiariamente al del buque a que primero pertenecía el hombre de mar, por la parte que éste no pudiere satisfacer de la indemnización de que trata el párrafo tercero de este artículo.
 
-###### Art. 636.
+Art. 636.
 
 No constando el tiempo determinado por el cual se ajustó un hombre de mar, no podrá ser despedido hasta la terminación del viaje de ida y vuelta al puerto de su matrícula.
 
-###### Art. 637.
+Art. 637.
 
 El capitán tampoco podrá despedir al hombre de mar durante el tiempo de su contrata, sino por justa causa, reputándose tal cualquiera de las siguientes:
 
@@ -3182,7 +3098,7 @@ Esta indemnización saldrá de la masa de los fondos del buque, si el capitán h
 
 Comenzada la navegación, durante ésta y hasta concluido el viaje, no podrá el capitán abandonar a hombre alguno de su tripulación en tierra ni en mar, a menos de que, como reo de algún delito, proceda su prisión y entrega a la autoridad competente en el primer puerto de arribada, caso para el capitán obligatorio.
 
-###### Art. 638.
+Art. 638.
 
 Si, contratada la tripulación, se revocare el viaje por voluntad del naviero o de los fletadores antes o después de haberse hecho el buque a la mar, o se diere al buque por igual causa distinto destino de aquel que estaba determinado en el ajuste de la tripulación, será ésta indemnizada por la rescisión del contrato, según los casos, a saber:
 
@@ -3198,11 +3114,11 @@ Si aceptaren la alteración y el viaje por la mayor distancia o por otras circun
 
 Si la revocación o alteración del viaje procediere de los cargadores o fletadores, el naviero tendrá derecho a reclamarles la indemnización que corresponda en justicia.
 
-###### Art. 639.
+Art. 639.
 
 Si la revocación del viaje procediere de justa causa independiente de la voluntad del naviero y cargadores y el buque no hubiere salido del puerto, los individuos de la tripulación no tendrán otro derecho que el de cobrar los salarios devengados hasta el día en que se hizo la revocación.
 
-###### Art. 640.
+Art. 640.
 
 Serán causas justas para la revocación del viaje:
 
@@ -3216,7 +3132,7 @@ Serán causas justas para la revocación del viaje:
 
 5.ª La inhabilitación del buque para navegar.
 
-###### Art. 641.
+Art. 641.
 
 Si después de emprendido el viaje ocurriere alguna de las tres primeras causas expresadas en el artículo anterior, serán pagados los hombres de mar en el puerto a donde el capitán creyere conveniente arribar en beneficio del buque y cargamento, según el tiempo que hayan servido en él; pero si el buque hubiere de continuar su viaje, podrán el capitán y la tripulación exigirse mutuamente el cumplimiento del contrato.
 
@@ -3224,23 +3140,23 @@ En el caso de ocurrir la causa cuarta se continuará pagando a la tripulación l
 
 En el caso quinto la tripulación no tendrá más derecho que el de cobrar los salarios devengados; mas si la inhabilitación del buque procediere de descuido o impericia del capitán, del maquinista o del piloto, indemnizarán a la tripulación de los perjuicios sufridos, salva siempre la responsabilidad criminal a que hubiere lugar.
 
-###### Art. 642.
+Art. 642.
 
 Navegando la tripulación a la parte, no tendrá derecho, por causa de revocación, demora o mayor extensión de viaje, más que a la parte proporcional que le corresponda en la indemnización que hagan al fondo común del buque las personas responsables de aquellas ocurrencias.
 
-###### Art. 643.
+Art. 643.
 
 Si el buque y su carga se perdieren totalmente por apre­samiento o naufragio, quedará extinguido todo derecho, así por parte de la tripulación para reclamar salario alguno como por la del naviero para el reembolso de las anticipaciones hechas.
 
 Si se salvare alguna parte del buque o del cargamento, o de uno y otro, la tripulación ajustada a sueldo, incluso el capitán, conservará su derecho sobre el salvamento hasta donde alcancen, así los restos del buque como el importe de los fletes de la carga salvada; mas los marineros que naveguen a la parte del flete no tendrán derecho alguno sobre el salvamento del casco, sino sobre la parte del flete salvado. Si hubieren trabajado para recoger los restos del buque náufrago, se les abonará sobre el valor de lo salvado una gratificación proporcionada a los esfuerzos hechos y a los riesgos arrastrados para conseguir el salvamento.
 
-###### Art. 644.
+Art. 644.
 
 El hombre de mar que enfermare no perderá su derecho al salario durante la navegación, a no proceder la enfermedad de un acto suyo culpable. De todos modos, se suplirá del fondo común el gasto de la asistencia y curación, a calidad de reintegro.
 
 Si la dolencia procediere de herida recibida en servicio o defensa del buque, el hombre de mar será asistido y curado por cuenta del fondo común, deduciéndose ante todo de los productos del flete los gastos de asistencia y curación.
 
-###### Art. 645.
+Art. 645.
 
 Si el hombre de mar muriese durante la navegación, se abonará a sus herederos lo ganado y no percibido de su haber, según su ajuste y la ocasión de su muerte, a saber:
 
@@ -3254,13 +3170,13 @@ Si la muerte hubiere ocurrido en defensa del buque, el hombre de mar será consi
 
 En igual forma se considerará presente al hombre de mar apresado defendiendo el buque para gozar de los mismos beneficios que los demás; pero habiéndolo sido por descuido u otro accidente sin relación con el servicio sólo percibirá los salarios devengados hasta el día de su apresamiento.
 
-###### Art. 646.
+Art. 646.
 
 El buque con sus máquinas, aparejo, pertrechos y fletes estará afecto a la responsabilidad de los salarios devengados por la tripulación ajustada a sueldo o por viaje, debiéndose hacer la liquidación y pago en el intermedio de una expedición a otra.
 
 Emprendida una nueva expedición, perderán la preferencia los créditos de aquella clase procedentes de la anterior.
 
-###### Art. 647.
+Art. 647.
 
 Los oficiales y la tripulación del buque quedarán libres de todo compromiso, si lo estiman oportuno, en los casos siguientes:
 
@@ -3270,23 +3186,23 @@ Los oficiales y la tripulación del buque quedarán libres de todo compromiso, s
 
 3.º Si el buque cambiase de propietario o de capitán.
 
-###### Art. 648.
+Art. 648.
 
 Se entenderá por dotación de un buque el conjunto de todos los individuos embarcados, de capitán a paje, necesarios para su dirección, maniobras y servicios, y por lo tanto estarán comprendidos en la dotación la tripulación, los pilotos, maquinistas, fogoneros y demás cargos de a bordo no especificados; pero no lo estarán los pasajeros ni los individuos que el buque llevare de transporte.
 
 ###### Sección cuarta. De los sobrecargos
 
-###### Art. 649.
+Art. 649.
 
 Los sobrecargos desempeñarán a bordo las funciones administrativas que les hubieran conferido el naviero o los cargadores; llevarán la cuenta y razón de sus operaciones en un libro que tendrá las mismas circunstancias y requisitos exigidos al de contabilidad del capitán y respetarán a éste en sus atribuciones como jefe de la embarca­ción.
 
 Las facultades y responsabilidades del capitán cesan con la presencia del sobrecargo en cuanto a la parte de administración legítimamente conferida a éste, subsistiendo para todas las gestiones que son inseparables de su autoridad y empleo.
 
-###### Art. 650.
+Art. 650.
 
 Serán aplicables a los sobrecargos todas las disposiciones contenidas en la sección segunda del título III, libro II, sobre capacidad, modo de contratar y responsabilidad de los factores.
 
-###### Art. 651.
+Art. 651.
 
 Los sobrecargos no podrán hacer, sin autorización o pacto expreso, negocio alguno por cuenta propia durante su viaje, fuera del de la pacotilla que, por costumbre del puerto donde se hubiere despachado el buque, les sea permitido.
 
@@ -3300,7 +3216,7 @@ Tampoco podrán invertir en el viaje de retorno más que el producto de la pacot
 
 ###### § 1.º De las formas y efectos del contrato de fletamento
 
-###### Art. 652.
+Art. 652.
 
 El contrato de fletamento deberá extenderse por duplicado en póliza firmada por los contratantes, y cuando alguno no sepa o no pueda, por dos testigos a su ruego.
 
@@ -3328,11 +3244,11 @@ La póliza de fletamento contendrá, además de las condiciones libremente estip
 
 11. Las estadías y sobreestadías que habrán de contarse y lo que por cada una de ellas se hubiere de pagar.
 
-###### Art. 653.
+Art. 653.
 
 Si se recibiere el cargamento sin haber firmado la póliza, el contrato se entenderá celebrado con arreglo a lo que resulte del conocimiento, único título, en orden a la carga, para fijar los derechos y obligaciones del naviero, del capitán y del fletador.
 
-###### Art. 654.
+Art. 654.
 
 Las pólizas del fletamento contratado con intervención del corredor que certifique la autenticidad de las firmas de los contratantes por haberse puesto en su presencia harán prueba plena en juicio, y si resultare entre ellas discordancia, se estará a la que concuerde con la que el Corredor deberá conservar en su registro, si éste estuviere con arreglo a derecho.
 
@@ -3340,15 +3256,15 @@ También harán fe las pólizas, aun cuando no haya intervenido Corredor, siempr
 
 No habiendo intervenido Corredor en el fletamento ni reconociéndose las firmas, se decidirán las dudas por lo que resulte del conocimiento, y a falta de éste, por las pruebas que suministren las partes.
 
-###### Art. 655.
+Art. 655.
 
 Los contratos de fletamento celebrados por el capitán en ausencia del naviero serán válidos y eficaces aun cuando al celebrarlos hubiera obrado en contravención a las órdenes e instrucciones del naviero o fletante; pero quedará a éste expedita la acción contra el capitán para el resarcimiento de perjuicios.
 
-###### Art. 656.
+Art. 656.
 
 Si en la póliza de fletamento no constare el plazo en que hubieren de verificarse la carga y la descarga, se seguirá el uso del puerto donde se ejecuten estas operaciones. Pasado el plazo estipulado o el de costumbre, y no constando en el contrato de fletamento cláusula expresa que fije la indemnización de la demora, tendrá derecho el capitán a exigir las estadías y sobreestadías que hayan transcurrido en cargar y descargar.
 
-###### Art. 657.
+Art. 657.
 
 Si durante el viaje quedare el buque inservible, el capitán estará obligado a fletar a su costa otro en buenas condiciones que reciba la carga y la portee a su destino, a cuyo efecto tendrá obligación de buscar buque no sólo en el puerto de arribada, sino en los inmediatos hasta la distancia de 150 kilómetros.
 
@@ -3358,7 +3274,7 @@ La misma autoridad obligará por la vía de apremio al capitán a que, por su cu
 
 Si el capitán, a pesar de su diligencia, no encontrare buque para el flete, depositará la carga a disposición de los cargadores, a quienes dará cuenta de lo ocurrido en la primera ocasión que se le presente, regulándose en estos casos el flete por la distancia recorrida por el buque, sin que haya lugar a indemnización alguna.
 
-###### Art. 658.
+Art. 658.
 
 El flete se devengará según las condiciones estipuladas en el contrato, y si no estuvieren expresas o fueren dudosas, se observarán las reglas siguientes:
 
@@ -3368,7 +3284,7 @@ El flete se devengará según las condiciones estipuladas en el contrato, y si n
 
 3.ª Si los fletes se ajustaren por peso, se hará el pago por el peso bruto, incluyendo los envases, como barricas o cualquier otro objeto en que vaya contenida la carga.
 
-###### Art. 659.
+Art. 659.
 
 Devengarán flete las mercancías vendidas por el capitán para atender a la reparación indispensable del casco, maquinaria o aparejo, o para necesidades imprescindibles y urgentes.
 
@@ -3380,45 +3296,45 @@ El precio de estas mercaderías se fijará según el éxito de la expedición, a
 
 La misma regla se observará en el abono del flete, que será entero si el buque llegare a su destino, y en proporción de la distancia recorrida, si se hubiere perdido antes.
 
-###### Art. 660.
+Art. 660.
 
 No devengarán flete las mercaderías arrojadas al mar por razón de salvamento común; pero su importe será considerado como avería gruesa, contándose aquél en proporción a la distancia recorrida cuando fueron arrojadas.
 
-###### Art. 661.
+Art. 661.
 
 Tampoco devengarán flete las mercaderías que se hubieren perdido por naufragio o varada, ni las que fueren presa de piratas o enemigos.
 
 Si se hubiere recibido el flete por adelantado, se devolverá, a no mediar pacto en contrario.
 
-###### Art. 662.
+Art. 662.
 
 Rescatándose el buque o las mercaderías, o salvándose los efectos del naufragio, se pagará el flete que corresponda a la distancia recorrida por el buque porteando la carga, y si reparado la llevare hasta el puerto del destino, se abonará el flete por entero, sin perjuicio de lo que corresponda sobre la avería.
 
-###### Art. 663.
+Art. 663.
 
 Las mercaderías que sufran deterioro o disminución por vicio propio o mala calidad y condición de los envases, o por caso fortuito, devengarán el flete íntegro y tal como se hubiere estipulado en el contrato de fletamento.
 
-###### Art. 664.
+Art. 664.
 
 El aumento natural que en peso o medida tengan las mercaderías cargadas en el buque cederá en beneficio del dueño y devengará el flete correspondiente fijado en el contrato para las mismas.
 
-###### Art. 665.
+Art. 665.
 
 El cargamento estará especialmente afecto al pago de los fletes, de los gastos y derechos causados por el mismo, que deban reembolsar los cargadores, y de la parte que pueda corresponderle en avería gruesa; pero no será lícito al capitán dilatar la descarga por recelo de que deje de cumplirse esta obligación.
 
 Si existiere motivo de desconfianza, el Juez o Tribunal, a instancia del capitán, podrá acordar el depósito de las mercaderías hasta que sea completamente reintegrado.
 
-###### Art. 666.
+Art. 666.
 
 El capitán podrá solicitar la venta del cargamento en la proporción necesaria para el pago de flete, gastos y averías que le correspondan, reservándose el derecho de reclamar el resto de lo que por estos conceptos le fuere debido, si lo realizado por la venta no bastase a cubrir su crédito.
 
-###### Art. 667.
+Art. 667.
 
 Los efectos cargados estarán obligados preferentemente a la responsabilidad de sus fletes y gastos durante veinte días, a contar desde su entrega o depósito. Durante este plazo se podrá solicitar la venta de los mismos, aunque haya otros acreedores y ocurra el caso de quiebra del cargador o del consignatario.
 
 Este derecho no podrá ejercitarse, sin embargo, sobre los efectos que después de la entrega hubiesen pasado a una tercera persona, sin malicia de ésta y por título oneroso.
 
-###### Art. 668.
+Art. 668.
 
 Si el consignatario no fuese hallado, o se negare a recibir el cargamento, deberá el Juez o Tribunal, a instancia del capitán, decretar su depósito y disponer la venta de lo que fuere necesario para el pago de los fletes y demás gastos que pesaren sobre él.
 
@@ -3426,7 +3342,7 @@ Asimismo tendrá lugar la venta cuando los efectos depositados ofrecieren riesgo
 
 ###### § 2.º De los derechos y obligaciones del fletante
 
-###### Art. 669.
+Art. 669.
 
 El fletante o el capitán se atendrá en los contratos de fletamento a la cabida que tenga el buque o a la expresamente designada en su matrícula, no tolerándose más diferencia que la de 2 por 100 entre la manifestada y la que tenga en realidad.
 
@@ -3438,31 +3354,31 @@ Si por el contrario fueren varios los contratos de fletamento y por falta de cab
 
 No apareciendo esta prioridad podrán cargar, si les conviniere, a prorrata de las cantidades de peso o extensión que cada uno haya contratado, y quedará el fletante obligado al resarcimiento de daños y perjuicios.
 
-###### Art. 670.
+Art. 670.
 
 Si, recibida por el fletante una parte de carga, no encontrare la que falte para formar al menos las tres quintas partes de las que puede portear el buque al precio que hubiere fijado, podrá sustituir para el transporte otro buque visitado y declarado a propósito para el mismo viaje, siendo de su cuenta los gastos de transbordo y el aumento, si lo hubiere, en el precio de flete. Si no fuere posible esta sustitución, emprenderá el viaje en el plazo convenido, y no habiéndolo, a los quince días de haber comenzado la carga, si no se ha estipulado otra cosa.
 
 Si el dueño de la parte embarcada le procurase carga a los mismos precios y con iguales o proporcionadas condiciones a las que aceptó en la recibida, no podrá el fletante o capitán negarse a aceptar el resto del cargamento; y si lo resistiese, tendrá derecho el cargador a exigir que se haga a la mar el buque con la carga que tuviera a bordo.
 
-###### Art. 671.
+Art. 671.
 
 Cargadas las tres quintas partes del buque, el fletante no podrá, sin consentimiento de los fletadores o cargadores, sustituir con otro el designado en el contrato, so pena de constituirse por ello responsable de todos los daños y perjuicios que sobrevengan durante el viaje al cargamento de los que no hubieren consentido la sustitución.
 
-###### Art. 672.
+Art. 672.
 
 Fletado un buque por entero, el capitán no podrá, sin consentimiento del fletador, recibir carga de otra persona; y si lo hiciere, podrá dicho fletador obligarle a desembarcarla y a que le indemnice los perjuicios que por ello se le sigan.
 
-###### Art. 673.
+Art. 673.
 
 Serán de cuenta del fletante todos los perjuicios que sobrevengan al fletador por retardo voluntario del capitán en emprender el viaje, según las reglas que van prescritas, siempre que fuera requerido notarial o judicialmente a hacerse a la mar en tiempo oportuno.
 
-###### Art. 674.
+Art. 674.
 
 Si el fletador llevase al buque más carga que la contratada, podrá admitírsele el exceso de flete con arreglo al precio estipulado en el contrato, pudiendo colocarse con buena estiba sin perjudicar a los demás cargadores; pero si para colocarla hubiere de faltarse a las buenas condiciones de estiba, deberá el capitán rechazarla, o desembarcarla a costa del propietario.
 
 Del mismo modo, el capitán podrá, antes de salir del puerto, echar en tierra las mercaderías introducidas a bordo clandestinamente, o portearlas, si pudiera hacerlo con buena estiba, exigiendo por razón de flete el precio más alto que hubiere pactado en aquel viaje.
 
-###### Art. 675.
+Art. 675.
 
 Fletado el buque para recibir la carga en otro puerto, se presentará el capitán al consignatario designado en su contrato; y si no le entregare la carga, dará aviso al fletador, cuyas instrucciones esperará, corriendo entre tanto las estadías convenidas o las que fueren de uso en el puerto, si no hubiere sobre ello pacto expreso en contrario.
 
@@ -3472,59 +3388,59 @@ El fletador pagará el flete por entero, descontando el que haya devengado por l
 
 Lo mismo se observará cuando el buque fletado de ida y vuelta no sea habilitado de carga para su retorno.
 
-###### Art. 676.
+Art. 676.
 
 Perderá el capitán el flete e indemnizará a los cargadores siempre que éstos prueben, aun contra el acta de reconocimiento, si se hubiere practicado en el puerto de salida, que el buque no se hallaba en disposición para navegar, al recibir la carga.
 
-###### Art. 677.
+Art. 677.
 
 Subsistirá el contrato de fletamento si, careciendo el capitán de instrucciones del fletador, sobreviniere durante la navegación declaración de guerra o bloqueo. En tal caso, el capitán deberá dirigirse al puerto neutral y seguro más cercano, pidiendo y aguardando órdenes del cargador, y los gastos y salarios devengados en la detención se pagarán como avería común.
 
 Si por disposición del cargador se hiciere la descarga en el puerto de arribada, se devengará por entero el flete de ida.
 
-###### Art. 678.
+Art. 678.
 
 Si, transcurrido el tiempo necesario, a juicio del Juez o Tribunal, para recibir las órdenes del cargador, el capitán continuase careciendo de instrucciones, se depositará el cargamento, el cual quedará afecto al pago del flete y gasto de su cargo en la demora, que se satisfarán con el producto de la parte que primero se venda.
 
 ###### § 3.º De las obligaciones del fletador
 
-###### Art. 679.
+Art. 679.
 
 El fletador de un buque por entero podrá subrogar el flete en todo o en parte a los plazos que más le convinieren, sin que el capitán pueda negarse a recibir a bordo la carga entregada por los segundos fletadores, siempre que no se alteren las condiciones del primer fletamento, y que se pague al fletante la totalidad del precio convenido, aun cuando no se embarque toda la carga, con la limitación que se establece en el artículo siguiente.
 
-###### Art. 680.
+Art. 680.
 
 El fletador que no completare la totalidad de la carga que se obligó a embarcar, pagará el flete de la que deje de cargar, a menos que el capitán no hubiere tomado otra carga para completar el cargamento del buque, en cuyo caso abonará el primer fletador las diferencias, si las hubiere.
 
-###### Art. 681.
+Art. 681.
 
 Si el fletador embarcare efectos diferentes de los que manifestó al tiempo de contratar el fletamento, sin conocimiento del fletante o capitán, y por ello sobrevinieren perjuicios, por confiscación, embargo, detención u otras causas, al fletante o a los cargadores, responderá el causante con el importe de su cargamento, y además con sus bienes, de la indemnización completa a todos los perjudicados por su culpa.
 
-###### Art. 682.
+Art. 682.
 
 Si las mercaderías embarcadas lo fueren con un fin de ilícito comercio y hubiesen sido llevadas a bordo a sabiendas del fletante o del capitán, éstos, mancomunadamente con el dueño de ellas, serán responsables de todos los perjuicios que se originen a los demás cargadores; y aunque se hubiere pactado, no podrán exigir del fletador indemnización alguna por el daño que resulte al buque.
 
-###### Art. 683.
+Art. 683.
 
 En caso de arribada para reparar el casco del buque, maquinaria o aparejos, los cargadores deberán esperar a que el buque se repare, pudiendo descargarlo a su costa si lo estimaren conveniente.
 
 Si en beneficio del cargamento expuesto a deterioro dispusieren los cargadores, o el Tribunal, o el Cónsul, o la autoridad competente en país extranjero, hacer la descarga de las mercaderías, serán de cuenta de aquéllos los gastos de descarga y recarga.
 
-###### Art. 684.
+Art. 684.
 
 Si el fletador, sin concurrir alguno de los casos de fuerza mayor expresados en el artículo precedente, quisiere descargar sus mercaderías antes de llegar al puerto de su destino, pagará el flete por entero, los gastos de la arribada que se hiciere a su instancia, y los daños y perjuicios que se causaren a los demás cargadores, si los hubiere.
 
-###### Art. 685.
+Art. 685.
 
 En los fletamentos a carga general, cualquiera de los cargadores podrá descargar las mercaderías antes de emprender su viaje, pagando medio flete, el gasto de estibar y reestibar, y cualquier otro perjuicio que por esta causa se origine a los demás cargadores.
 
-###### Art. 686.
+Art. 686.
 
 Hecha la descarga y puesto el cargamento a disposición del consignatario, éste deberá pagar inmediatamente al capitán el flete devengado y los demás gastos de que fuere responsable dicho cargamento.
 
 La capa deberá satisfacerse en la misma proporción y tiempo que los fletes, rigiendo en cuanto a ella todas las alteraciones y modificaciones a que éstos estuvieren sujetos.
 
-###### Art. 687.
+Art. 687.
 
 Los fletadores y cargadores no podrán hacer, para el pago del flete y demás gastos, abandono de las mercaderías averiadas por vicio propio o caso fortuito.
 
@@ -3532,7 +3448,7 @@ Procederá, sin embargo, el abandono si el cargamento consistiere en líquidos y
 
 ###### § 4.º De la rescisión total o parcial del contrato de fletamento
 
-###### Art. 688.
+Art. 688.
 
 A petición del fletador podrá rescindirse el contrato de fletamento:
 
@@ -3558,7 +3474,7 @@ Cuando la dilación no exceda de treinta días, pagarán los cargadores por ente
 
 Si la dilación excediese de treinta días, sólo pagarán el flete proporcional a la distancia recorrida por el buque.
 
-###### Art. 689.
+Art. 689.
 
 A petición del fletante podrá rescindirse el contrato de fletamento:
 
@@ -3572,7 +3488,7 @@ En este caso el vendedor indemnizará al fletador de los perjuicios que se le ir
 
 Si el nuevo propietario del buque no lo cargare por su cuenta, se respetará el contrato de fletamento, indemnizando el vendedor al comprador, si aquél no le instruyó del fletamento pendiente al tiempo de concertar la venta.
 
-###### Art. 690.
+Art. 690.
 
 El contrato de fletamento se rescindirá, y se extinguirán todas las acciones que de él se originan, si, antes de hacerse a la mar el buque desde el puerto de salida, ocurriere alguno de los casos si­guientes:
 
@@ -3588,7 +3504,7 @@ El contrato de fletamento se rescindirá, y se extinguirán todas las acciones q
 
 La descarga se hará por cuenta del fletador.
 
-###### Art. 691.
+Art. 691.
 
 Si el buque no pudiere hacerse a la mar por cerramiento del puerto de salida u otra causa pasajera, el fletamento subsistirá, sin que ninguna de las partes tenga derecho a reclamar perjuicios.
 
@@ -3596,25 +3512,25 @@ Los alimentos y salarios de la tripulación serán considerados avería común.
 
 Durante la interrupción, el fletador podrá por su cuenta descargar y cargar a su tiempo las mercaderías, pagando estadías si demorare la recarga después de haber cesado el motivo de la detención.
 
-###### Art. 692.
+Art. 692.
 
 Quedará rescindido parcialmente el contrato de fletamento, salvo pacto en contrario, y no tendrá derecho el capitán más que al flete de ida, si, por ocurrir durante el viaje la declaración de guerra, cerramiento de puertos o interdicción de relaciones comerciales, arribare el buque al puerto que se le hubiere designado para este caso en las instrucciones del fletador.
 
 ###### § 5.º De los pasajeros en los viajes por mar
 
-###### Art. 693.
+Art. 693.
 
 No habiéndose convenido el precio del pasaje, el Juez o Tribunal lo fijará sumariamente, previa declaración de peritos.
 
-###### Art. 694.
+Art. 694.
 
 Si el pasajero no llegare a bordo a la hora prefijada, o abandonare el buque sin permiso del capitán cuando éste estuviere pronto a salir del puerto, el capitán podrá emprender el viaje y exigir el precio por entero.
 
-###### Art. 695.
+Art. 695.
 
 El derecho al pasaje, si fuese nominativo, no podrá transmitirse sin la aquiescencia del capitán o consignatario.
 
-###### Art. 696.
+Art. 696.
 
 Si antes de emprender el viaje el pasajero muriese, sus herederos no estarán obligados a satisfacer sino la mitad del pasaje conve­nido.
 
@@ -3622,11 +3538,11 @@ Si estuvieren comprendidos en el precio convenido los gastos de manutención, el
 
 En el caso de recibirse otro pasajero en lugar del fallecido, no se deberá abono alguno por dichos herederos.
 
-###### Art. 697.
+Art. 697.
 
 Si antes de emprender el viaje se suspendiese por culpa exclusiva del capitán o naviero, los pasajeros tendrán derecho a la devolución del pasaje y al resarcimiento de daños y perjuicios; pero si la suspensión fuera debida a caso fortuito o de fuerza mayor o a cualquiera otra causa independiente del capitán o naviero, los pasajeros sólo tendrán derecho a la devolución del pasaje.
 
-###### Art. 698.
+Art. 698.
 
 En caso de interrupción del viaje comenzado, los pasajeros sólo estarán obligados a pagar el pasaje en proporción a la distancia recorrida, y sin derecho a resarcimiento de daños y perjuicios si la interrupción fuere debida a caso fortuito o de fuerza mayor, pero con derecho a indemnización si la interrupción consistiese exclusivamente en el capitán. Si la interrupción procediese de la inhabilitación del buque, y el pasajero se conformase con esperar la reparación, no podrá exigírsele ningún aumento de precio del pasaje, pero será de su cuenta la manutención durante la estadía.
 
@@ -3634,37 +3550,37 @@ En caso de retardo de la salida del buque, los pasajeros tienen derecho a perman
 
 El buque exclusivamente destinado al transporte de pasajeros debe conducirlos directamente al puerto o puertos de su destino, cualquiera que sea el número de pasajeros, haciendo todas las escalas que tenga marcadas en su itinerario.
 
-###### Art. 699.
+Art. 699.
 
 Rescindido el contrato antes o después de emprendido el viaje, el capitán tendrá derecho a reclamar lo que hubiere suministrado a los pasajeros.
 
-###### Art. 700.
+Art. 700.
 
 En todo lo relativo a la conservación del orden y policía a bordo, los pasajeros se someterán a las disposiciones del capitán, sin distinción alguna.
 
-###### Art. 701.
+Art. 701.
 
 La conveniencia o el interés de los viajeros no obligará ni facultará al capitán para recalar ni para entrar en puntos que separen al buque de su derrota, ni para detenerse, en los que deba o tuviese precisión de tocar, más tiempo que el exigido por las atenciones de la navegación.
 
-###### Art. 702.
+Art. 702.
 
 No habiendo pacto en contrario, se supondrá comprendida en el precio del pasaje la manutención de los pasajeros durante el viaje; pero si fuese de cuenta de éstos, el capitán tendrá obligación, en caso de necesidad, de suministrarles los víveres precisos para su sustento por un precio razonable.
 
-###### Art. 703.
+Art. 703.
 
 El pasajero será reputado cargador en cuanto a los efectos que lleve a bordo, y el capitán no responderá de lo que aquél conserve bajo su inmediata y peculiar custodia, a no ser que el daño provenga de hecho del capitán o de la tripulación.
 
-###### Art. 704.
+Art. 704.
 
 El capitán, para cobrar el precio del pasaje y gastos de manutención, podrá retener los efectos pertenecientes al pasajero, y en caso de venta de los mismos, gozará de preferencia sobre los demás acreedores, procediéndose en ello como si se tratase del cobro de los fletes.
 
-###### Art. 705.
+Art. 705.
 
 En caso de muerte de un pasajero durante el viaje, el capitán estará autorizado para tomar respecto del cadáver las disposiciones que exijan las circunstancias, y guardará cuidadosamente los papeles y efectos que hallare a bordo pertenecientes al pasajero, observando cuanto dispone el caso 10 del artículo 612 a propósito de los individuos de la tripulación.
 
 ###### § 6.º Del conocimiento
 
-###### Art. 706.
+Art. 706.
 
 El capitán y el cargador del buque tendrán obligación de extender el conocimiento, en el cual se expresará:
 
@@ -3684,59 +3600,59 @@ El capitán y el cargador del buque tendrán obligación de extender el conocimi
 
 El conocimiento podrá ser al portador, a la orden o a nombre de persona determinada, y habrá de firmarse dentro de las veinticuatro horas de recibida la carga a bordo, pudiendo el cargador pedir la descarga a costa del capitán, si éste no lo suscribiese, y, en todo caso, los daños y perjuicios que por ello le sobrevinieren.
 
-###### Art. 707.
+Art. 707.
 
 Del conocimiento primordial se sacarán cuatro ejemplares de igual tenor, y los firmarán todos el capitán y el cargador. De éstos, el cargador conservará uno y remitirá otro al consignatario; el capitán tomará dos, uno para sí y otro para el naviero.
 
 Podrán extenderse además cuantos conocimientos estimen necesarios los interesados; pero cuando fueren a la orden o al portador, se expresará en todos los ejemplares, ya sean de los cuatro primeros, o de los ulteriores, el destino de cada uno, consignando si es para el naviero, para el capitán, para el cargador o para el consignatario. Si el ejemplar destinado a este último se duplicare, habrá de expresarse en él esta circunstancia y la de no ser valedero sino en defecto del primero.
 
-###### Art. 708.
+Art. 708.
 
 Los conocimientos al portador destinados al consignatario serán transferibles por la entrega material del documento; y en virtud de endoso, los extendidos a la orden.
 
 En ambos casos, aquel a quien se transfiera el conocimiento adquirirá sobre las mercaderías expresadas en él todos los derechos y acciones del cedente o del endosante.
 
-###### Art. 709.
+Art. 709.
 
 El conocimiento, formalizado con arreglo a las disposiciones de este título, hará fe entre todos los interesados en la carga y entre éstos y los aseguradores, quedando a salvo para los últimos la prueba en contrario.
 
-###### Art. 710.
+Art. 710.
 
 Si no existiere conformidad entre los conocimientos, y en ninguno se advirtiere enmienda o raspadura, harán fe contra el capitán o el naviero y en favor del cargador o el consignatario, los que éstos posean extendidos y firmados por aquél; y en contra del cargador o consignatario y en favor del capitán o naviero, los que éstos posean extendidos y firmados por el cargador.
 
-###### Art. 711.
+Art. 711.
 
 El portador legítimo de un conocimiento, que deje de presentárselo al capitán del buque antes de la descarga, obligando a éste por tal omisión a que haga el desembarco y ponga la carga en depósito, responderá de los gastos de almacenaje y demás que por ello se origine.
 
-###### Art. 712.
+Art. 712.
 
 El capitán no puede variar por sí el destino de las mercaderías. Al admitir esta variación a instancia del cargador, deberá recoger antes los conocimientos que hubiere expedido, so pena de responder del cargamento al portador legítimo de éstos.
 
-###### Art. 713.
+Art. 713.
 
 Si antes de hacer la entrega del cargamento se exigiere al capitán nuevo conocimiento, alegando que la no presentación de los anteriores consiste en haberse extraviado o en alguna otra causa justa, tendrá obligación de darlo, siempre que se le afiance a su satisfacción el valor del cargamento; pero sin variar la consignación, y expresando en él las circunstancias prevenidas en el último párrafo del artículo 707, cuando se trate de los conocimientos a que el mismo se refiere, bajo la pena, en otro caso, de responder de dicho cargamento si por su omisión fuese entregado indebidamente.
 
-###### Art. 714.
+Art. 714.
 
 Si antes de hacerse el buque a la mar falleciere el capitán o cesare en su oficio por cualquier accidente, los cargadores tendrán derecho a pedir al nuevo capitán la ratificación de los primeros conocimientos, y éste deberá darla, siempre que le sean presentados o devueltos todos los ejemplares que se hubieran expedido anteriormente, y resulte, del reconocimiento de la carga, que se halla conforme con los mismos.
 
 Los gastos que se originen del reconocimiento de la carga serán de cuenta del naviero, sin perjuicio de repetirlos éste contra el primer capitán, si dejó de serlo por culpa suya. No haciéndose tal reconocimiento, se entenderá que el nuevo capitán acepta la carga como resulte de los conocimientos expedidos.
 
-###### Art. 715.
+Art. 715.
 
 Los conocimientos producirán acción sumarísima o de apremio, según los casos, para la entrega del cargamento y el pago de los fletes y gastos que hayan producido.
 
-###### Art. 716.
+Art. 716.
 
 Si varias personas presentaren conocimientos al portador, o a la orden, endosados a su favor, en reclamación de las mismas mercaderías, el capitán preferirá, para su entrega, a la que presente el ejemplar que hubiere expedido primeramente, salvo el caso de que el posterior lo hubiera sido por justificación del extravío de aquél y aparecieren ambos en manos diferentes.
 
 En este caso, como en el de presentarse sólo segundos o ulteriores ejemplares que se hubieran expedido sin esa justificación, el capitán acudirá al Juez o Tribunal para que verifique el depósito de las mercaderías y se entreguen por su mediación a quien sea procedente.
 
-###### Art. 717.
+Art. 717.
 
 La entrega del conocimiento producirá la cancelación de todos los recibos provisionales de fecha anterior, dados por el capitán o sus subalternos en resguardo de las entregas parciales que les hubieren hecho del cargamento.
 
-###### Art. 718.
+Art. 718.
 
 Entregado el cargamento, se devolverán al capitán los conocimientos que firmó, o al menos el ejemplar bajo el cual se haga la entrega, con el recibo de las mercaderías consignadas en el mismo.
 
@@ -3744,11 +3660,11 @@ La morosidad del consignatario le hará responsable de los perjuicios que la dil
 
 ###### Sección segunda. Del contrato a la gruesa o préstamo a riesgo marítimo
 
-###### Art. 719.
+Art. 719.
 
 Se reputará préstamo a la gruesa o a riesgo marítimo, aquel en que, bajo cualquier condición, dependa el reembolso de la suma prestada y el premio por ella convenido, del feliz arribo a puerto de los efectos sobre que esté hecho, o del valor que obtengan en caso de siniestro.
 
-###### Art. 720.
+Art. 720.
 
 Los contratos a la gruesa podrán celebrarse:
 
@@ -3766,7 +3682,7 @@ Para que las pólizas de los contratos celebrados con arreglo al número 2.º te
 
 Los contratos que no consten por escrito no producirán acción en juicio.
 
-###### Art. 721.
+Art. 721.
 
 En el contrato a la gruesa se deberá expresar:
 
@@ -3784,15 +3700,15 @@ En el contrato a la gruesa se deberá expresar:
 
 7.º El viaje por el cual se corra el riesgo.
 
-###### Art. 722.
+Art. 722.
 
 Los contratos podrán extenderse a la orden, en cuyo caso serán transferibles por endoso, y adquirirá el cesionario todos los derechos y correrá todos los riesgos que correspondieran al endosante.
 
-###### Art. 723.
+Art. 723.
 
 Podrán hacerse préstamos en efectos y mercaderías, fijándose su valor para determinar el capital del préstamo.
 
-###### Art. 724.
+Art. 724.
 
 Los préstamos podrán constituirse conjunta o separadamente:
 
@@ -3810,23 +3726,23 @@ Si se constituyesen sobre el casco del buque, se entenderá además afectos a la
 
 Si se hiciere sobre la carga, quedará afecto al reintegro todo cuanto la constituya; y si sobre un objeto particular del buque o de la carga, sólo afectará la responsabilidad al que concreta y determinadamente se especifique.
 
-###### Art. 725.
+Art. 725.
 
 No se podrá prestar a la gruesa sobre los salarios de la tripulación ni sobre las ganancias que se esperen.
 
-###### Art. 726.
+Art. 726.
 
 Si el prestador probare que prestó mayor cantidad que la del valor del objeto sobre que recae el préstamo a la gruesa, por haber empleado el prestatario medios fraudulentos, el préstamo será válido sólo por la cantidad en que dicho objeto se tase pericialmente.
 
 El capital sobrante se devolverá con el interés legal por todo el tiempo que durase el desembolso.
 
-###### Art. 727.
+Art. 727.
 
 Si el importe total del préstamo para cargar el buque no se empleare en la carga, el sobrante se devolverá antes de la expedición.
 
 Se procederá de igual manera con los efectos tomados a préstamo, si no se hubieren podido cargar.
 
-###### Art. 728.
+Art. 728.
 
 El préstamo que el capitán tomare en el punto de residencia de los propietarios del buque, sólo afectará a la parte de éste que pertenezca al capitán, si no hubieren dado su autorización expresa o intervenido en la operación los demás propietarios o sus apoderados.
 
@@ -3834,11 +3750,11 @@ Si alguno o algunos de los propietarios fueren requeridos para que entreguen la 
 
 Fuera de la residencia de los propietarios, el capitán podrá tomar préstamos conforme a lo dispuesto en los artículos 583 y 611.
 
-###### Art. 729.
+Art. 729.
 
 No llegando a ponerse en riesgo los efectos sobre que se toma dinero, el contrato quedará reducido a un préstamo sencillo, con obligación en el prestatario de devolver capital e intereses al tipo legal, si no fuere menor el convenido.
 
-###### Art. 730.
+Art. 730.
 
 Los préstamos hechos durante el viaje tendrán preferencia sobre los que se hicieron antes de la expedición del buque, y se graduarán por el orden inverso al de sus fechas.
 
@@ -3846,33 +3762,33 @@ Los préstamos para el último viaje tendrán preferencia sobre los préstamos a
 
 En concurrencia de varios préstamos hechos en el mismo puerto de arribada forzosa y con igual motivo, todos se pagarán a prorrata.
 
-###### Art. 731.
+Art. 731.
 
 Las acciones correspondientes al prestador se extinguirán con la pérdida absoluta de los efectos sobre que se hizo el préstamo, si procedió de accidente de mar en el tiempo y durante el viaje designados en el contrato, y constando la existencia de la carga a bordo; pero no sucederá lo mismo si la pérdida provino de vicio propio de la cosa, o sobrevino por culpa o malicia del prestatario, o por baratería del capitán, o si fue causada por daños experimentados en el buque a consecuencia de emplearse en el contrabando, o si procedió de cargar las mercaderías en buque diferente del que se designó en el contrato, salvo si este cambio se hubiera hecho por causa de fuerza mayor.
 
 La prueba de la pérdida incumbe al que recibió el préstamo, así como también la de la existencia en el buque de los efectos declarados al prestador como objeto de préstamo.
 
-###### Art. 732.
+Art. 732.
 
 Los prestadores a la gruesa soportarán a prorrata de su interés respectivo las averías comunes que ocurran en las cosas sobre que se hizo el préstamo.
 
 En las averías simples, a falta de convenio expreso de los contratantes, contribuirá también por su interés respectivo el prestador a la gruesa, no perteneciendo a las especies de riesgos exceptuados en el artículo anterior.
 
-###### Art. 733.
+Art. 733.
 
 No habiéndose fijado en el contrato el tiempo por el cual el mutuante correrá el riesgo, durará, en cuanto al buque, máquinas, aparejo y pertrechos, desde el momento de hacerse éste a la mar hasta el de fondear en el puerto de su destino, y, en cuanto a las mercaderías, desde que se carguen en la playa o muelle del puerto de la expedición hasta descargarlas en el de consignación.
 
-###### Art. 734.
+Art. 734.
 
 En caso de naufragio, la cantidad afecta a la devolución del préstamo se reducirá al producto de los efectos salvados, deducidos los gastos de salvamento.
 
 Si el préstamo fuese sobre el buque o alguna de sus partes, los fletes realizados en el viaje para que aquél se haya hecho, responderán también a su pago en cuanto alcancen para ello.
 
-###### Art. 735.
+Art. 735.
 
 Si en un mismo buque o carga concurrieren préstamo a la gruesa y seguro marítimo, el valor de lo que fuere salvado se dividirá, en caso de naufragio, entre el mutuante y el asegurador, en proporción del interés legítimo de cada uno, tomando en cuenta, para esto, únicamente el capital, por lo tocante al préstamo, y sin perjuicio del derecho preferente de otros acreedores, con arreglo al artículo 580.
 
-###### Art. 736.
+Art. 736.
 
 Si en el reintegro del préstamo hubiere demora por el capital y sus premios, sólo el primero devengará rédito legal.
 
@@ -3880,13 +3796,13 @@ Si en el reintegro del préstamo hubiere demora por el capital y sus premios, s�
 
 ###### § 1.º De la forma de este contrato
 
-###### Art. 737.
+Art. 737.
 
 Para ser válido el contrato de seguro marítimo habrá de constar por escrito en póliza firmada por los contratantes.
 
 Esta póliza se extenderá y firmará por duplicado, reservándose un ejemplar cada una de las partes contratantes.
 
-###### Art. 738.
+Art. 738.
 
 La póliza del contrato de seguro contendrá, además de las condiciones que libremente consignen los interesados, los requisitos siguientes:
 
@@ -3924,11 +3840,11 @@ En este caso, el nombre, apellidos y domicilio de la persona en cuyo nombre hace
 
 16. El lugar, plazo y forma en que habrá de realizarse el pago.
 
-###### Art. 739.
+Art. 739.
 
 Los contratos y pólizas de seguro que autoricen los agentes consulares en el extranjero, siendo españoles los contratantes o alguno de ellos, tendrán igual valor legal que si se hubieren verificado con intervención de corredor.
 
-###### Art. 740.
+Art. 740.
 
 En un mismo contrato y en una misma póliza podrán comprenderse el seguro del buque y el de la carga, señalando el valor de cada cosa, y distinguiendo las cantidades aseguradas sobre cada uno de los objetos, sin cuya expresión será ineficaz el seguro.
 
@@ -3936,19 +3852,19 @@ Se podrá también en la póliza fijar premios diferentes a cada objeto asegurad
 
 Varios aseguradores podrán suscribir una misma póliza.
 
-###### Art. 741.
+Art. 741.
 
 En los seguros de mercaderías podrá omitirse la designación específica de ellas y del buque que haya de transportarlas, cuando no consten estas circunstancias al asegurado.
 
 Si el buque en estos casos sufriere accidente de mar, estará obligado el asegurado a probar, además de la pérdida del buque, su salida del puerto de carga, el embarque por su cuenta de los efectos perdidos, y su valor, para reclamar la indemnización.
 
-###### Art. 742.
+Art. 742.
 
 Las pólizas del seguro podrán extenderse a la orden del asegurado, en cuyo caso serán endosables.
 
 ###### § 2.º De las cosas que pueden ser aseguradas y de su evaluación
 
-###### Art. 743.
+Art. 743.
 
 Podrán ser objeto del seguro marítimo:
 
@@ -3968,25 +3884,25 @@ Podrán ser objeto del seguro marítimo:
 
 8.º Todos los objetos comerciales sujetos al riesgo de navegación cuyo valor pueda fijarse en cantidad determinada.
 
-###### Art. 744.
+Art. 744.
 
 Podrán asegurarse todos o parte de los objetos expresados en el artículo anterior, junta o separadamente, en tiempo de paz o de guerra, por viaje o a término, por viaje sencillo o por viaje redondo, sobre buenas o malas noticias.
 
-###### Art. 745.
+Art. 745.
 
 Si se expresare genéricamente en la póliza que el seguro se hacía sobre el buque, se entenderán comprendidos en él las máquinas, aparejo, pertrechos, y cuanto esté adscrito al buque; pero no su cargamento, aunque pertenezca al mismo naviero.
 
 En el seguro genérico de mercaderías no se reputarán comprendidos los metales amonedados o en lingotes, las piedras preciosas ni las municiones de guerra.
 
-###### Art. 746.
+Art. 746.
 
 El seguro sobre flete podrá hacerse por el cargador, por el fletante o el capitán; pero éstos no podrán asegurar el anticipo que hubieren recibido a cuenta de su flete sino cuando hayan pactado expresamente que, en caso de no devengarse aquél por naufragio o pérdida de la carga, devolverán la cantidad recibida.
 
-###### Art. 747.
+Art. 747.
 
 En el seguro de flete se habrá de expresar la suma a que asciende, la cual no podrá exceder de lo que aparezca en el contrato de fletamento.
 
-###### Art. 748.
+Art. 748.
 
 El seguro de beneficios se regirá por los pactos en que convengan los contratantes, pero habrá de consignarse en la póliza:
 
@@ -3994,21 +3910,21 @@ El seguro de beneficios se regirá por los pactos en que convengan los contratan
 
 2.º La obligación de reducir el seguro, si, comparado el valor obtenido en la venta, descontados gastos y fletes, con el valor de compra, resultare menor que el valuado en el seguro.
 
-###### Art. 749.
+Art. 749.
 
 Podrá el asegurador hacer reasegurar por otros los efectos por él asegurados, en todo o en parte, con el mismo o diferente premio; así como el asegurado podrá también asegurar el coste del seguro y el riesgo que pueda correr en la cobranza del primer asegurador.
 
-###### Art. 750.
+Art. 750.
 
 Si el capitán contratare el seguro, o el dueño de las cosas aseguradas fuere en el mismo buque que las porteare, se dejará siempre un 10 por 100 a su riesgo, no habiendo pacto expreso en contrario.
 
-###### Art. 751.
+Art. 751.
 
 En el seguro del buque se entenderá que sólo cubre el seguro las cuatro quintas partes de su importe o valor y que el asegurado corre el riesgo por la quinta parte restante, a no hacerse constar expresamente en la póliza pacto en contrario.
 
 En este caso, y en el del artículo anterior, habrá de descontarse del seguro el importe de los préstamos tomados a la gruesa.
 
-###### Art. 752.
+Art. 752.
 
 La suscripción de la póliza creará una presunción legal de que los aseguradores admitieron como exacta la evaluación hecha en ella de los efectos asegurados, salvo los casos de fraude o malicia.
 
@@ -4018,11 +3934,11 @@ Si la exageración hubiere procedido de error y no de malicia imputable al asegu
 
 Si la exageración fuere por fraude del asegurado, y el asegurador lo probare, el seguro será nulo para el asegurado, y el asegurador ganará la prima, sin perjuicio de la acción criminal que le corresponda.
 
-###### Art. 753.
+Art. 753.
 
 La reducción del valor de la moneda nacional, cuando se hubiere fijado en extranjera, se hará al curso corriente en el lugar y en el día en que se firmó la póliza.
 
-###### Art. 754.
+Art. 754.
 
 Si, al tiempo de realizarse el contrato, no se hubiere fijado con especificación el valor de las cosas aseguradas, se determinará éste:
 
@@ -4034,7 +3950,7 @@ Si el seguro recayere sobre mercaderías de retorno de un país en que el comerc
 
 ###### § 3.º Obligaciones entre el asegurador y el asegurado
 
-###### Art. 755.
+Art. 755.
 
 Los aseguradores indemnizarán los daños y perjuicios que los objetos asegurados experimenten por alguna de las causas siguientes:
 
@@ -4068,7 +3984,7 @@ Los aseguradores indemnizarán los daños y perjuicios que los objetos asegurado
 
 Los contratantes podrán estipular las excepciones que tengan por conveniente, mencionándolas en la póliza, sin cuyo requisito no surtirán efecto.
 
-###### Art. 756.
+Art. 756.
 
 No responderán los aseguradores de los daños y perjuicios que sobrevengan a las cosas aseguradas por cualquiera de las causas siguientes, aunque no se hayan excluido en la póliza:
 
@@ -4088,61 +4004,61 @@ No responderán los aseguradores de los daños y perjuicios que sobrevengan a la
 
 En cualquiera de estos casos los aseguradores harán suyo el premio, siempre que hubieren empezado a correr el riesgo.
 
-###### Art. 757.
+Art. 757.
 
 En los seguros de carga contratados por viaje redondo, si el asegurado no encontrare cargamento para el retorno o solamente encontrare menos de las dos terceras partes, se rebajará el premio de vuelta proporcionalmente al cargamento que trajere, abonándose además al asegurador medio por ciento de la parte que dejare de conducir.
 
 No procederá, sin embargo, rebaja alguna en el caso de que el cargamento se hubiere perdido en la ida, salvo pacto especial que modifique la disposición de este artículo.
 
-###### Art. 758.
+Art. 758.
 
 Si el cargamento fuere asegurado por varios aseguradores en distintas cantidades, pero sin designar señaladamente los objetos del seguro, se pagará la indemnización, en caso de pérdida o avería, por todos los aseguradores, a prorrata de la cantidad asegurada por cada uno.
 
-###### Art. 759.
+Art. 759.
 
 Si fueren designados diferentes buques para cargar las cosas aseguradas, pero sin expresar la cantidad que ha de embarcarse en cada buque, podrá el asegurado distribuir el cargamento como mejor le convenga o conducirlo a bordo de uno solo, sin que por ello se anule la responsabilidad del asegurador. Mas, si hubiere hecho expresa mención de la cantidad asegurada sobre cada buque y el cargamento se pusiere a bordo en cantidades diferentes de aquellas que se hubieren señalado para cada uno, el asegurador no tendrá más responsabilidad que la que hubiere contratado en cada buque. Sin embargo, cobrará medio por ciento del exceso que se hubiere cargado en ellos sobre la cantidad contratada.
 
 Si quedare algún buque sin cargamento, se entenderá anulado el seguro en cuanto a él, mediante el abono antes expresado de medio por ciento sobre el excedente embarcado en los demás.
 
-###### Art. 760.
+Art. 760.
 
 Si, por inhabilitación del buque antes de salir del puerto, la carga se transbordase a otro, tendrán los aseguradores opción entre continuar o no el contrato, abonando las averías que hubieren ocurrido; pero, si la inhabilitación sobreviniere después de empezado el viaje, correrán los aseguradores el riesgo, aun cuando el buque fuere de diferente porte y pabellón que el designado en la póliza.
 
-###### Art. 761.
+Art. 761.
 
 Si no se hubiere fijado en la póliza el tiempo durante el cual hayan de correr los riesgos por cuenta del asegurador, se observará lo prescrito en el artículo 733 sobre los préstamos a la gruesa.
 
-###### Art. 762.
+Art. 762.
 
 En los seguros a término fijo, la responsabilidad del asegurador cesará en la hora en que cumpla el plazo estipulado.
 
-###### Art. 763.
+Art. 763.
 
 Si, por conveniencia del asegurado, las mercaderías se descargaren en un puerto más próximo que el designado para rendir el viaje, el asegurador hará suyo sin rebaja alguna el premio contratado.
 
-###### Art. 764.
+Art. 764.
 
 Se entenderán comprendidas en el seguro, si expresamente no se hubieren excluido en la póliza, las escalas que por necesidad se hicieren para la conservación del buque o de su cargamento.
 
-###### Art. 765.
+Art. 765.
 
 El asegurado comunicará al asegurador, por el primer correo siguiente al en que él las recibiere, y por telégrafo, si lo hubiere, las noticias referentes al curso de la navegación del buque asegurado y los daños o pérdidas que sufrieren las cosas aseguradas y responderá de los daños y perjuicios que por su omisión se ocasionaren.
 
-###### Art. 766.
+Art. 766.
 
 Si se perdieren mercaderías aseguradas por cuenta del capitán que mandare el buque en que estaban embarcadas, habrá aquél de justificar a los aseguradores la compra, por medio de las facturas de los vendedores, y el embarque y conducción en el buque, por certificación del Cónsul español o autoridad competente donde no lo hubiere del puerto donde las descargó y por los demás documentos de habilitación y expedición de la aduana.
 
 La misma obligación tendrán todos los asegurados que naveguen con sus propias mercaderías, salvo pacto en contrario.
 
-###### Art. 767.
+Art. 767.
 
 Si se hubiere estipulado en la póliza aumento de premio en caso de sobrevenir guerra y no se hubiere fijado el tanto del aumento, se regulará éste, a falta de conformidad entre los mismos interesados, por peritos nombrados en la forma que establece la Ley de Enjuiciamiento Civil, teniendo en consideración las circunstancias del seguro y los riesgos corridos.
 
-###### Art. 768.
+Art. 768.
 
 La restitución gratuita del buque o su cargamento al capitán por los apresadores cederá en beneficio de los propietarios respectivos, sin obligación, de parte de los aseguradores, de pagar las cantidades que aseguraron.
 
-###### Art. 769.
+Art. 769.
 
 Toda reclamación procedente del contrato de seguro habrá de ir acompañada de los documentos que justifiquen:
 
@@ -4158,29 +4074,29 @@ Además se fijará el descuento de los objetos asegurados, previo el reconocimie
 
 Los aseguradores podrán contradecir la reclamación y se les admitirá sobre ello prueba en juicio.
 
-###### Art. 770.
+Art. 770.
 
 Presentados los documentos justificativos, el asegurador deberá, hallándolos conformes y justificada la pérdida, pagar la indemnización al asegurado dentro del plazo estipulado en la póliza y, en su defecto, a los diez días de la reclamación.
 
 Mas, si el asegurador la rechazare y contradijere judicialmente, podrá depositar la cantidad que resultare de los justificantes o entregarla al asegurado mediante fianza suficiente, decidiendo lo uno o lo otro el Juez o Tribunal, según los casos.
 
-###### Art. 771.
+Art. 771.
 
 Si el buque asegurado sufriere daño por accidente de mar, el asegurador pagará únicamente las dos terceras partes de los gastos de reparación, hágase o no. En el primer caso, el importe de los gastos se justificará por los medios reconocidos en el Derecho; en el segundo, se apreciará por peritos.
 
 Sólo el naviero o el capitán autorizado para ello podrán optar por la no reparación del buque.
 
-###### Art. 772.
+Art. 772.
 
 Si, por consecuencia de la reparación, el valor del buque aumentare en más de una tercera parte del que se le hubiere dado en el seguro, el asegurador pagará los dos tercios del importe de la reparación, descontando el mayor valor que ésta hubiere dado al buque.
 
 Mas, si el asegurado probase que el mayor valor del buque no procedía de la reparación, sino de ser el buque nuevo y haber ocurrido la avería en el primer viaje, o que lo eran las máquinas o aparejo y pertrechos destrozados, no se hará la deducción del aumento de valor y el asegurador pagará los dos tercios de la reparación, conforme a la regla 6.ª del artículo 854.
 
-###### Art. 773.
+Art. 773.
 
 Si las reparaciones excedieren de las tres cuartas partes del valor del buque, se entenderá que está inhabilitado para navegar y procederá el abandono, y, no haciendo esta declaración, abonarán los aseguradores el importe del seguro, deducido el valor del buque averiado o de sus restos.
 
-###### Art. 774.
+Art. 774.
 
 Cuando se trate de indemnizaciones procedentes de avería gruesa, terminadas las operaciones de arreglo, liquidación y pago de la misma, el asegurado entregará al asegurador todas las cuentas y documentos justificativos en reclamación de indemnización de las cantidades que le hubieren correspondido. El asegurador examinará a su vez la liquidación y, hallándola conforme a las condiciones de la póliza, estará obligado a pagar al asegurado la cantidad correspondiente, dentro del plazo convenido, o, en su defecto, en el de ocho días.
 
@@ -4188,11 +4104,11 @@ Desde esta fecha comenzará a devengar intereses la suma debida.
 
 Si el asegurador no encontrare la liquidación conforme con lo convenido en la póliza, podrá reclamar ante el Juez o Tribunal competente, en el mismo plazo de ocho días, constituyendo en depósito la cantidad reclamada.
 
-###### Art. 775.
+Art. 775.
 
 En ningún caso podrá exigirse al asegurador una suma mayor que la del importe total del seguro; sea que el buque salvado, después de una arribada forzosa para reparación de avería, se pierda; sea que la parte que haya de pagarse por la avería gruesa importe más que el seguro, o que el coste de diferentes averías y reparaciones en un mismo viaje o dentro del plazo del seguro, exceda de la suma asegu­rada.
 
-###### Art. 776.
+Art. 776.
 
 En los casos de avería simple, respecto a las mercaderías aseguradas, se observarán las reglas siguientes:
 
@@ -4206,25 +4122,25 @@ Habiendo recaído la avería sobre todo el cargamento asegurado, el asegurador p
 
 Si hubiere sido objeto de un seguro especial el beneficio probable del cargador, se liquidará separadamente.
 
-###### Art. 777.
+Art. 777.
 
 Fijada por los peritos la avería simple del buque, el asegurado justificará su derecho con arreglo a lo dispuesto en el final del número 9.º del artículo 580 y el asegurador pagará en conformidad a lo dispuesto en los artículos 858 y 859.
 
-###### Art. 778.
+Art. 778.
 
 El asegurador no podrá obligar al asegurado a que venda el objeto del seguro para fijar su valor.
 
-###### Art. 779.
+Art. 779.
 
 Si la valuación de las cosas aseguradas hubiere de hacerse en país extranjero, se observarán las leyes, usos y costumbres del lugar en que haya de realizarse, sin perjuicio de someterse a las prescripciones de este Código para la comprobación de los hechos.
 
-###### Art. 780.
+Art. 780.
 
 Pagada por el asegurador la cantidad asegurada, se subrogará en el lugar del asegurado para todos los derechos y acciones que correspondan contra los que por malicia o culpa causaron la pérdida de los efectos asegurados.
 
 ###### § 4.º De los casos en que se anula, rescinde o modifica el contrato de seguro
 
-###### Art. 781.
+Art. 781.
 
 Será nulo el contrato de seguro que recayere:
 
@@ -4246,7 +4162,7 @@ Si el préstamo a la gruesa no fuere por el valor entero del buque o de las merc
 
 8.º Sobre cosas en cuya valoración se hubiere cometido falsedad a sabiendas.
 
-###### Art. 782.
+Art. 782.
 
 Si se hubieren realizado sin fraude diferentes contratos de seguro sobre un mismo objeto, subsistirá únicamente el primero, con tal que cubra todo su valor.
 
@@ -4254,35 +4170,35 @@ Los aseguradores de fecha posterior quedarán libres de responsabilidad y percib
 
 No cubriendo el primer contrato el valor íntegro del objeto asegurado, recaerá la responsabilidad del exceso sobre los aseguradores que contrataron con posterioridad, siguiendo el orden de fechas.
 
-###### Art. 783.
+Art. 783.
 
 El asegurado no se libertará de pagar los premios íntegros a los diferentes aseguradores, si no hiciere saber a los postergados la rescisión de sus contratos antes de haber llegado el objeto asegurado al puerto de destino.
 
-###### Art. 784.
+Art. 784.
 
 El seguro hecho con posterioridad a la pérdida, avería o feliz arribo del objeto asegurado al puerto de destino será nulo siempre que pueda presumirse racionalmente que la noticia de lo uno o de lo otro había llegado a conocimiento de alguno de los contratantes.
 
 Existirá esta presunción cuando se hubiere publicado la noticia en una plaza, mediando el tiempo necesario para comunicarlo por el correo o el telégrafo al lugar donde se contrató el seguro, sin perjuicio de las demás pruebas que puedan practicar las partes.
 
-###### Art. 785.
+Art. 785.
 
 El contrato de seguro sobre buenas o malas noticias no se anulará si no se prueba el conocimiento del suceso esperado o temido por alguno de los contratantes al tiempo de verificarse el contrato.
 
 En caso de probarlo, abonará el defraudador a su coobligado una quinta parte de la cantidad asegurada, sin perjuicio de la responsabilidad criminal a que hubiere lugar.
 
-###### Art. 786.
+Art. 786.
 
 Si el que hiciere el seguro, sabiendo la pérdida total o parcial de las cosas aseguradas, obrare por cuenta ajena, será personalmente responsable del hecho como si hubiera obrado por cuenta propia; y si, por el contrario, el comisionado estuviere inocente del fraude cometido por el propietario asegurado, recaerán sobre éste todas las responsabilidades, quedando siempre a su cargo pagar a los aseguradores el premio convenido.
 
 Igual disposición regirá respecto al asegurador cuando contratare el seguro por medio de comisionado y supiere el salvamento de las cosas aseguradas.
 
-###### Art. 787.
+Art. 787.
 
 Si, pendiente el riesgo de las cosas aseguradas, fueren declarados en quiebra el asegurador o el asegurado, tendrán ambos derecho a exigir fianza, éste para cubrir la responsabilidad del riesgo, y aquél para obtener el pago del premio; y si los representantes de la quiebra se negaren a prestarla dentro de los tres días siguientes al requerimiento, se rescindirá el contraro.
 
 En caso de ocurrir el siniestro dentro de los dichos tres días sin haber prestado la fianza, no habrá derecho a la indemnización ni al premio del seguro.
 
-###### Art. 788.
+Art. 788.
 
 Si, contratado un seguro fraudulentamente por varios aseguradores, alguno o algunos hubieren procedido de buena fe, tendrán éstos derecho a obtener el premio íntegro de su seguro de los que hubieren procedido con malicia, quedando el asegurado libre de toda responsabilidad.
 
@@ -4290,7 +4206,7 @@ De igual manera se procederá respecto a los asegurados con los aseguradores, cu
 
 ###### § 5.º Del abandono de las cosas aseguradas
 
-###### Art. 789.
+Art. 789.
 
 Podrá el asegurado abandonar por cuenta del asegurador las cosas aseguradas, exigiendo del asegurador el importe de la cantidad estipulada en la póliza:
 
@@ -4306,41 +4222,41 @@ Los demás daños se reputarán averías y se soportarán por quien corresponda,
 
 No procederá el abandono en ninguno de los dos primeros casos, si el buque náufrago, varado o inhabilitado pudiera desencallarse, ponerse a flote y repararse para continuar el viaje al puerto de su destino, a no ser que el coste de la reparación excediese de las tres cuartas partes del valor en que estuviere el buque asegurado.
 
-###### Art. 790.
+Art. 790.
 
 Verificándose la rehabilitación del buque, sólo responderán los aseguradores de los gastos ocasionados por la encalladura u otro daño que el buque hubiere recibido.
 
-###### Art. 791.
+Art. 791.
 
 En los casos de naufragio y apresamiento, el asegurado tendrá la obligación de hacer por sí las diligencias que aconsejen las circunstancias, para salvar o recobrar los efectos perdidos, sin perjuicio del abandono que le competa hacer a su tiempo, y el asegurador habrá de reintegrarle de los gastos legítimos que para el salvamento hiciese, hasta la concurrencia del valor de los efectos salvados, sobre los cuales se harán efectivos en defecto de pago.
 
-###### Art. 792.
+Art. 792.
 
 Si el buque quedare absolutamente inhabilitado para navegar, el asegurado tendrá obligación de dar de ello aviso al asegurador, telegráficamente, siendo posible, y si no, por el primer correo siguiente al recibo de la noticia. Los interesados en la carga que se hallaren presentes, o, en su ausencia, el capitán, practicarán todas las diligencias posibles para conducir el cargamento al puerto de su destino, con arreglo a lo dispuesto en este Código; en cuyo caso correrán por cuenta del asegurador los riesgos y gastos de descarga, almacenaje, reembarque o transbordo, excedente de flete, y todos los demás, hasta que se aligen los efectos asegurados en el punto designado en la póliza.
 
-###### Art. 793.
+Art. 793.
 
 Sin perjuicio de lo dispuesto en el artículo anterior, el asegurador gozará del término de seis meses para conducir las mercaderías a su destino, si la inhabilitación hubiere ocurrido en los mares que circundan a Europa desde el estrecho del Sund hasta el Bósforo, y un año, si hubiere ocurrido en otro punto más lejano; cuyo plazo se comenzará a contar desde el día en que el asegurado le hubiere dado aviso del siniestro.
 
-###### Art. 794.
+Art. 794.
 
 Si, a pesar de las diligencias practicadas por los interesados en la carga, capitán y aseguradores, para conducir las mercaderías al puerto de su destino, conforme a lo prevenido en los artículos anteriores, no se encontrare buque en que verificar el transporte podrá el asegurado propietario hacer abandono de las mismas.
 
-###### Art. 795.
+Art. 795.
 
 En caso de interrupción del viaje por embargo o detención forzada del buque, tendrá el asegurado obligación de comunicarla a los aseguradores tan luego como llegue a su noticia, y no podrá usar de la acción de abandono hasta que hayan transcurrido los plazos fijados en el artículo 793.
 
 Estará obligado además a prestar a los aseguradores cuantos auxilios estén en su mano para conseguir el alzamiento del embargo, y deberá hacer por sí mismo las gestiones convenientes al propio fin, si, por hallarse los aseguradores en país remoto, no pudiere obrar de acuerdo con éstos.
 
-###### Art. 796.
+Art. 796.
 
 Se entenderá comprendido en el abandono del buque el flete de las mercaderías que se salven, aun cuando se hubiere pagado anticipadamente, considerándose pertenencia de los aseguradores, a reserva de los derechos que competan a los demás acreedores conforme a lo dispuesto en el artículo 580.
 
-###### Art. 797.
+Art. 797.
 
 Se tendrá por recibida la noticia para la prescripción de los plazos establecidos en el artículo 793, desde que se haga pública, bien por medio de los periódicos, bien por correr como cierta entre los comerciantes de la residencia del asegurado, o bien porque pueda probarse a éste que recibió aviso del siniestro por carta o telegrama del capitán, del consignatario o de algún corresponsal.
 
-###### Art. 798.
+Art. 798.
 
 Tendrá también el asegurado el derecho de hacer abandono después de haber transcurrido un año en los viajes ordinarios y dos en los largos, sin recibir noticia del buque.
 
@@ -4348,17 +4264,17 @@ En tal caso, podrá reclamar del asegurador la indemnización por el valor de la
 
 Para usar esta acción, tendrá el mismo plazo señalado en el artículo 804, reputándose viajes cortos los que se hicieren a la costa de Europa y a las de Asia y África por el Mediterráneo, y respecto de América los que se emprendan a puertos situados más acá de los ríos de La Plata y San Lorenzo, y a las islas intermedias entre las costas de España y los puntos designados en este artículo.
 
-###### Art. 799.
+Art. 799.
 
 Si el seguro hubiere sido contratado a término limitado, existirá presunción legal de que la pérdida ocurrió dentro del plazo convenido, salvo la prueba que podrá hacer el asegurador, de que la pérdida sobrevino después de haber terminado su responsabilidad.
 
-###### Art. 800.
+Art. 800.
 
 El asegurado, al tiempo de hacer el abandono, deberá declarar todos los seguros contratados sobre los efectos abandonados, así como los préstamos tomados a la gruesa sobre los mismos, y hasta que haya hecho esta declaración, no empezará a correr el plazo en que deberá ser reintegrado del valor de los efectos.
 
 Si cometiere fraude en esta declaración, perderá todos los derechos que le competan por el seguro, sin dejar de responder por los préstamos que hubiere tomado sobre los efectos asegurados, no obstante su pér­dida.
 
-###### Art. 801.
+Art. 801.
 
 En caso de apresamiento de buque, y no teniendo tiempo el asegurado de proceder de acuerdo con el asegurador, ni de esperar instrucciones suyas, podrá por sí, o el capitán en su defecto, proceder al rescate de las cosas aseguradas, poniéndolo en conocimiento del asegurador en la primera ocasión.
 
@@ -4366,15 +4282,15 @@ En caso de apresamiento de buque, y no teniendo tiempo el asegurado de proceder 
 
 Si los aceptase, entregará en el acto la cantidad concertada por el rescate, y quedarán de su cuenta los riesgos ulteriores del viaje, conforme a las condiciones de la póliza. Si no lo aceptase, pagará la cantidad asegurada, perdiendo todo derecho a los efectos rescatados; y si dentro del término prefijado no manifestare su resolución, se entenderá que rechaza el convenio.
 
-###### Art. 802.
+Art. 802.
 
 Si, por haberse represado el buque, se reintegrara el asegurado en la posesión de sus efectos, se reputarán avería todos los gastos y perjuicios causados por la pérdida, siendo de cuenta del asegurador el reintegro; y si, por consecuencia de la represa, pasaren los efectos asegurados a la posesión de un tercero, el asegurado podrá usar del derecho de abandono.
 
-###### Art. 803.
+Art. 803.
 
 Admitido el abandono, o declarado admisible en juicio, la propiedad de las cosas abandonadas, con las mejoras o desperfectos que en ellas sobrevengan desde el momento del abandono, se transmitirá al asegurador, sin que le exonere del pago la reparación del buque legalmente abandonado.
 
-###### Art. 804.
+Art. 804.
 
 No será admisible el abandono:
 
@@ -4386,7 +4302,7 @@ No será admisible el abandono:
 
 4.º Si no se hiciere por el mismo propietario o persona especialmente autorizada por él, o por el comisionado para contratar el seguro.
 
-###### Art. 805.
+Art. 805.
 
 En el caso de abandono, el asegurador deberá pagar el importe del seguro en el plazo fijado en la póliza, y no habiéndose expresado término en ella, a los sesenta días de admitido el abandono o de haberse hecho la declaración del artículo 803.
 
@@ -4396,7 +4312,7 @@ En el caso de abandono, el asegurador deberá pagar el importe del seguro en el 
 
 ###### Sección primera. De las averías
 
-###### Art. 806.
+Art. 806.
 
 Para los efectos del Código, serán averías:
 
@@ -4404,11 +4320,11 @@ Para los efectos del Código, serán averías:
 
 2.° Todo daño o desperfecto que sufriere el buque desde que se hiciere a la mar en el puerto de salida hasta dar fondo y anclar en el de su destino, y los que sufran las mercaderías desde que se cargaren en el puerto de expedición hasta descargarlas en el de su consignación.
 
-###### Art. 807.
+Art. 807.
 
 Los gastos menudos y ordinarios propios de la navegación, como los de pilotaje de costas y puertos, los de lanchas y remolques, anclaje, visita, sanidad, cuarentenas, lazareto y demás llamados de puerto, los fletes de gabarras y descarga hasta poner las mercaderías en el muelle, y cualquier otro común a la navegación, se considerarán gastos ordinarios a cuenta del fletante, a no mediar pacto expreso en contrario.
 
-###### Art. 808.
+Art. 808.
 
 Las averías serán:
 
@@ -4416,7 +4332,7 @@ Las averías serán:
 
 2.º Gruesas o comunes.
 
-###### Art. 809.
+Art. 809.
 
 Serán averías simples o particulares, por regla general, todos los gastos y perjuicios causados en el buque o en su cargamento que no hayan redundado en beneficio y utilidad común de todos los interesados en el buque y su carga, y especialmente las siguientes:
 
@@ -4440,11 +4356,11 @@ Si el accidente ocurriere por culpa o descuido del capitán, éste responderá d
 
 9.ª Cualquier daño que resultare al cargamento por faltas, descuido o baraterías del capitán o de la tripulación, sin perjuicio del derecho del propietario a la indemnización correspondiente contra el capitán, el buque y el flete.
 
-###### Art. 810.
+Art. 810.
 
 El dueño de la cosa que dio lugar al gasto o recibió el daño, soportará las averías simples o particulares.
 
-###### Art. 811.
+Art. 811.
 
 Serán averías gruesas o comunes, por regla general, todos los daños y gastos que se causen deliberadamente para salvar el buque, su cargamento, o ambas cosas a la vez, de un riesgo conocido y efectivo, y en particular las siguientes:
 
@@ -4472,11 +4388,11 @@ Serán averías gruesas o comunes, por regla general, todos los daños y gastos 
 
 12. Los gastos de la liquidación de la avería.
 
-###### Art. 812.
+Art. 812.
 
 A satisfacer el importe de las averías gruesas o comunes contribuirán todos los interesados en el buque y cargamento existente en él al tiempo de ocurrir la avería.
 
-###### Art. 813.
+Art. 813.
 
 Para hacer los gastos y causar los daños correspondientes a la avería gruesa, precederá resolución del capitán, tomada previa deliberación con el piloto y demás oficiales de la nave, y audiencia de los interesados en la carga que se hallaren presentes.
 
@@ -4484,7 +4400,7 @@ Si éstos se opusieren, y el capitán y oficiales, o su mayoría, o el capitán,
 
 Si los interesados en la carga, estando en el buque, no fueren oídos, no contribuirán a la avería gruesa, imputable en esta parte al capitán, a no ser que la urgencia del caso fuere tal que faltase el tiempo necesario para la previa deliberación.
 
-###### Art. 814.
+Art. 814.
 
 El acuerdo adoptado para causar los daños que constituyen avería común, habrá de extenderse necesariamente en el libro de navegación, expresando los motivos y razones en que se apoyó, los votos en contrario y el fundamento de la disidencia, si existiere, y las causas irresistibles y urgentes a que obedeció el capitán, si obró por sí.
 
@@ -4492,7 +4408,7 @@ En el primer caso, el acta se firmará por todos los presentes que supieren hace
 
 En el acta, y después del acuerdo, se expresarán circunstanciadamente todos los objetos arrojados, y se hará mención de los desperfectos que se causen a los que se conserven en el buque. El capitán tendrá obligación de entregar una copia de esta acta a la autoridad judicial marítima del primer puerto donde arribe, dentro de las veinticuatro horas de su llegada, y de ratificarla luego con juramento.
 
-###### Art. 815.
+Art. 815.
 
 El capitán dirigirá la echazón y mandará arrojar los efectos por el orden siguiente:
 
@@ -4500,29 +4416,29 @@ El capitán dirigirá la echazón y mandará arrojar los efectos por el orden si
 
 2.° Los que estuvieren bajo la cubierta superior, comenzando siempre por los de más peso y menos valor, hasta la cantidad y número que fuese absolutamente indispensable.
 
-###### Art. 816.
+Art. 816.
 
 Para que puedan imputarse en la avería gruesa y tengan derecho a indemnización los dueños de los efectos arrojados al mar, será preciso que, en cuanto a la carga, se acredite su existencia a bordo con el conocimiento; y, respecto a los pertenecientes al buque, con el inventario formado antes de la salida, conforme al párrafo 1.° del artículo 612.
 
-###### Art. 817.
+Art. 817.
 
 Si, aligerando el buque por causa de tempestad, para facilitar su entrada en el puerto o rada, se transbordase a lanchas o barcas alguna parte del cargamento y se perdiere, el dueño de esta parte tendrá el derecho a la indemnización, como originada la pérdida de avería gruesa, distribuyéndose su importe entre la totalidad del buque y el cargamento de que proceda.
 
 Si, por el contrario, las mercaderías transbordadas se salvaren y el buque pereciere, ninguna responsabilidad podrá exigirse al salvamento.
 
-###### Art. 818.
+Art. 818.
 
 Si, como medida necesaria para cortar un incendio en puerto, rada, ensenada o bahía, se acordase echar a pique algún buque, esta pérdida será considerada avería gruesa, a que contribuirán los buques salvados.
 
 ###### Sección segunda. De las arribadas forzosas
 
-###### Art. 819.
+Art. 819.
 
 Si el capitán, durante la navegación, creyere que el buque no puede continuar el viaje al puerto de su destino por falta de víveres, temor fundado de embargo, corsarios o piratas, o por cualquier accidente de mar que lo inhabilite para navegar, reunirá a los oficiales, citará a los interesados en la carga que se hallaren presentes y que pueden asistir a la junta sin derecho a votar; y si, examinadas las circunstancias del caso, se considerase fundado el motivo, se acordará la arribada al puerto más próximo y conveniente, levantando y extendiendo en el libro de navegación la oportuna acta, que firmarán todos.
 
 El capitán tendrá voto de calidad, y los interesados en la carga podrán hacer las reclamaciones y protestas que estimen oportunas, las cuales se insertarán en el acta para que las utilicen como vieren convenirles.
 
-###### Art. 820.
+Art. 820.
 
 La arribada no se reputará legítima en los casos siguientes:
 
@@ -4534,13 +4450,13 @@ La arribada no se reputará legítima en los casos siguientes:
 
 4.° Siempre que hubiere en el hecho, causa de la avería, malicia, negligencia, imprevisión o impericia del capitán.
 
-###### Art. 821.
+Art. 821.
 
 Los gastos de la arribada forzosa serán siempre de cuenta del naviero o fletante; pero éstos no serán responsables de los perjuicios que puedan seguirse a los cargadores por consecuencia de la arribada, siempre que ésta hubiere sido legítima.
 
 En caso contrario, serán responsables mancomunadamente el naviero y el capitán.
 
-###### Art. 822.
+Art. 822.
 
 Si para hacer reparaciones en el buque, o porque hubiere peligro de que la carga sufriera avería, fuese necesario proceder a la descarga, el capitán deberá pedir al Juez o Tribunal competente, autorización para el alijo, y llevarlo a cabo con conocimiento del interesado, o representante de la carga, si lo hubiere.
 
@@ -4550,17 +4466,17 @@ En el primer caso, serán los gastos de cuenta del naviero, y en el segundo, cor
 
 Si la descarga se verificara por ambas causas, los gastos se distribuirán proporcionalmente entre el valor del buque y el del cargamento.
 
-###### Art. 823.
+Art. 823.
 
 La custodia y conservación del cargamento desembarcado estará a cargo del capitán, que responderá de él a no mediar fuerza mayor.
 
-###### Art. 824.
+Art. 824.
 
 Si apareciere averiado todo el cargamento o parte de él, o hubiere peligro inminente de que se averiase, podrá el capitán pedir al Juez o Tribunal competente, o al Cónsul, en su caso, la venta de todo o parte de aquél, y el que de esto deba conocer, autorizarla, previo reconocimiento y declaración de peritos, anuncios y demás formalidades del caso, y anotación en el libro, conforme se previene en el artículo 624.
 
 El capitán justificará en su caso la legalidad de su proceder, so pena de responder al cargador del precio que habrían alcanzado las mercaderías llegando en buen estado al puerto de su destino.
 
-###### Art. 825.
+Art. 825.
 
 El capitán responderá de los perjuicios que cause su dilación, si, cesando el motivo que dio lugar a la arribada forzosa, no continuase el viaje.
 
@@ -4568,77 +4484,77 @@ Si el motivo de la arribada hubiere sido el temor de enemigos, corsarios o pirat
 
 ###### Sección tercera. De los abordajes
 
-###### Art. 826.
+Art. 826.
 
 Si un buque abordase a otro, por culpa, negligencia o impericia del capitán, piloto u otro cualquier individuo de la dotación, el naviero del buque abordador indemnizará los daños y perjuicios ocurridos, previa tasación pericial.
 
-###### Art. 827.
+Art. 827.
 
 Si el abordaje fuese imputable a ambos buques, cada uno de ellos soportará su propio daño y ambos responderán solidariamente de los daños y perjuicios causados en sus cargos.
 
-###### Art. 828.
+Art. 828.
 
 La disposición del artículo anterior es aplicable al caso en que no pueda determinarse cuál de los dos buques ha sido causante del abordaje.
 
-###### Art. 829.
+Art. 829.
 
 En los casos expresados, quedan a salvo la acción civil del naviero contra el causante del daño, y las responsabilidades criminales a que hubiere lugar.
 
-###### Art. 830.
+Art. 830.
 
 Si un buque abordare a otro por causa fortuita o de fuerza mayor, cada nave y su carga soportará sus propios daños.
 
-###### Art. 831.
+Art. 831.
 
 Si un buque abordare a otro, obligado por un tercero, indemnizará los daños y perjuicios que ocurrieren el naviero de este tercer buque, quedando el capitán responsable civilmente para con dicho naviero.
 
-###### Art. 832.
+Art. 832.
 
 Si, por efecto de un temporal o de otra causa de fuerza mayor, un buque que se halla debidamente fondeado y amarrado, abordare a los inmediatos a él, causándoles averías, el daño ocurrido tendrá la consideración de avería simple del buque abordado.
 
-###### Art. 833.
+Art. 833.
 
 Se presumirá perdido por causa de abordaje el buque que, habiéndolo sufrido, se fuera a pique en el acto, y también el que, obligado a ganar puerto para reparar las averías ocasionadas por el abordaje, se perdiese durante el viaje o se viera obligado a embarrancar para salvarse.
 
-###### Art. 834.
+Art. 834.
 
 Si los buques que se abordan tuvieren a bordo práctico ejerciendo sus funciones al tiempo del abordaje, no eximirá su presencia a los capitanes de las responsabilidades en que incurran; pero tendrán éstos derecho a ser indemnizados por los prácticos, sin perjuicio de la responsabilidad criminal en que éstos pudieran incurrir.
 
-###### Art. 835.
+Art. 835.
 
 La acción para el resarcimiento de daños y perjuicios que se deriven de los abordajes no podrá admitirse si no se presenta dentro de las veinticuatro horas protesta o declaración ante la autoridad competente del punto en que tuviere lugar el abordaje, o la del primer puerto de arribada del buque, siendo en España, y ante el Cónsul de España, si ocurriese en el extranjero.
 
-###### Art. 836.
+Art. 836.
 
 Para los daños causados a las personas o al cargamento, la falta de protesta no puede perjudicar a los interesados que no se hallaban en la nave o no estaban en condiciones de manifestar su voluntad.
 
-###### Art. 837.
+Art. 837.
 
 La responsabilidad civil que contraen los navieros en los casos prescritos en esta sección, se entiende limitada al valor de la nave con todas sus pertenencias y fletes devengados en el viaje.
 
-###### Art. 838.
+Art. 838.
 
 Cuando el valor del buque y sus pertenencias no alcanzare a cubrir todas las responsabilidades, tendrá preferencia la indemnización debida por muerte o lesiones de las personas.
 
-###### Art. 839.
+Art. 839.
 
 Si el abordaje tuviere lugar entre buques españoles en aguas extranjeras, o si, verificándose en aguas libres, los buques arribaren a puerto extranjero, el Cónsul de España en aquel puerto instruirá la sumaria averiguación del suceso, remitiendo el expediente al capitán general del Departamento más inmediato para su continuación y conclusión.
 
 ###### Sección cuarta. De los naufragios
 
-###### Art. 840.
+Art. 840.
 
 Las pérdidas y desmejoras que sufran el buque y su cargamento a consecuencia de naufragio o encalladura, serán individualmente de cuenta de los dueños, perteneciéndoles en la misma proporción los restos que se salven.
 
-###### Art. 841.
+Art. 841.
 
 Si el naufragio o encalladura procediere de malicia, descuido o impericia del capitán, o porque el buque salió a la mar no hallándose suficientemente reparado y pertrechado, el naviero o los cargadores podrán pedir al capitán la indemnización de los perjuicios causados al buque o al cargamento por el siniestro, conforme a lo dispuesto en los artículos 610, 612, 614 y 621.
 
-###### Art. 842.
+Art. 842.
 
 Los objetos salvados del naufragio quedarán especialmente afectos al pago de los gastos del respectivo salvamento, y su importe deberá ser satisfecho por los dueños de aquéllos antes de entregárselos, y con preferencia a otra cualquiera obligación si las mercaderías se vendiesen
 
-###### Art. 843.
+Art. 843.
 
 Si, navegando varios buques en conserva, naufragare alguno de ellos, la carga salvada se repartirá entre los demás en proporción a lo que cada uno pueda recibir.
 
@@ -4646,7 +4562,7 @@ Si algún capitán se negase sin justa causa a recibir la que le corresponda, el
 
 Si no fuere posible trasladar a los demás buques todo el cargamento náufrago, se salvarán con preferencia los objetos de más valor y de menos volumen, haciéndose la designación por el capitán con acuerdo de los oficiales de su buque.
 
-###### Art. 844.
+Art. 844.
 
 El capitán que hubiere recogido los efectos salvados del naufragio continuará su rumbo al puerto de su destino, y, en llegando, los depositará, con intervención judicial, a disposición de sus legítimos dueños.
 
@@ -4654,7 +4570,7 @@ En el caso de variar de rumbo, si pudiere descargar en el puerto a que iban cons
 
 Todos los gastos de esta arribada serán de cuenta de los dueños de la carga, así como el pago de los fletes que, atendidas las circunstancias del caso, se señalen por convenio o por decisión judicial.
 
-###### Art. 845.
+Art. 845.
 
 Si en el buque no hubiere interesado en la carga que pueda satisfacer los gastos y los fletes correspondientes al salvamento, el Juez o Tribunal competente podrá acordar la venta de la parte necesaria para satisfacerlos con su importe. Lo mismo se ejecutará cuando fuese peligrosa su conservación, o cuando en el término de un año no se hubiese podido averiguar quiénes fueren sus legítimos dueños.
 
@@ -4666,7 +4582,7 @@ En ambos casos se procederá con la publicidad y formalidades determinadas en el
 
 ###### Sección primera. Disposiciones comunes a toda clase de averías
 
-###### Art. 846.
+Art. 846.
 
 Los interesados en la justificación y liquidación de las averías podrán convenirse y obligarse mutuamente en cualquier tiempo acerca de la responsabilidad, liquidación y pago de ellas.
 
@@ -4680,7 +4596,7 @@ A falta de convenio, se observarán las reglas siguientes:
 
 4.ª Si la avería hubiese ocurrido cerca del puerto de destino, de modo que se pueda arribar a dicho puerto, en él se practicarán las operaciones de que tratan las reglas primera y segunda.
 
-###### Art. 847.
+Art. 847.
 
 Tanto en el caso de hacerse liquidación de las averías privadamente en virtud de lo convenido, como en el de intervenir la autoridad judicial a petición de cualquiera de los interesados no conformes, todos serán citados y oídos si no hubieren renunciado a ello.
 
@@ -4688,15 +4604,15 @@ Cuando no se hallaren presentes o no tuvieren legítimo representante, se hará 
 
 Cuando el representante sea persona conocida en el lugar donde se haga la liquidación, se admitirá y producirá efecto legal su intervención, aunque sólo esté autorizado por carta del naviero, del cargador o del asegurador.
 
-###### Art. 848.
+Art. 848.
 
 Las demandas sobre averías no serán admisibles si no excedieren del 5 por 100 del interés que el demandante tenga en el buque o en el cargamento, siendo gruesas, y del 1 por 100 del efecto averiado, si fueren simples, deduciéndose en ambos casos los gastos de tasación, salvo pacto en contrario.
 
-###### Art. 849.
+Art. 849.
 
 Los daños, averías, préstamos a la gruesa y sus premios, y cualesquiera otras pérdidas, no devengarán interés de demora sino pasado el plazo de tres días, a contar desde el en que la liquidación haya sido terminada y comunicada a los interesados en el buque, en la carga o en ambas cosas a la vez.
 
-###### Art. 850.
+Art. 850.
 
 Si, por consecuencia de uno o varios accidentes de mar ocurrieren en un mismo viaje averías simples y gruesas del buque, del cargamento o de ambos, se determinarán con separación los gastos y daños pertenecientes a cada avería, en el puerto donde se hagan las reparaciones, o se descarguen, vendan o beneficien las mercaderías.
 
@@ -4704,7 +4620,7 @@ Al efecto, los capitanes estarán obligados a exigir de los peritos tasadores y 
 
 ###### Sección segunda. De la liquidación de las averías gruesas
 
-###### Art. 851.
+Art. 851.
 
 A instancia del capitán se procederá privadamente, mediante el acuerdo de todos los interesados, al arreglo, liquidación y distribución de las averías gruesas.
 
@@ -4712,11 +4628,11 @@ A este efecto, dentro de las cuarenta y ocho horas siguientes a la llegada del b
 
 No siendo la avenencia posible, el capitán acudirá al Juez o Tribunal competente, que lo será el del puerto donde hayan de practicarse aquellas diligencias, conforme a las disposiciones de este Código, o al Cónsul de España, si lo hubiese, y si no, a la autoridad local, cuando hayan de verificarse en puerto extranjero.
 
-###### Art. 852.
+Art. 852.
 
 Si el capitán no cumpliere con lo dispuesto en el artículo anterior, el naviero o los cargadores reclamarán la liquidación, sin perjuicio de la acción que les corresponda para pedirle indemnización.
 
-###### Art. 853.
+Art. 853.
 
 Nombrados los peritos por los interesados o por el Juez o Tribunal, procederán, previa la aceptación, al reconocimiento del buque y de las reparaciones que necesite y a la tasación de su importe, distinguiendo estas pérdidas y daños de los que provengan de vicio propio de las cosas.
 
@@ -4724,7 +4640,7 @@ También declararán los peritos si pueden ejecutarse las reparaciones desde lue
 
 Respecto a las mercaderías, si la avería fuere perceptible a la simple vista, deberá verificarse su reconocimiento antes de entregarlas. No apareciendo a la vista al tiempo de la descarga, podrá hacerse después de su entrega, siempre que se verifique dentro de las cuarenta y ocho horas de la descarga, y sin perjuicio de las demás pruebas que estimen convenientes los peritos.
 
-###### Art. 854.
+Art. 854.
 
 La evaluación de los objetos que hayan de contribuir a la avería gruesa, y la de los que constituyen la avería, se sujetará a las reglas siguientes:
 
@@ -4746,7 +4662,7 @@ Esta rebaja no se hará en las anclas y cadenas.
 
 8.ª Los fletes representarán el 50 por 100 como capital contribuyente.
 
-###### Art. 855.
+Art. 855.
 
 Las mercaderías cargadas en el combés del buque contribuirán a la avería gruesa si se salvaren; pero no darán derecho a indemnización si se perdieren habiendo sido arrojadas al mar por salvamento común, salvo cuando en la navegación de cabotaje permitieren las Ordenanzas marítimas su carga en esa forma.
 
@@ -4754,7 +4670,7 @@ Lo mismo sucederá con las que existan a bordo y no consten comprendidas en los 
 
 En todo caso, el fletante y el capitán responderán a los cargadores de los perjuicios de la echazón, si la colocación en el combés se hubiere hecho sin consentimiento de éstos.
 
-###### Art. 856.
+Art. 856.
 
 No contribuirán a la avería gruesa las municiones de boca y guerra que lleve el buque, ni las ropas ni vestidos de uso de su capitán, oficiales y tripulación.
 
@@ -4762,11 +4678,11 @@ También quedarán exceptuados las ropas y vestidos de uso de los cargadores, so
 
 Los efectos arrojados tampoco contribuirán al pago de las averías gruesas que ocurran a las mercaderías salvadas en riesgo diferente y posterior.
 
-###### Art. 857.
+Art. 857.
 
 Terminada por los peritos la valuación de los efectos salvados, y de los perdidos que constituyan la avería gruesa, hechas las reparaciones del buque, si hubiere lugar a ello, y aprobadas en este caso las cuentas de las mismas por los interesados o por el Juez o Tribunal, pasará el expediente íntegro al liquidador nombrado para que proceda a la distribución de la avería.
 
-###### Art. 858.
+Art. 858.
 
 Para verificar la liquidación, examinará el liquidador la protesta del capitán, comprobándola, si fuere necesario, con el libro de navegación, y todos los contratos que hubieren mediado entre los interesados en la avería, las tasaciones, reconocimientos periciales y cuentas de reparaciones hechas. Si, por resultado de este examen, hallare en el procedimiento algún defecto que pueda lastimar los derechos de los interesados o afectar la responsabilidad del capitán, llamará sobre ello la atención para que se subsane, siendo posible, y en otro caso, lo consignará en los preliminares de la liquidación.
 
@@ -4780,53 +4696,53 @@ Enseguida procederá a la distribución del importe de la avería, para lo cual 
 
 Determinada la suma de la avería gruesa conforme a lo dispuesto en este Código, se distribuirá a prorrata entre los valores llamados a costear­la.
 
-###### Art. 859.
+Art. 859.
 
 Los aseguradores del buque, del flete y de la carga estarán obligados a pagar por la indemnización de la avería gruesa tanto cuanto se exija a cada uno de estos objetos, respectivamente.
 
-###### Art. 860.
+Art. 860.
 
 Si, no obstante la echazón de mercaderías, rompimiento de palos, cuerdas y aparejos, se perdiere el buque corriendo el mismo riesgo, no habrá lugar a contribución alguna por avería gruesa.
 
 Los dueños de los efectos salvados no serán responsables a la indemnización de los arrojados al mar, perdidos o deteriorados.
 
-###### Art. 861.
+Art. 861.
 
 Si después de haberse salvado el buque del riesgo que dio lugar a la echazón, se perdiere por otro accidente ocurrido durante el viaje, los efectos salvados y subsistentes del primer riesgo continuarán afectos a la contribución de la avería gruesa, según su valor en el estado en que se encuentren, deduciendo los gastos hechos para su salvamento.
 
-###### Art. 862.
+Art. 862.
 
 Si, a pesar de haberse salvado el buque y la carga por consecuencia del corte de palos o de otro daño inferido al buque deliberadamente con aquel objeto, luego se perdieren o fueren robadas las mercaderías, el capitán no podrá exigir de los cargadores o consignatarios que contribuyan a la indemnización de la avería, excepto si la pérdida ocurriere por hecho del mismo dueño o consignatario.
 
-###### Art. 863.
+Art. 863.
 
 Si el dueño de las mercaderías arrojadas al mar las recobrase después de haber recibido la indemnización de avería gruesa, estará obligado a devolver al capitán y a los demás interesados en el cargamento la cantidad que hubiere percibido, deduciendo el importe del perjuicio causado por la echazón y de los gastos hechos para recobrarlas.
 
 En este caso, la cantidad devuelta se distribuirá entre el buque y los interesados en la carga, en la misma proporción con que hubieren contribuido al pago de la avería.
 
-###### Art. 864.
+Art. 864.
 
 Si el propietario de los efectos arrojados los recobrare sin haber reclamado indemnización, no estará obligado a contribuir al pago de las averías gruesas que hubieren ocurrido al resto del cargamento después de la echazón.
 
-###### Art. 865.
+Art. 865.
 
 El repartimiento de la avería gruesa no tendrá fuerza ejecutiva hasta que haya recaído la conformidad, o, en su defecto, la aprobación del Juez o Tribunal, previo examen de la liquidación y audiencia instructiva de los interesados presentes o de sus representantes.
 
-###### Art. 866.
+Art. 866.
 
 Aprobada la liquidación, corresponderá al capitán hacer efectivo el importe del repartimiento, y será responsable a los dueños de las cosas averiadas de los perjuicios que por su morosidad o negligencia se les sigan.
 
-###### Art. 867.
+Art. 867.
 
 Si los contribuyentes dejaren de hacer efectivo el importe del repartimiento en el término del tercer día después de haber sido a ello requeridos, se procederá, a solicitud del capitán, contra los efectos salvados, hasta verificar el pago con su producto.
 
-###### Art. 868.
+Art. 868.
 
 Si el interesado en recibir los efectos salvados no diere fianza suficiente para responder de la parte correspondiente a la avería gruesa, el capitán podrá diferir la entrega de aquéllos hasta que se haya verificado el pago.
 
 ###### Sección tercera. De la liquidación de las averías simples
 
-###### Art. 869.
+Art. 869.
 
 Los peritos que el Juez o Tribunal o los interesados nombren, según los casos, procederán al reconocimiento y valuación de las averías en la forma prevenida en el artículo 853 y en el 854, reglas 2.ª a la 7.ª, en cuanto les sean aplicables.
 
@@ -4840,19 +4756,19 @@ Los peritos que el Juez o Tribunal o los interesados nombren, según los casos, 
 
 ###### Sección primera. De la suspensión de pagos y de sus efectos
 
-###### Art. 870.
+Art. 870.
 
 El comerciante que, poseyendo bienes suficientes para cubrir todas sus deudas, prevea la imposibilidad de efectuarlo a las fechas de sus respectivos vencimientos, podrá constituirse en estado de suspensión de pagos, que declarará el Juez de Primera Instancia de su domicilio en vista de su manifestación.
 
-###### Art. 871.
+Art. 871.
 
 También podrá el comerciante que posea bienes suficientes para cubrir todo su pasivo, presentarse en estado de suspensión de pagos, dentro de las cuarenta y ocho horas siguientes al vencimiento de una obligación que no haya satisfecho.
 
-###### Art. 872.
+Art. 872.
 
 El comerciante que pretenda se le declare en estado de suspensión de pagos, deberá acompañar a su instancia el balance de su activo y pasivo y la proposición de la espera que solicite de sus acreedores, que no podrá exceder de tres años. Si bajo cualquier forma se pretendiese quita o rebaja de los créditos, se negará el Juez a tramitar la solicitud de suspensión de pagos.
 
-###### Art. 873.
+Art. 873.
 
 El expediente de suspensión de pagos se acomodará a los trámites marcados en la Ley especial. Si la espera fuese desestimada por la Junta, quedará terminado el expediente.
 
@@ -4862,11 +4778,11 @@ Para que dichas sociedades no comprendidas en el artículo 930 puedan constituir
 
 ###### Sección segunda. Disposiciones generales sobre las quiebras
 
-###### Art. 874.
+Art. 874.
 
 Se considera en estado de quiebra al comerciante que sobresee en el pago corriente de sus obligaciones.
 
-###### Art. 875.
+Art. 875.
 
 Procederá la declaración de quiebra:
 
@@ -4874,31 +4790,31 @@ Procederá la declaración de quiebra:
 
 2.° A solicitud fundada de acreedor legítimo.
 
-###### Art. 876.
+Art. 876.
 
 Para la declaración de quiebra a instancia de acreedor, será necesario que la solicitud se funde en título por el cual se haya despachado mandamiento de ejecución o apremio y que del embargo no resulten bienes libres bastantes para el pago.
 
 También procederá la declaración de quiebra a instancia de acreedores que, aunque no hubieren obtenido mandamiento de embargo, justifiquen sus títulos de crédito, y que el comerciante ha sobreseído de una manera general en el pago corriente de sus obligaciones, o que no ha presentado su proposición de convenio, en el caso de suspensión de pagos, dentro del plazo señalado en el artículo 872.
 
-###### Art. 877.
+Art. 877.
 
 En el caso de fuga u ocultación de un comerciante, acompañada del cerramiento de sus escritorios, almacenes o dependencias, sin haber dejado persona que en su representación los dirija y cumpla sus obligaciones, bastará para la declaración de quiebra, a instancia de acreedor, que éste justifique su título y pruebe aquellos hechos por información que ofrezca al Juez o Tribunal.
 
 Los Jueces procederán de oficio, además, en casos de fuga notoria o de que tuvieren noticia exacta, a la ocupación de los establecimientos del fugado, y prescribirán las medidas que exija su conservación, entre tanto que los acreedores usan de su derecho sobre la declaración de quiebra.
 
-###### Art. 878.
+Art. 878.
 
 Declarada la quiebra, el quebrado quedará inhabilitado para la administración de sus bienes.
 
 Todos sus actos de dominio y administración posteriores a la época a que se retrotraigan los efectos de la quiebra serán nulos.
 
-###### Art. 879.
+Art. 879.
 
 Las cantidades que el quebrado hubiere satisfecho en dinero, efectos o valores de crédito en los quince días precedentes a la declaración de quiebra, por deudas y obligaciones directas cuyo vencimiento fuere posterior a ésta, se devolverán a la masa por quienes las percibieron.
 
 El descuento de sus propios efectos, hecho por el comerciante dentro del mismo plazo, se considerará como pago anticipado.
 
-###### Art. 880.
+Art. 880.
 
 Se reputarán fraudulentos y serán ineficaces respecto a los acreedores del quebrado los contratos celebrados por éste en los treinta días precedentes a su quiebra, si pertenecen a alguna de las clases siguientes:
 
@@ -4912,7 +4828,7 @@ Se reputarán fraudulentos y serán ineficaces respecto a los acreedores del que
 
 5.ª Las donaciones entre vivos que no tengan conocidamente el carácter de remuneratorias, otorgadas después del balance anterior a la quiebra, si de éste resultare un pasivo superior al activo del quebrado.
 
-###### Art. 881.
+Art. 881.
 
 Podrán anularse a instancia de los acreedores, mediante la prueba de haber el quebrado procedido con ánimo de defraudarlos en sus derechos:
 
@@ -4926,27 +4842,27 @@ Podrán anularse a instancia de los acreedores, mediante la prueba de haber el q
 
 5.º Todos los contratos, obligaciones y operaciones mercantiles del quebrado que no sean anteriores en diez días, a lo menos, a la declaración de quiebra.
 
-###### Art. 882.
+Art. 882.
 
 Podrá revocarse a instancia de los acreedores toda donación o contrato celebrado en los dos años anteriores a la quiebra, si llegare a probarse cualquier especie de suposición o simulación hecha en fraude de aquéllos.
 
-###### Art. 883.
+Art. 883.
 
 En virtud de la declaración de quiebra, se tendrán por vencidas a la fecha de la misma las deudas pendientes del quebrado.
 
 Si el pago se verificase antes del tiempo prefijado en la obligación, se hará con el descuento correspondiente.
 
-###### Art. 884.
+Art. 884.
 
 Desde la fecha de la declaración de quiebra dejarán de devengar interés todas las deudas del quebrado, salvo los créditos hipotecarios y pignoraticios hasta donde alcance la respectiva garantía.
 
-###### Art. 885.
+Art. 885.
 
 El comerciante que obtuviere la revocación de la declaración de quiebra solicitada por sus acreedores, podrá ejercitar contra éstos la acción de daños y perjuicios, si hubieren procedido con malicia, falsedad o injusticia manifiesta.
 
 ###### Sección tercera. De las clases de quiebras y de los cómplices en las mismas
 
-###### Art. 886.
+Art. 886.
 
 Para los efectos legales se distinguirán tres clases de quiebras, a saber:
 
@@ -4956,11 +4872,11 @@ Para los efectos legales se distinguirán tres clases de quiebras, a saber:
 
 3.ª Insolvencia fraudulenta.
 
-###### Art. 887.
+Art. 887.
 
 Se entenderá quiebra fortuita la del comerciante a quien sobrevinieren infortunios que, debiendo estimarse casuales en el orden regular y prudente de una buena administración mercantil, reduzcan su capital al extremo de no poder satisfacer en todo o en parte sus deudas.
 
-###### Art. 888.
+Art. 888.
 
 Se considerará quiebra culpable la de los comerciantes que se hallaren en alguno de los casos siguientes:
 
@@ -4974,7 +4890,7 @@ Se considerará quiebra culpable la de los comerciantes que se hallaren en algun
 
 5.° Si constare que en el período transcurrido desde el último inventario hasta la declaración de la quiebra hubo tiempo en que el quebrado debía, por obligaciones directas, doble cantidad del haber líquido que le resultaba en el inventario.
 
-###### Art. 889.
+Art. 889.
 
 Serán también reputados en juicio quebrados culpables, salvas las excepciones que propongan y prueben para demostrar la inculpabilidad de la quiebra:
 
@@ -4984,7 +4900,7 @@ Serán también reputados en juicio quebrados culpables, salvas las excepciones 
 
 3.° Los que, habiéndose ausentado al tiempo de la declaración de la quiebra o durante el progreso del juicio, dejaren de presentarse personalmente en los casos en que la Ley impone esta obligación, no mediando legítimo impedimento.
 
-###### Art. 890.
+Art. 890.
 
 Se reputará quiebra fraudulenta la de los comerciantes en quienes concurra alguna de las circunstancias siguientes:
 
@@ -5018,17 +4934,17 @@ Se reputará quiebra fraudulenta la de los comerciantes en quienes concurra algu
 
 15. Si, hecha la declaración de quiebra, hubiere percibido y aplicado a usos personales dinero, efectos o créditos de la masa, o distraído de ésta alguna de sus pertenencias.
 
-###### Art. 891.
+Art. 891.
 
 La quiebra del comerciante cuya verdadera situación no pueda deducirse de sus libros, se presumirá fraudulenta, salvo prueba en contrario.
 
-###### Art. 892.
+Art. 892.
 
 La quiebra de los agentes mediadores del comercio se reputará fraudulenta cuando se justifique que hicieron por su cuenta, en nombre propio o ajeno, alguna operación de tráfico o giro, aun cuando el motivo de la quiebra no proceda de estos hechos.
 
 Si sobreviniere la quiebra por haberse constituido el agente garante de las operaciones en que intervino, se presumirá la quiebra fraudulenta, salvo prueba en contrario.
 
-###### Art. 893.
+Art. 893.
 
 Serán considerados cómplices de las quiebras fraudulentas:
 
@@ -5050,7 +4966,7 @@ Serán considerados cómplices de las quiebras fraudulentas:
 
 9.º Los agentes mediadores que intervengan en operaciones de tráfico o giro que hiciere el comerciante declarado en quiebra.
 
-###### Art. 894.
+Art. 894.
 
 Los cómplices de los quebrados serán condenados, sin perjuicio de las penas en que incurran con arreglo a las Leyes criminales:
 
@@ -5058,49 +4974,49 @@ Los cómplices de los quebrados serán condenados, sin perjuicio de las penas en
 
 2.º A reintegrar a la misma masa los bienes, derechos y acciones sobre cuya sustracción hubiere recaído la declaración de su complicidad, con intereses e indemnización de daños y perjuicios.
 
-###### Art. 895.
+Art. 895.
 
 La calificación de la quiebra, para exigir al deudor la responsabilidad criminal, se hará siempre en ramo separado, que se sustanciará con audiencia del Ministerio Fiscal, de los síndicos y del mismo quebrado.
 
 Los acreedores tendrán derecho a personarse en el expediente y perseguir al fallido; pero lo harán a sus expensas, sin acción a ser reintegrados por la masa de los gastos del juicio ni de las costas, cualquiera que sea el resultado de sus gestiones.
 
-###### Art. 896.
+Art. 896.
 
 En ningún caso, ni a instancia de parte ni de oficio, se procederá, por los delitos de quiebra culpable o fraudulenta, sin que antes el Juez o Tribunal haya hecho la declaración de quiebra y la de haber méritos para proceder criminalmente.
 
-###### Art. 897.
+Art. 897.
 
 La calificación de quiebra fortuita por sentencia firme no será obstáculo para el procedimiento criminal, cuando de los juicios pendientes sobre convenio, reconocimiento de créditos o cualquiera otra incidencia resultaren indicios de hechos declarados punibles en el Código Penal, los que se someterán al conocimiento del Juez o Tribunal competente. En estos casos deberá ser oído previamente el Ministerio público.
 
 ###### Sección cuarta. Del convenio de los quebrados con sus acreedores
 
-###### Art. 898.
+Art. 898.
 
 En cualquier estado del juicio, terminado el reconocimiento de créditos y hecha la calificación de la quiebra, el quebrado y sus acreedores podrán hacer los convenios que estimen oportunos.
 
 No gozarán de este derecho los quebrados fraudulentos, ni los que se fugaren durante el juicio de quiebra.
 
-###### Art. 899.
+Art. 899.
 
 Los convenios entre los acreedores y el quebrado han de ser hechos en Junta de acreedores debidamente constituida.
 
 Los pactos particulares entre el quebrado y cualquiera de sus acreedores serán nulos: el acreedor que los hiciere perderá sus derechos en la quiebra, y el quebrado, por este solo hecho, será calificado de culpable, cuando no mereciese ser considerado como quebrado fraudulento.
 
-###### Art. 900.
+Art. 900.
 
 Los acreedores singularmente privilegiados, los privilegiados y los hipotecarios podrán abstenerse de tomar parte en la resolución de la Junta sobre el convenio; y absteniéndose, éste no les parará perjuicio en sus respectivos derechos.
 
 Si, por el contrario, prefiriesen tener voz y voto en el convenio propuesto, serán comprendidos en las esperas o quitas que la Junta acuerde, sin perjuicio del lugar y grado que corresponda al título de su crédito.
 
-###### Art. 901.
+Art. 901.
 
 La proposición de convenio se discutirá y pondrá a votación, formando resolución el voto de un número de acreedores que componga la mitad y uno más de los concurrentes, siempre que su interés en la quiebra cubra las tres quintas partes del total pasivo, deducido el importe de los créditos de los acreedores comprendidos en el párrafo primero del artículo anterior que hubieren usado del derecho consignado en dicho párrafo.
 
-###### Art. 902.
+Art. 902.
 
 Dentro de los ocho días siguientes a la celebración de la Junta en que se hubiere acordado el convenio, los acreedores disidentes y los que no hubieren concurrido a la Junta podrán oponerse a la aprobación del mismo.
 
-###### Art. 903.
+Art. 903.
 
 Las únicas causas en que podrá fundarse la oposición al convenio serán:
 
@@ -5114,29 +5030,29 @@ Las únicas causas en que podrá fundarse la oposición al convenio serán:
 
 5.ª Inexactitud fraudulenta en el balance general de los negocios del fallido, o en los informes de los síndicos, para facilitar la admisión de las proposiciones del deudor.
 
-###### Art. 904.
+Art. 904.
 
 Aprobado el convenio, y salvo lo dispuesto en el artículo 900, será obligatorio para el fallido y para todos los acreedores cuyos créditos daten de época anterior a la declaración de quiebra, si hubieren sido citados en forma legal, o si, habiéndoseles notificado la aprobación del convenio, no hubieren reclamado contra éste en los términos prevenidos en la Ley de Enjuiciamiento Civil, aun cuando no estén comprendidos en el balance ni hayan sido parte en el procesamiento.
 
-###### Art. 905.
+Art. 905.
 
 En virtud del convenio, no mediando pacto expreso en contrario, los créditos quedarán extinguidos en la parte de que se hubiere hecho remisión al quebrado, aun cuando le quedare algún sobrante de los bienes de la quiebra, o posteriormente llegare a mejor fortuna.
 
-###### Art. 906.
+Art. 906.
 
 Si el deudor convenido faltare al cumplimiento de lo estipulado, cualquiera de sus acreedores podrá pedir la rescisión del convenio y la continuación de la quiebra ante el juez o Tribunal que hubiere conocido de la misma.
 
-###### Art. 907.
+Art. 907.
 
 En el caso de no haber mediado el pacto expreso de que habla el artículo 905, los acreedores que no sean satisfechos íntegramente con lo que perciban del haber de la quiebra hasta el término de la liquidación de ésta, conservarán acción, por lo que se les reste en deber, sobre los bienes que ulteriormente adquiera o pueda adquirir el quebrado.
 
 ###### Sección quinta. De los derechos de los acreedores en caso de quiebra y de su respectiva graduación
 
-###### Art. 908.
+Art. 908.
 
 Las mercaderías, efectos y cualquiera otra especie de bienes que existan en la masa de la quiebra, cuya propiedad no se hubiere transferido al quebrado por un título legal e irrevocable, se considerarán de dominio ajeno y se pondrán a disposición de sus legítimos dueños, previo el reconocimiento de su derecho en Junta de acreedores o en sentencia firme, reteniendo la masa los derechos que en dichos bienes pudieren corresponder al quebrado, en cuyo lugar quedará sustituida aquélla, siempre que cumpliere las obligaciones anejas a los mismos.
 
-###### Art. 909.
+Art. 909.
 
 Se considerarán comprendidos en el precepto del artículo anterior para los efectos señalados en él:
 
@@ -5160,19 +5076,19 @@ Se considerarán comprendidos en el precepto del artículo anterior para los efe
 
 En los casos de este número y del 8.°, los síndicos podrán detener los géneros comprados o reclamarlos para la masa, pagando su precio al vendedor.
 
-###### Art. 910.
+Art. 910.
 
 Igualmente se considerará comprendido en el precepto del artículo 908, para los efectos determinados en el mismo, el importe de los billetes en circulación de los Bancos de emisión, en las quiebras de estos establecimientos.
 
-###### Art. 911.
+Art. 911.
 
 Con el producto de los bienes de la quiebra, hechas las deducciones que prescriben los artículos anteriores, se pagará a los acreedores con arreglo a lo establecido en los artículos siguientes.
 
-###### Art. 912.
+Art. 912.
 
 La graduación de créditos se hará dividiéndolos en dos secciones: la primera, comprenderá los créditos que hayan de ser satisfechos con el producto de los bienes muebles de la quiebra; y la segunda, los que hayan de pagarse con el producto de los inmuebles.
 
-###### Art. 913.
+Art. 913.
 
 La prelación de los acreedores de la primera Sección se establecerá por el orden siguiente:
 
@@ -5196,7 +5112,7 @@ D) Los titulares de créditos derivados de los regímenes obligatorios de subsid
 
 6.º Los acreedores comunes por derecho civil.
 
-###### Art. 914.
+Art. 914.
 
 La prelación en el pago a los acredores de la segunda sección se sujetará al orden siguiente:
 
@@ -5204,11 +5120,11 @@ La prelación en el pago a los acredores de la segunda sección se sujetará al 
 
 2.º Los acreedores singularmente privilegiados y demás enumerados en el artículo anterior, por el orden establecido en el mismo.
 
-###### Art. 915.
+Art. 915.
 
 Las sumas que los acreedores hipotecarios legales percibiesen de los bienes muebles, realizados que sean, serán abonadas en cuenta de lo que hubieren de percibir por la venta de inmuebles; y si hubiesen percibido el total de su crédito, se tendrá por saldado y se pasará a pagar al que siga por orden de fechas.
 
-###### Art. 916.
+Art. 916.
 
 Los acreedores percibirán sus créditos sin distinción de fechas, a prorrata dentro de cada clase y con sujeción al orden señalado en los artículos 913 y 914.
 
@@ -5220,11 +5136,11 @@ Exceptuándose:
 
 Quedan a salvo, no obstante las disposiciones anteriores, los privilegios establecidos en este Código sobre cosa determinada, en cuyo caso, si concurrieren varios acreedores de la misma clase, se observará la regla general.
 
-###### Art. 917.
+Art. 917.
 
 No se pasará a distribuir el producto de la venta entre los acreedores de un grado, letra o número de los fijados en los artículos 913 y 914, sin que queden completamente saldados los créditos del grado, letra o número de los artículos referidos, según su orden de prelación.
 
-###### Art. 918.
+Art. 918.
 
 Los acreedores con prenda constituida por escritura pública o en póliza intervenida por agente o corredor no tendrán obligación de traer a la masa los valores u objetos que recibieron en prenda, a menos que la representación de la quiebra los quisiere recobrar satisfaciendo íntegramente el crédito a que estuvieren afectos.
 
@@ -5234,81 +5150,81 @@ El sobrante que resultare después de extinguido el crédito será entregado a l
 
 Si, por el contrario, aún resultase un saldo contra el quebrado, el acreedor será considerado como escriturario, en el lugar que le corresponda según la fecha del contrato.
 
-###### Art. 919.
+Art. 919.
 
 Los acreedores hipotecarios, ya voluntarios, ya legales, cuyos créditos no quedasen cubiertos con la venta de los inmuebles que les estuviesen hipotecados, serán considerados, en cuanto al resto, como acreedores escriturarios, concurriendo con los demás de este grado, según la fecha de sus títulos.
 
 ###### Sección sexta. De la rehabilitación del quebrado
 
-###### Art. 920.
+Art. 920.
 
 Los quebrados fraudulentos no podrán ser rehabilitados.
 
-###### Art. 921.
+Art. 921.
 
 Los quebrados no comprendidos en el artículo anterior podrán obtener su rehabilitación justificando el cumplimiento íntegro del convenio aprobado que hubiesen hecho con sus acreedores.
 
 Si no hubiere mediado convenio, estarán obligados a probar que, con el haber de la quiebra, o mediante entregas posteriores, quedaron satisfechas todas las obligaciones reconocidas en el procedimiento de la quiebra.
 
-###### Art. 922.
+Art. 922.
 
 Con la habilitación del quebrado cesarán todas las interdicciones legales que produce la declaración de quiebra.
 
 ###### Sección séptima. Disposiciones generales relativas a la quiebra de las sociedades mercantiles en general
 
-###### Art. 923.
+Art. 923.
 
 La quiebra de una sociedad en nombre colectivo o en comandita lleva consigo la de los socios que tengan en ellas responsabilidad solidaria, conforme a los artículos 127 y 148 de este Código, y producirá, respecto de todos los dichos socios, los efectos inherentes a la declaración de la quiebra, pero manteniéndose siempre separadas las liquidaciones respectivas.
 
-###### Art. 924.
+Art. 924.
 
 La quiebra de uno o más socios no produce por sí sola la de la sociedad.
 
-###### Art. 925.
+Art. 925.
 
 Si los socios comanditarios o de compañías anónimas no hubieren entregado al tiempo de la declaración de la quiebra el total de las cantidades que se obligaron a poner en la sociedad, el administrador o administradores de la quiebra tendrán derecho para reclamarles los dividendos pasivos que sean necesarios dentro del límite de su respectiva responsabilidad.
 
-###### Art. 926.
+Art. 926.
 
 Los socios comanditarios, los de sociedades anónimas y los de cuentas en participación que a la vez sean acreedores de la quiebra, no figurarán en el pasivo de la misma más que por la diferencia que resulte a su favor después de cubiertas las cantidades que estuvieren obligados a poner en el concepto de tales socios.
 
-###### Art. 927.
+Art. 927.
 
 En las sociedades colectivas, los acreedores particulares de los socios cuyos créditos fueren anteriores a la constitución de la sociedad, concurrirán con los acreedores de ésta, colocándose en el lugar y grado que les corresponda, según la naturaleza de sus respectivos créditos, conforme a lo dispuesto en los artículos 913, 914 y 915 de este Código.
 
 Los acreedores posteriores sólo tendrán derecho a cobrar sus créditos del remanente, si lo hubiere, después de satisfechas las deudas sociales, salva siempre la preferencia otorgada por las Leyes a los créditos privilegiados y a los hipotecarios.
 
-###### Art. 928.
+Art. 928.
 
 El convenio, en la quiebra de sociedades anónimas que no se hallan en liquidación, podrá tener por objeto la continuación o el traspaso de la empresa con las condiciones que se fijen en el mismo convenio.
 
-###### Art. 929.
+Art. 929.
 
 Las compañías estarán representadas durante la quiebra según hubieren previsto para este caso los estatutos, y, en su defecto, por el consejo de administración; y podrán en cualquier estado de la misma presentar a los acreedores las proposiciones de convenio que estimen oportunas, las cuales deberán resolverse con arreglo a lo que se dispone en la Sección siguiente.
 
 ###### Sección octava. De la suspensión de pagos y de las quiebras de las compañías y empresas de ferrocarriles y demás obras públicas
 
-###### Art. 930.
+Art. 930.
 
 Las compañías y empresas de ferrocarriles y demás obras de servicio público general, provincial o municipal que se hallaren en la imposibilidad de saldar sus obligaciones, podrán presentarse al Juez o Tribunal en estado de suspensión de pagos.
 
 También podrá hacerse la declaración de suspensión de pagos a instancia de uno o más acreedores legítimos, entendiéndose por tales, para los efectos de este artículo, los comprendidos en el 876.
 
-###### Art. 931.
+Art. 931.
 
 Por ninguna acción judicial ni administrativa podrá interrumpirse el servicio de explotación de los ferrocarriles ni de ninguna otra obra pública.
 
-###### Art. 932.
+Art. 932.
 
 La compañía o empresa que se presentare en estado de suspensión de pagos, solicitando convenio con sus acreedores, deberá acompañar a su solicitud el balance de su activo y pasivo.
 
 Para los efectos relativos al convenio, se dividirán los acreedores en tres grupos: el primero comprenderá los créditos de trabajo personal y los procedentes de expropiaciones, obras y material; el segundo, los de las obligaciones hipotecarias emitidas por el capital que las mismas representen por los cupones y amortización vencidos y no pagados, computándose los cupones y amortización por su valor total, y las obligaciones según el tipo de emisión, dividiéndose este grupo en tantas secciones cuantas hubieren sido las emisiones de obligaciones hipotecarias, y el tercero, todos los demás créditos, cualquiera que sea su naturaleza y orden de prelación entre sí y con relación a los grupos anteriores.
 
-###### Art. 933.
+Art. 933.
 
 Si la compañía o empresa no presentare el balance en la forma determinada en el artículo anterior, o la declaración de suspensión de pagos hubiese sido solicitada por acreedores que justifiquen las condiciones exigidas en el párrafo 2.° del artículo 930, el Juez o Tribunal mandará que se forme el balance en el término de quince días, pasados los cuales sin presentarlo, se hará de oficio en igual término y a costa de la compañía o empresa deudora.
 
-###### Art. 934.
+Art. 934.
 
 La declaración de suspensión de pagos hecha por el Juez o Tribunal producirá los efectos siguientes:
 
@@ -5318,21 +5234,21 @@ La declaración de suspensión de pagos hecha por el Juez o Tribunal producirá 
 
 3.º Impondrá a las compañías y empresas el deber de presentar al Juez o Tribunal, dentro del término de cuatro meses, una proposición de convenio para el pago de los acreedores, aprobada previamente en junta ordinaria o extraordinaria por los accionistas, si la compañía o empresa deudora estuviere constituida por acciones.
 
-###### Art. 935.
+Art. 935.
 
 El convenio quedará aprobado por los acreedores si lo aceptan los que representen tres quintas partes de cada uno de los grupos o secciones señalados en el artículo 932.
 
 Se entenderá igualmente aprobado por los acreedores, si, no habiendo concurrido, dentro del primer plazo señalado al efecto, número bastante para formar la mayoría de que antes se trata, lo aceptaren en una segunda convocatoria acreedores que representaren los dos quintos del total de cada uno de los dos primeros grupos y de sus secciones, siempre que no hubiese oposición que exceda de otros dos quintos de cualquiera de dichos grupos o secciones, o del total pasivo.
 
-###### Art. 936.
+Art. 936.
 
 Dentro de los quince días siguientes a la publicación del cómputo de los votos, si éste hubiere sido favorable al convenio, los acreedores disidentes y los que no hubieren concurrido podrán hacer oposición al convenio por defectos en la convocación de los acreedores y en las adhesiones de éstos, o por cualquiera de las causas determinadas en los números 2.° al 5.° del artículo 903.
 
-###### Art. 937.
+Art. 937.
 
 Aprobado el convenio sin oposición, o desestimada ésta por sentencia firme, será obligatorio para la compañía o empresa deudora y para todos los acreedores cuyos créditos daten de época anterior a la suspensión de pagos, si hubieren sido citados en forma legal, o si, habiéndoseles notificado el convenio, no hubieren reclamado contra él en los términos prevenidos en la Ley de Enjuiciamiento Civil.
 
-###### Art. 938.
+Art. 938.
 
 Procederá la declaración de quiebra de las compañías o empresas, cuando ellas lo solicitaren, o a instancia de acreedor legítimo, siempre que en este caso se justificare alguna de las condiciones siguientes:
 
@@ -5342,11 +5258,11 @@ Procederá la declaración de quiebra de las compañías o empresas, cuando ella
 
 3.ª Si, aprobado el convenio, no se cumpliere por la compañía o empresa deudora, siempre que en este caso lo soliciten acreedores que representen al menos la vigésima parte del pasivo.
 
-###### Art. 939.
+Art. 939.
 
 Hecha la declaración de quiebra, si subsistiere la concesión, se pondrá en conocimiento del Gobierno o de la corporación que la hubiere otorgado, y se constituirá un Consejo de incautación, compuesto de un presidente nombrado por dicha autoridad; dos vocales designados por la compañía o empresa; uno por cada grupo o sección de acreedores, y tres a pluralidad de todos éstos.
 
-###### Art. 940.
+Art. 940.
 
 El Consejo de incautación organizará provisionalmente el servicio de la obra pública; la administrará y explotará, estando además obligado:
 
@@ -5356,7 +5272,7 @@ El Consejo de incautación organizará provisionalmente el servicio de la obra p
 
 3.º A exhibir los libros y papeles pertenecientes a la compañía o empresa, cuando proceda y lo decrete el Juez o Tribunal.
 
-###### Art. 941.
+Art. 941.
 
 En la graduación y pago de los acreedores se observará lo dispuesto en la sección 5.ª de este título.
 
@@ -5364,15 +5280,15 @@ En la graduación y pago de los acreedores se observará lo dispuesto en la secc
 
 ###### De las prescripciones
 
-###### Art. 942.
+Art. 942.
 
 Los términos fijados en este Código para el ejercicio de las acciones procedentes de los contratos mercantiles serán fatales, sin que contra ellos se dé restitución.
 
-###### Art. 943.
+Art. 943.
 
 Las acciones que en virtud de este Código no tengan un plazo determinado para deducirse en juicio se regirán por las disposiciones del derecho común.
 
-###### Art. 944.
+Art. 944.
 
 La prescripción se interrumpirá por la demanda u otro cualquier género de interpelación judicial hecha al deudor; por el reconocimiento de las obligaciones, o por la renovación del documento en que se funde el derecho del acreedor.
 
@@ -5380,15 +5296,15 @@ Se considerará la prescripción como no interrumpida por la interpelación judi
 
 Empezará a contarse nuevamente el término de la prescripción en caso de reconocimiento de las obligaciones, desde el día en que se haga; en el de su renovación, desde la fecha del nuevo título; y si en él se hubiere prorrogado el plazo del cumplimiento de la obligación, desde que éste hubiere vencido.
 
-###### Art. 945.
+Art. 945.
 
 La responsabilidad de los agentes de Bolsa, corredores de comercio o intérpretes de buques, en las obligaciones que intervengan por razón de su oficio, prescribirá a los tres años.
 
-###### Art. 946.
+Art. 946.
 
 La acción real contra la fianza de los agentes mediadores sólo durará seis meses, contados desde la fecha del recibo de los efectos públicos, valores de comercio o fondos que se les hubieren entregado para las negociaciones, salvo los casos de interrupción o suspensión expresados en el artículo 944.
 
-###### Art. 947.
+Art. 947.
 
 Las acciones que asisten al socio contra la sociedad, o viceversa, prescribirán por tres años, contados, según los casos, desde la separación del socio, su exclusión, o la disolución de la sociedad.
 
@@ -5396,29 +5312,29 @@ Será necesario, para que este plazo corra, inscribir en el Registro Mercantil l
 
 Prescribirá asimismo por cinco años, contados desde el día señalado para comenzar su cobro, el derecho a percibir los dividendos o pagos que se acuerden por razón de utilidades o capital sobre la parte o acciones que a cada socio corresponda en el haber social.
 
-###### Art. 948.
+Art. 948.
 
 La prescripción en provecho de un asociado que se separó de la sociedad o que fue excluido de ella, constando en la forma determinada en el artículo anterior, no se interrumpirá por los procedimientos judiciales seguidos contra la sociedad o contra otro socio.
 
 La prescripción en provecho del socio que formaba parte de la sociedad en el momento de su disolución, no se interrumpirá por los procedimientos judiciales seguidos contra otro socio, pero sí por los seguidos contra los liquidadores.
 
-###### Art. 949.
+Art. 949.
 
 La acción contra los socios gerentes y administradores de las compañías o sociedades terminará a los cuatro años, a contar desde que por cualquier motivo cesaren en el ejercicio de la administración.
 
-###### Art. 950.
+Art. 950.
 
 Las acciones procedentes de letras de cambio se extinguirán a los tres años de su vencimiento, háyanse o no protestado.
 
 Igual regla se aplicará a las libranzas y pagarés de comercio, cheques, talones y demás documentos de giro o cambio, y a los dividendos, cupones o importe de amortización de obligaciones emitidas conforme a este Código.
 
-###### Art. 951.
+Art. 951.
 
 Las acciones relativas al cobro de portes, fletes, gastos a ellos inherentes y de la contribución de averías comunes, prescribirán a los seis meses de entregar los efectos que los adeudaron.
 
 El derecho al cobro del pasaje prescribirá en igual término, a contar desde el día en que el viajero llegó a su destino, o del en que debía pagarlo.
 
-###### Art. 952.
+Art. 952.
 
 Prescribirán al año:
 
@@ -5430,13 +5346,13 @@ Las acciones por daños o faltas no podrán ser ejercitadas si al tiempo de la e
 
 3.º Las acciones por gastos de la venta judicial de los buques, cargamentos o efectos transportados por mar o tierra, así como las de su custodia, depósito y conservación, y los derechos de navegación y de puerto, pilotaje, socorros, auxilios y salvamentos, contándose el plazo desde que los gastos se hubieren hecho y prestado los auxilios, o desde la terminación del expediente, si se hubiere formalizado sobre el caso.
 
-###### Art. 953.
+Art. 953.
 
 Las acciones para reclamar indemnización por los abordajes prescribirán a los dos años del siniestro.
 
 Estas acciones no serán admisibles si no se hubiere hecho la correspondiente protesta por el capitán del buque perjudicado, o quien le sustituyere en sus funciones, en el primer puerto donde arribaron, conforme a los casos 8.º y 15 del artículo 612, cuando éstos ocurrieren.
 
-###### Art. 954.
+Art. 954.
 
 Prescribirán por tres años, contados desde el término de los respectivos contratos o desde la fecha del siniestro que diere lugar a ellas, las acciones nacidas de los préstamos a la gruesa o de los seguros marítimos.
 
@@ -5444,310 +5360,6 @@ Prescribirán por tres años, contados desde el término de los respectivos cont
 
 ###### Disposición general
 
-###### Art. 955.
+Art. 955.
 
 En los casos de guerra, epidemia oficialmente declarada o revolución, el Gobierno podrá, acordándolo en Consejo de Ministros y dando cuenta a las Cortes, suspender la acción de los plazos señalados por este Código para los efectos de las operaciones mercantiles, determinando los puntos o plazas donde estime conveniente la suspensión, cuando ésta no haya de ser general en todo el Reino.
-
-##### ANÁLISIS
-
-- Rango: Real Decreto
-
-- Fecha de disposición: 22/08/1885
-
-- Fecha de publicación: 16/10/1885
-
-- Fecha de entrada en vigor: 01/01/1886
-
-- Publicada en núms. 289 a 304, 306 a 310, 315 a 316, 318 a 319, 321, 325 y 328, de 16 a 31 de octubre y 2 a 6, 11 a 12, 14 a 15, 17, 21 y 24 de noviembre de 1885.
-
-###### Referencias posteriores
-
-- Ordenado por contenido
-
-- Ordenado por fecha
-
-Ordenado por contenido
-
-- SE DEROGA: los arts. 6 a 12, por Ley 16/2022, de 5 de septiembre (Ref. BOE-A-2022-14580 ). el Libro III y los arts. 19.3 y 951 a 954, por Ley 14/2014, de 24 de julio (Ref. BOE-A-2014-7877 ). lo indicado del art. 580 y SE MODIFICA el art. 13.2, según la redacción dada a la disposición final 2.1 y 7 de la Ley 22/2003, de 9 de julio, Concursal, por Ley 38/2011, de 10 de octubre (Ref. BOE-A-2011-15938 ). la sección 4 del título I del libro II, por Real Decreto Legislativo 1/2010, de 2 de julio (Ref. BOE-A-2010-10544 ). lo indicado del art. 609, según redacción dada a la disposición derogatoria única.2.t) de la Ley 27/1992, de 24 de noviembre, por Ley 25/2009, de 22 de diciembre (Ref. BOE-A-2009-20725 ). los arts. 349 a 379 y lo indicado del 951 y 952, por Ley 15/2009, de 11 de noviembre (Ref. BOE-A-2009-18004 ). los arts. 376, 870 a 941 y SE MODIFICA los arts. 13, 157, 221, 222, 227, 274 y 580, por Ley 22/2003, de 9 de julio (Ref. BOE-A-2003-13813 ). arts. 117.2, 123, 158 a 168 y 238 y SE MODIFICA determinados preceptos, por Ley 19/1989, de 25 de julio (Ref. BOE-A-1989-17832 ). los arts. 443 a 543 y lo indicado del 950, por Ley 19/1985, de 16 de julio (Ref. BOE-A-1985-14880 ). los arts. 380 a 438, por Ley 50/1980, de 8 de octubre (Ref. BOE-A-1980-22501 ).
-
-- los arts. 6 a 12, por Ley 16/2022, de 5 de septiembre (Ref. BOE-A-2022-14580 ).
-
-- el Libro III y los arts. 19.3 y 951 a 954, por Ley 14/2014, de 24 de julio (Ref. BOE-A-2014-7877 ).
-
-- lo indicado del art. 580 y SE MODIFICA el art. 13.2, según la redacción dada a la disposición final 2.1 y 7 de la Ley 22/2003, de 9 de julio, Concursal, por Ley 38/2011, de 10 de octubre (Ref. BOE-A-2011-15938 ).
-
-- la sección 4 del título I del libro II, por Real Decreto Legislativo 1/2010, de 2 de julio (Ref. BOE-A-2010-10544 ).
-
-- lo indicado del art. 609, según redacción dada a la disposición derogatoria única.2.t) de la Ley 27/1992, de 24 de noviembre, por Ley 25/2009, de 22 de diciembre (Ref. BOE-A-2009-20725 ).
-
-- los arts. 349 a 379 y lo indicado del 951 y 952, por Ley 15/2009, de 11 de noviembre (Ref. BOE-A-2009-18004 ).
-
-- los arts. 376, 870 a 941 y SE MODIFICA los arts. 13, 157, 221, 222, 227, 274 y 580, por Ley 22/2003, de 9 de julio (Ref. BOE-A-2003-13813 ).
-
-- arts. 117.2, 123, 158 a 168 y 238 y SE MODIFICA determinados preceptos, por Ley 19/1989, de 25 de julio (Ref. BOE-A-1989-17832 ).
-
-- los arts. 443 a 543 y lo indicado del 950, por Ley 19/1985, de 16 de julio (Ref. BOE-A-1985-14880 ).
-
-- los arts. 380 a 438, por Ley 50/1980, de 8 de octubre (Ref. BOE-A-1980-22501 ).
-
-- SE MODIFICA: con efectos desde el 9 de mayo de 2024, el art. 17, por Ley 11/2023, de 8 de mayo (Ref. BOE-A-2023-11022 ). con efectos desde el 3 de septiembre de 2021, los arts. 4, 5 y 234, por Ley 8/2021, de 2 de junio (Ref. BOE-A-2021-9233 ). el art. 49.6.II, con efectos desde el 13 de abril de 2022, por Ley 5/2021, de 12 de abril (Ref. BOE-A-2021-5773 ). los arts. 44 y 49, por Ley 11/2018, de 28 de diciembre (Ref. BOE-A-2018-17989 ). el art. 49, por Real Decreto-ley 18/2017, de 24 de noviembre (Ref. BOE-A-2017-13643 ). en la forma indicada, los arts. 34, 38 bis, 39 y 43, por Ley 22/2015, de 20 de julio (Ref. BOE-A-2015-8147 ). el art. 17, por Ley 19/2015, de 13 de julio (Ref. BOE-A-2015-7851 ). el art. 40, por Ley 15/2015, de 2 de julio (Ref. BOE-A-2015-7391 ). el art. 28.2, por Ley 14/2013, de 27 de septiembre (Ref. BOE-A-2013-10074 ). el art. 36.1 c), por Real Decreto-ley 10/2008, de 12 de diciembre (Ref. BOE-A-2008-20149 ). las secciones 2 y 3 del título III del libro I, por Ley 16/2007, de 4 de julio de 2007 (Ref. BOE-A-2007-13023 ). el art.16.1, por Ley 2/2007, de 15 de marzo (Ref. BOE-A-2007-5584 ). el art. 18, por Ley 24/2005, de 18 de noviembre de 2005 (Ref. BOE-A-2005-19005 ). arts. 18, 42, 43, 46, 48 y 49, por Ley 62/2003, de 30 de diciembre de 2003 (Ref. BOE-A-2003-23936 ). el art. 54, por Ley 34/2002, de 11 de julio (Ref. BOE-A-2002-13758 ). los arts. 18 y 23, por la Ley 24/2001, de 27 de diciembre (Ref. BOE-A-2001-24965 ). los arts. 22, 34, 41 y 42 , por Ley 2/1995, de 23 de marzo (Ref. BOE-A-1995-7240 ). arts. 320 a 324 y 545 y SE DEROGA los arts. 64 a 80 y 100 a 105, por Ley 24/1988, de 28 de julio (Ref. BOE-A-1988-18764 ). el art. 36, por Ley 26/1982, de 30 de junio (Ref. BOE-A-1982-17237 ). el art. 5, por Real Decreto-ley 33/1978, de 16 de noviembre (Ref. BOE-A-1978-28627 ). los arts. 4, 6 a 12 y 21, por Ley 14/1975, de 2 de mayo (Ref. BOE-A-1975-9245 ). el art. 22, por Decreto 1754/1974, de 7 de junio (Ref. BOE-A-1974-1041 ). los títulos II y III del libro I, por Ley 16/1973, de 21 de julio (Ref. BOE-A-1973-1012 ). determinados preceptos, por Ley 47/1967, de 22 de julio (Ref. BOE-A-1967-10967 ). en cuanto se oponga, el art. 178, por Decreto-ley 7/1960, de 10 de agosto (Ref. BOE-A-1960-11903 ). el art. 913, por Ley de 17 de julio de 1958 (Ref. BOE-A-1958-11342 ).
-
-- con efectos desde el 9 de mayo de 2024, el art. 17, por Ley 11/2023, de 8 de mayo (Ref. BOE-A-2023-11022 ).
-
-- con efectos desde el 3 de septiembre de 2021, los arts. 4, 5 y 234, por Ley 8/2021, de 2 de junio (Ref. BOE-A-2021-9233 ).
-
-- el art. 49.6.II, con efectos desde el 13 de abril de 2022, por Ley 5/2021, de 12 de abril (Ref. BOE-A-2021-5773 ).
-
-- los arts. 44 y 49, por Ley 11/2018, de 28 de diciembre (Ref. BOE-A-2018-17989 ).
-
-- el art. 49, por Real Decreto-ley 18/2017, de 24 de noviembre (Ref. BOE-A-2017-13643 ).
-
-- en la forma indicada, los arts. 34, 38 bis, 39 y 43, por Ley 22/2015, de 20 de julio (Ref. BOE-A-2015-8147 ).
-
-- el art. 17, por Ley 19/2015, de 13 de julio (Ref. BOE-A-2015-7851 ).
-
-- el art. 40, por Ley 15/2015, de 2 de julio (Ref. BOE-A-2015-7391 ).
-
-- el art. 28.2, por Ley 14/2013, de 27 de septiembre (Ref. BOE-A-2013-10074 ).
-
-- el art. 36.1 c), por Real Decreto-ley 10/2008, de 12 de diciembre (Ref. BOE-A-2008-20149 ).
-
-- las secciones 2 y 3 del título III del libro I, por Ley 16/2007, de 4 de julio de 2007 (Ref. BOE-A-2007-13023 ).
-
-- el art.16.1, por Ley 2/2007, de 15 de marzo (Ref. BOE-A-2007-5584 ).
-
-- el art. 18, por Ley 24/2005, de 18 de noviembre de 2005 (Ref. BOE-A-2005-19005 ).
-
-- arts. 18, 42, 43, 46, 48 y 49, por Ley 62/2003, de 30 de diciembre de 2003 (Ref. BOE-A-2003-23936 ).
-
-- el art. 54, por Ley 34/2002, de 11 de julio (Ref. BOE-A-2002-13758 ).
-
-- los arts. 18 y 23, por la Ley 24/2001, de 27 de diciembre (Ref. BOE-A-2001-24965 ).
-
-- los arts. 22, 34, 41 y 42 , por Ley 2/1995, de 23 de marzo (Ref. BOE-A-1995-7240 ).
-
-- arts. 320 a 324 y 545 y SE DEROGA los arts. 64 a 80 y 100 a 105, por Ley 24/1988, de 28 de julio (Ref. BOE-A-1988-18764 ).
-
-- el art. 36, por Ley 26/1982, de 30 de junio (Ref. BOE-A-1982-17237 ).
-
-- el art. 5, por Real Decreto-ley 33/1978, de 16 de noviembre (Ref. BOE-A-1978-28627 ).
-
-- los arts. 4, 6 a 12 y 21, por Ley 14/1975, de 2 de mayo (Ref. BOE-A-1975-9245 ).
-
-- el art. 22, por Decreto 1754/1974, de 7 de junio (Ref. BOE-A-1974-1041 ).
-
-- los títulos II y III del libro I, por Ley 16/1973, de 21 de julio (Ref. BOE-A-1973-1012 ).
-
-- determinados preceptos, por Ley 47/1967, de 22 de julio (Ref. BOE-A-1967-10967 ).
-
-- en cuanto se oponga, el art. 178, por Decreto-ley 7/1960, de 10 de agosto (Ref. BOE-A-1960-11903 ).
-
-- el art. 913, por Ley de 17 de julio de 1958 (Ref. BOE-A-1958-11342 ).
-
-- SE SUPRIME el art. 13.1, por Ley 6/1984, de 31 de marzo (Ref. BOE-A-1984-7960 ).
-
-- SE DESARROLLA: la sección tercera del título III, por Real Decreto 1815/1991, de 20 de diciembre (Ref. BOE-A-1991-30762 ). arts. 33 a 49, por Real Decreto 1643/1990, de 20 de diciembre (Ref. BOE-A-1990-31126 ).
-
-- la sección tercera del título III, por Real Decreto 1815/1991, de 20 de diciembre (Ref. BOE-A-1991-30762 ).
-
-- arts. 33 a 49, por Real Decreto 1643/1990, de 20 de diciembre (Ref. BOE-A-1990-31126 ).
-
-- SE DICTA DE CONFORMIDAD: sobre normas para la formulación de cuentas anuales consolidadas: Real Decreto 1159/2010, de 17 de septiembre (Ref. BOE-A-2010-14621 ). con el art. 36, dictando normas para la legalización de los libros de los comerciantes: Orden de 20 de marzo de 1975 (Ref. BOE-A-1975-5988 ). con el art. 30, aclarando dudas sobre datos identificadores de la inscripción en el Registro Mercantil: Circular de 11 de diciembre de 1973 (Ref. BOE-A-1973-1748 ).
-
-- sobre normas para la formulación de cuentas anuales consolidadas: Real Decreto 1159/2010, de 17 de septiembre (Ref. BOE-A-2010-14621 ).
-
-- con el art. 36, dictando normas para la legalización de los libros de los comerciantes: Orden de 20 de marzo de 1975 (Ref. BOE-A-1975-5988 ).
-
-- con el art. 30, aclarando dudas sobre datos identificadores de la inscripción en el Registro Mercantil: Circular de 11 de diciembre de 1973 (Ref. BOE-A-1973-1748 ).
-
-- SE DICTA EN RELACIÓN regulando los arbitrajes de derecho privado, por Ley de 22 de diciembre de 1953 (Ref. BOE-A-1953-16398 ).
-
-- SE DECLARA, en la Cuestión 184/1983, la no inconstitucionalidad del art. 504.3, por Sentencia 21/1985, de 15 de febrero (Ref. BOE-T-1985-3617 ).
-
-Ordenado por fecha
-
-- SE MODIFICA, con efectos desde el 9 de mayo de 2024, el art. 17, por Ley 11/2023, de 8 de mayo (Ref. BOE-A-2023-11022 ).
-
-- SE DEROGA los arts. 6 a 12, por Ley 16/2022, de 5 de septiembre (Ref. BOE-A-2022-14580 ).
-
-- SE MODIFICA: con efectos desde el 3 de septiembre de 2021, los arts. 4, 5 y 234, por Ley 8/2021, de 2 de junio (Ref. BOE-A-2021-9233 ). el art. 49.6.II, con efectos desde el 13 de abril de 2022, por Ley 5/2021, de 12 de abril (Ref. BOE-A-2021-5773 ). los arts. 44 y 49, por Ley 11/2018, de 28 de diciembre (Ref. BOE-A-2018-17989 ). el art. 49, por Real Decreto-ley 18/2017, de 24 de noviembre (Ref. BOE-A-2017-13643 ). en la forma indicada, los arts. 34, 38 bis, 39 y 43, por Ley 22/2015, de 20 de julio (Ref. BOE-A-2015-8147 ). el art. 17, por Ley 19/2015, de 13 de julio (Ref. BOE-A-2015-7851 ). el art. 40, por Ley 15/2015, de 2 de julio (Ref. BOE-A-2015-7391 ).
-
-- con efectos desde el 3 de septiembre de 2021, los arts. 4, 5 y 234, por Ley 8/2021, de 2 de junio (Ref. BOE-A-2021-9233 ).
-
-- el art. 49.6.II, con efectos desde el 13 de abril de 2022, por Ley 5/2021, de 12 de abril (Ref. BOE-A-2021-5773 ).
-
-- los arts. 44 y 49, por Ley 11/2018, de 28 de diciembre (Ref. BOE-A-2018-17989 ).
-
-- el art. 49, por Real Decreto-ley 18/2017, de 24 de noviembre (Ref. BOE-A-2017-13643 ).
-
-- en la forma indicada, los arts. 34, 38 bis, 39 y 43, por Ley 22/2015, de 20 de julio (Ref. BOE-A-2015-8147 ).
-
-- el art. 17, por Ley 19/2015, de 13 de julio (Ref. BOE-A-2015-7851 ).
-
-- el art. 40, por Ley 15/2015, de 2 de julio (Ref. BOE-A-2015-7391 ).
-
-- SE DEROGA el Libro III y los arts. 19.3 y 951 a 954, por Ley 14/2014, de 24 de julio (Ref. BOE-A-2014-7877 ).
-
-- SE MODIFICA el art. 28.2, por Ley 14/2013, de 27 de septiembre (Ref. BOE-A-2013-10074 ).
-
-- SE DEROGA lo indicado del art. 580 y SE MODIFICA el art. 13.2, según la redacción dada a la disposición final 2.1 y 7 de la Ley 22/2003, de 9 de julio, Concursal, por Ley 38/2011, de 10 de octubre (Ref. BOE-A-2011-15938 ).
-
-- SE DICTA DE CONFORMIDAD sobre normas para la formulación de cuentas anuales consolidadas: Real Decreto 1159/2010, de 17 de septiembre (Ref. BOE-A-2010-14621 ).
-
-- SE DEROGA: la sección 4 del título I del libro II, por Real Decreto Legislativo 1/2010, de 2 de julio (Ref. BOE-A-2010-10544 ). lo indicado del art. 609, según redacción dada a la disposición derogatoria única.2.t) de la Ley 27/1992, de 24 de noviembre, por Ley 25/2009, de 22 de diciembre (Ref. BOE-A-2009-20725 ). los arts. 349 a 379 y lo indicado del 951 y 952, por Ley 15/2009, de 11 de noviembre (Ref. BOE-A-2009-18004 ).
-
-- la sección 4 del título I del libro II, por Real Decreto Legislativo 1/2010, de 2 de julio (Ref. BOE-A-2010-10544 ).
-
-- lo indicado del art. 609, según redacción dada a la disposición derogatoria única.2.t) de la Ley 27/1992, de 24 de noviembre, por Ley 25/2009, de 22 de diciembre (Ref. BOE-A-2009-20725 ).
-
-- los arts. 349 a 379 y lo indicado del 951 y 952, por Ley 15/2009, de 11 de noviembre (Ref. BOE-A-2009-18004 ).
-
-- SE MODIFICA: el art. 36.1 c), por Real Decreto-ley 10/2008, de 12 de diciembre (Ref. BOE-A-2008-20149 ). las secciones 2 y 3 del título III del libro I, por Ley 16/2007, de 4 de julio de 2007 (Ref. BOE-A-2007-13023 ). el art.16.1, por Ley 2/2007, de 15 de marzo (Ref. BOE-A-2007-5584 ). el art. 18, por Ley 24/2005, de 18 de noviembre de 2005 (Ref. BOE-A-2005-19005 ). arts. 18, 42, 43, 46, 48 y 49, por Ley 62/2003, de 30 de diciembre de 2003 (Ref. BOE-A-2003-23936 ).
-
-- el art. 36.1 c), por Real Decreto-ley 10/2008, de 12 de diciembre (Ref. BOE-A-2008-20149 ).
-
-- las secciones 2 y 3 del título III del libro I, por Ley 16/2007, de 4 de julio de 2007 (Ref. BOE-A-2007-13023 ).
-
-- el art.16.1, por Ley 2/2007, de 15 de marzo (Ref. BOE-A-2007-5584 ).
-
-- el art. 18, por Ley 24/2005, de 18 de noviembre de 2005 (Ref. BOE-A-2005-19005 ).
-
-- arts. 18, 42, 43, 46, 48 y 49, por Ley 62/2003, de 30 de diciembre de 2003 (Ref. BOE-A-2003-23936 ).
-
-- SE DEROGA los arts. 376, 870 a 941 y SE MODIFICA los arts. 13, 157, 221, 222, 227, 274 y 580, por Ley 22/2003, de 9 de julio (Ref. BOE-A-2003-13813 ).
-
-- SE MODIFICA: el art. 54, por Ley 34/2002, de 11 de julio (Ref. BOE-A-2002-13758 ). los arts. 18 y 23, por la Ley 24/2001, de 27 de diciembre (Ref. BOE-A-2001-24965 ). los arts. 22, 34, 41 y 42 , por Ley 2/1995, de 23 de marzo (Ref. BOE-A-1995-7240 ).
-
-- el art. 54, por Ley 34/2002, de 11 de julio (Ref. BOE-A-2002-13758 ).
-
-- los arts. 18 y 23, por la Ley 24/2001, de 27 de diciembre (Ref. BOE-A-2001-24965 ).
-
-- los arts. 22, 34, 41 y 42 , por Ley 2/1995, de 23 de marzo (Ref. BOE-A-1995-7240 ).
-
-- SE DESARROLLA: la sección tercera del título III, por Real Decreto 1815/1991, de 20 de diciembre (Ref. BOE-A-1991-30762 ). arts. 33 a 49, por Real Decreto 1643/1990, de 20 de diciembre (Ref. BOE-A-1990-31126 ).
-
-- la sección tercera del título III, por Real Decreto 1815/1991, de 20 de diciembre (Ref. BOE-A-1991-30762 ).
-
-- arts. 33 a 49, por Real Decreto 1643/1990, de 20 de diciembre (Ref. BOE-A-1990-31126 ).
-
-- SE DEROGA arts. 117.2, 123, 158 a 168 y 238 y SE MODIFICA determinados preceptos, por Ley 19/1989, de 25 de julio (Ref. BOE-A-1989-17832 ).
-
-- SE MODIFICA arts. 320 a 324 y 545 y SE DEROGA los arts. 64 a 80 y 100 a 105, por Ley 24/1988, de 28 de julio (Ref. BOE-A-1988-18764 ).
-
-- SE DEROGA los arts. 443 a 543 y lo indicado del 950, por Ley 19/1985, de 16 de julio (Ref. BOE-A-1985-14880 ).
-
-- SE DECLARA, en la Cuestión 184/1983, la no inconstitucionalidad del art. 504.3, por Sentencia 21/1985, de 15 de febrero (Ref. BOE-T-1985-3617 ).
-
-- SE SUPRIME el art. 13.1, por Ley 6/1984, de 31 de marzo (Ref. BOE-A-1984-7960 ).
-
-- SE MODIFICA el art. 36, por Ley 26/1982, de 30 de junio (Ref. BOE-A-1982-17237 ).
-
-- SE DEROGA los arts. 380 a 438, por Ley 50/1980, de 8 de octubre (Ref. BOE-A-1980-22501 ).
-
-- SE MODIFICA: el art. 5, por Real Decreto-ley 33/1978, de 16 de noviembre (Ref. BOE-A-1978-28627 ). los arts. 4, 6 a 12 y 21, por Ley 14/1975, de 2 de mayo (Ref. BOE-A-1975-9245 ).
-
-- el art. 5, por Real Decreto-ley 33/1978, de 16 de noviembre (Ref. BOE-A-1978-28627 ).
-
-- los arts. 4, 6 a 12 y 21, por Ley 14/1975, de 2 de mayo (Ref. BOE-A-1975-9245 ).
-
-- SE DICTA DE CONFORMIDAD con el art. 36, dictando normas para la legalización de los libros de los comerciantes: Orden de 20 de marzo de 1975 (Ref. BOE-A-1975-5988 ).
-
-- SE MODIFICA el art. 22, por Decreto 1754/1974, de 7 de junio (Ref. BOE-A-1974-1041 ).
-
-- SE DICTA DE CONFORMIDAD con el art. 30, aclarando dudas sobre datos identificadores de la inscripción en el Registro Mercantil: Circular de 11 de diciembre de 1973 (Ref. BOE-A-1973-1748 ).
-
-- SE MODIFICA: los títulos II y III del libro I, por Ley 16/1973, de 21 de julio (Ref. BOE-A-1973-1012 ). determinados preceptos, por Ley 47/1967, de 22 de julio (Ref. BOE-A-1967-10967 ). en cuanto se oponga, el art. 178, por Decreto-ley 7/1960, de 10 de agosto (Ref. BOE-A-1960-11903 ). el art. 913, por Ley de 17 de julio de 1958 (Ref. BOE-A-1958-11342 ).
-
-- los títulos II y III del libro I, por Ley 16/1973, de 21 de julio (Ref. BOE-A-1973-1012 ).
-
-- determinados preceptos, por Ley 47/1967, de 22 de julio (Ref. BOE-A-1967-10967 ).
-
-- en cuanto se oponga, el art. 178, por Decreto-ley 7/1960, de 10 de agosto (Ref. BOE-A-1960-11903 ).
-
-- el art. 913, por Ley de 17 de julio de 1958 (Ref. BOE-A-1958-11342 ).
-
-- SE DICTA EN RELACIÓN regulando los arbitrajes de derecho privado, por Ley de 22 de diciembre de 1953 (Ref. BOE-A-1953-16398 ).
-
-###### Materias
-
-- Abordajes
-
-- Agentes de Cambio y Bolsa
-
-- Averías
-
-- Buques
-
-- Código de Comercio
-
-- Comercio
-
-- Compraventa
-
-- Contabilidad
-
-- Corredores Intérpretes Marítimos
-
-- Ferias
-
-- Fletamento
-
-- Permuta
-
-- Préstamos
-
-- Quiebra
-
-- Registro Mercantil
-
-- Seguros
-
-- Sociedades
-
-- Suspensión de pagos
-
-- Transportes marítimos
-
-- Transportes terrestres
-
-subir
-
-- Contactar
-
-Contactar
-
-- Sobre la sede electrónica
-
-Sobre la sede electrónica
-
-- Mapa
-
-Mapa
-
-- Aviso legal
-
-Aviso legal
-
-- Accesibilidad
-
-Accesibilidad
-
-- Protección de datos
-
-Protección de datos
-
-- Sistema Interno de Información
-
-Sistema Interno de Información
-
-- Tutoriales
-
-Tutoriales
-
-- Empleo en la AEBOE
-
-Empleo en la AEBOE
-
-Agencia Estatal Boletín Oficial del Estado
-
-Avda. de Manoteras, 54 - 28050 Madrid
