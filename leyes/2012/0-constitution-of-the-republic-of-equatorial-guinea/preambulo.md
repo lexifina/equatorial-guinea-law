@@ -7,7 +7,7 @@ Guinea Ecuatorial
 Nuevo texto de la Constitución de Guinea Ecuatorial, 
 promulgada oficialmente el 16 de febrero de 2012.  
 Con los textos de la Reforma Constitucional aprobados 
-en referéndum el 13 de noviembre de año 2011  
+en referéndum el 23 de noviembre de año 2011  
  
 
  
