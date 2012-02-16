@@ -1,6 +1,6 @@
-# Ley Fundamental de Guinea Ecuatorial de 1991
+# Ley Fundamental de Guinea Ecuatorial (texto revisado de 2012)
 
-- Source: www.guineaecuatorialpress.com, <https://www.guineaecuatorialpress.com/pdf/Ley_Fundamental_Guinea_Ecuatorial.pdf>
-- Date: 2012-02-16 (Date stated in text: '16 de febrero de 2012')
-- Text layer: born-digital
+- Source: Constitute Project (copie) (copy: Constitute Project (Spanish text of Equatorial Guinea 1991 rev. 2012)), <https://www.constituteproject.org/constitution/Equatorial_Guinea_2012?lang=es>
+- Date: 2012-02-16 (Promulgada el 16 de febrero de 2012 tras el referéndum constitucional de noviembre de 2011 (constituteproject.org).)
+- Text layer: html
 - Units: 134
