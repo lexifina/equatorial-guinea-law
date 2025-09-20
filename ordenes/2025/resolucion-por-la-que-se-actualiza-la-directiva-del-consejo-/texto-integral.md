@@ -1,39 +1,41 @@
 PDGE PARTIDO DEMOCRÁTICO DE GUINEA ECUATORIAL PRESIDENCIA
 
-RESOLUCIÓN número 25-2 de fecha 22 de agosto de 2025, por la que se actualiza la Directiva del el Consejo de Localidad Urbana n° 3 del Partido Democrático de Guinea Ecuatorial del Distrito de Malabo.
+RESOLUCIÓN número 26, de fecha 22 de agosto de 2025, por la que se actualiza la Directiva del Consejo de Localidad Urbana Nº5 del Distrito de Malabo.
 
 En base a lo establecido en los Estatutos Generales del Partido Democrático de Guinea Ecuatorial, en orden a actualizar permanentemente la capacidad de respuesta de esta Formación Política a los retos que se plantean en cada momento; surge la necesidad de actualizar las estructuras directivas de sus Órganos Periféricos, para imprimir nuevo dinamismo que permita la continuidad del liderazgo del PDGE en el espectro político nacional;
 
 En su virtud, y en atención a las circunstancias que concurren en sus personas, en uso de las facultades y prerrogativas que Me confieren el Artículo 30) Inciso f) de los Estatutos Generales y Reglamento Interior del Partido Democrático de Guinea Ecuatorial;
 
-A propuesta de la Oficina Nacional, Vengo en actualizar la Directiva del Consejo de Localidad Urbana nº3, del Distrito de Malabo, con la designación de los Hermanos Militantes que se citan y para los cargos que también se detallan:
+A propuesta de la Oficina Nacional, Vengo en actualizar la Directiva del Consejo de Localidad Urbana Nº5 del Distrito de Malabo, con la designación de los Hermanos Militantes que se citan y para los cargos que también se detallan:
 
-PRESIDENTE: Hermano Militante Jeremías ASAMA ALOGO
+PRESIDENTE: Hermano Militante Salomón-Ondo NANDONG OYANA
 
-VICE-PRESIDENTE: Hermano Militante Tobías ABESO EBENDENG
+VICEPRESIDENTE: Hermano Militante Maximiliano SEPA KOKU
 
-SECRETARIO: Hermano Militante José Ignacio NVE EYENGA
+SECRETARIA: Hermana Militante Veneranda-Isabel ESONO MITOGO AKEN
 
-TESORERA: Hermana Militante Ana María AVOMO ANDEME
+TESORERA: Hermana Militante Ángela MATETE NCOGO OSUAN
 
-CONSEJEROS ESPECIALES: Hermano Militante Diosdado EBANG ELA Hermano Militante Santiago MBA EBANA Hermana Militante Anunciación BOMAHO BOLOPO Hermana Militante Encarnación OSA MBANG Hermano Militante Zacarías NFUMI MASIKY
+CONSEJEROS ESPECIALES: Hermano Militante Norberto EBANG MBOMIO Hermana Militante María Celesdonia OYANA NGUEMA Hermana Militante Encarnación BITA BOLOPA Hermana Militante Gaudencia PIRIS EBATELA Hermano Militante Ernesto SUAKIN BAOLIN
 
-MIEMBRO-ENCARGADO DE MOVILIZACIÓN DE MASAS: Hermano Militante Gaudencio NSI ONDO MANGUE
+MIEMBRO-ENCARGADO DE MOVILIZACION DE MASAS: Hermano Militante Leoncio OKUE EBOHO
 
-MIEMBRO-ENCARGADO DE AFILIACIÓN Y CONTROL DE MILITANCIA Hermano Militante Ángel-Gabriel EYAMA ETOHO
+MIEMBRO-ENCARGADO DE AFILIACION Y CONTROL DE LA MILITANCIA Hermano Militante Juan Agustín ONDO EDU
 
-MIEMBRO-ENCARGADO DE CULTURA Y EDUCACIÓN POPULAR: Hermano Militante Digno ELA MBOMIO ADJOMO
+PRESIDENCIA MIEMBRO ENCARGADO DE CULTURA Y EDUCACION POPULAR: Hermano Militante Santiago KOFFI BECOBA
 
-MIEMBRO-ENCARGADO DE INFORMACIÓN Y PROPAGANDA: Hermano Militante Leonardo OBIANG ABAGA
+MIEMBRO-ENCARGADO DE INFORMACION Y PROPAGANDA: Hermano Militante Clemente NGUEMA AKIEME
 
-MIEMBRO-ENCARGADA DE RELACIONES PÚBLICAS Y PROTOCOLO: Hermana Militante María Soledad ADA BIKORO OBONO
+MIEMBRO-ENCARGADO DE RELACIONES PUBLICAS Y PROTOCOLO: Hermano Militante Oscar ALAIS SALOMÓN
 
-COORDINADORA LOCAL DE LA ORGNIZACIÓN ESPECIALIZADA DE MUJERES: Hermana Militante Higinia DACOSTA BONDO
+COORDINADORA DE LA ORGNIZACION ESPECIALIZADA DE MUJERES: Hermana Militante Trinidad OBONO MANGUE
 
-COORDINADOR LOCAL DE LA FEDERACIÓN DE JÓVENES ASHO: Hermano Militante José-Vicente NCULU OWONO
+COORDINADOR LOCAL DE LA FEDERACION DE JOVENES ASHO: Hermano Militante Juan-Felipe OBIANG MIKO
 
-COORDINADOR LOCAL DE LA ORGANIZACIÓN DE TRABAJADORES Hermano Militante José Luis TOBOKO TARI
+COORDINADORA LOCAL DE LA ORGANIZACIÓN DE TRABAJADORES Hermana Militante Luis-Felipe NGUEMA ABOGO
 
 Así lo dispongo por la presente Resolución, dada en Mongomo a veintidós días del mes de agosto del año dos mil veinticinco.
 
-DEMOCRACIA, DESARROLLO Y BIENESTAR, OBIANG NGUEMA MBASOGO- PRESIDENTE FUNDADOR
+DEMOCRACIA, DESARROLLO Y BIENESTAR -OBIANG NGUEMA MBASOGO-
+
+PRESIDENTE FUNDADOR
