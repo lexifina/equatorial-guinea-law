@@ -1,6 +1,6 @@
-# RESOLUCIÓN por la que se actualiza la Directiva del Consejo de Localidad Urbana de Basupu del Oeste.
+# RESOLUCIÓN por la que se actualiza la Directiva del Consejo de Localidad Urbana de Bososo.
 
-- Source: PDGE (copie) (copy: www.pdge-guineaecuatorial.com), <https://www.pdge-guineaecuatorial.com/resolucion-por-la-que-se-actualiza-la-directiva-del-consejo-de-localidad-urbana-de-basupu-del-oeste/>
-- Date: 2025-09-20 (Publication date on pdge-guineaecuatorial.com: '2025-09-20'.)
+- Source: PDGE (copie) (copy: www.pdge-guineaecuatorial.com), <https://www.pdge-guineaecuatorial.com/resolucion-por-la-que-se-actualiza-la-directiva-del-consejo-de-localidad-urbana-de-bososo/>
+- Date: 2025-09-21 (Publication date on pdge-guineaecuatorial.com: '2025-09-21'.)
 - Text layer: html
 - Units: full text (no article headings found)
