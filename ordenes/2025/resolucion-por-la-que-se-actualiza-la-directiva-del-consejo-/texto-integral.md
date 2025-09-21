@@ -1,38 +1,38 @@
 PDGE PARTIDO DEMOCRÁTICO DE GUINEA ECUATORIAL PRESIDENCIA
 
-RESOLUCIÓN número 26-3, de fecha 22 de agosto de 2025, por la que se actualiza la Directiva del Consejo de Localidad Urbana de Sácriba, Distrito de Malabo.
+RESOLUCIÓN número 27-1, de fecha 22 de agosto de 2025, por la que se actualiza la Directiva del Consejo de Localidad Urbana de Bososo, Distrito de Baney.
 
 En base a lo establecido en los Estatutos Generales del Partido Democrático de Guinea Ecuatorial, en orden a actualizar permanentemente la capacidad de respuesta de esta Formación Política a los retos que se plantean en cada momento; surge la necesidad de actualizar las estructuras directivas de sus Órganos Periféricos, para imprimir nuevo dinamismo que permita la continuidad del liderazgo del PDGE en el espectro político nacional;
 
 En su virtud, y en atención a las circunstancias que concurren en sus personas, en uso de las facultades y prerrogativas que Me confieren el Artículo 30) Inciso f) de los Estatutos Generales y Reglamento Interior del Partido Democrático de Guinea Ecuatorial;
 
-A propuesta de la Oficina Nacional, Vengo en actualizar la Directiva del Consejo de Localidad Urbana Directiva del Consejo de Localidad Urbana de Sácriba, Distrito de Malabo, con la designación de los Hermanos Militantes que se citan y para los cargos que también se detallan:
+A propuesta de la Oficina Nacional, Vengo en actualizar la Directiva del Consejo de Localidad Urbana de Bososo, Distrito de Baney. , con la designación de los Hermanos Militantes que se citan y para los cargos que también se detallan:
 
-PRESIDENTE: Hermano Militante Feliciano-Domingo NDONG BIBANG
+PRESIDENTE: Hermano Militante Senen RIOKO COMPAÑA
 
-VICEPRESIDENTE: Hermano Militante Miguel OBAMA EYENE
+VICEPRESIDENTA: Hermano Militante Nuria RIQUECHI BOHESE
 
-SECRETARIO: Hermano Militante Rafael ONDO OBIANG NCHAMA
+SECRETARIO: Hermano Militante Lucio RIENE NCHANA
 
-TESORERA: Hermana Militante Ramona ONDO ELO AYETEBE
+TESORERO: Hermano Militante Teresa NCHANA ESORA
 
-CONSEJEROS ESPECIALES: Hermano Militante José NSI BIYOGO Hermano Militante Martín MANGUE MIBUY Hermana Militante Pedro NDONG ABAHA MEYE Hermana Militante Marta ASUE NDONG Hermano Militante Osvaldo NSUE NDONG
+CONSEJEROS ESPECIALES: Hermano Militante Bienvenido BOHESE SAM Hermano Militante Saturnina ECOBO COFFI Hermano Militante Florencio ROLO LOPELO Hermana Militante Esperanza COMPAÑA NCHAMA Hermana Militante José Luis RIOCO BUARI
 
-MIEMBRO-ENCARGADO DE MOVILIZACION DE MASAS: Hermano Militante Eduardo BAKALE MOKETO
+MIEMBRO-ENCARGADO DE MOVILIZACION DE MASAS: Hermano Militante Santiago LOETO ECOBO
 
-MIEMBRO-ENCARGADO DE AFILIACION Y CONTROL DE LA MILITANCIA Hermano Militante Santiago NGUEMA NSUE ABAGA
+MIEMBRO-ENCARGADO DE AFILIACION Y CONTROL DE LA MILITANCIA: Hermano Militante Francisco BOJULA YAMBE
 
-MIEMBRO-ENCARGADO DE CULTURA Y EDUCACION POPULAR: Hermano Militante Sergio OBAMA OSA EFUA
+MIEMBRO-ENCARGADO DE CULTURA Y EDUCACION POPULAR: Hermano Militante Inmaculada SAM EHO
 
-MIEMBRO-ENCARGADO DE INFORMACION Y PROPAGANDA: Hermano Militante Francisco BIYOGO NSI BINDANG
+MIEMBRO-ENCARGADO DE INFORMACION Y PROPAGANDA Hermana Militante Consolación MEGUA LOBETE
 
-MIEMBRO-ENCARGADO DE RELACIONES PUBLICAS Y PROTOCOLO: Hermano Militante Gabriel-Silverio NCHUCHUMA EBANG
+MIEMBRO-ENCARGADO DE RELACIONES PUBLICAS Y PROTOCOLO: Hermano Militante Félix LOPELO SAM
 
-COORDINADORA LOCAL DE LA ORGNIZACION ESPECIALIZADA DE MUJERES: Hermana Militante Milagrosa AYINGONO MBA MOFUMAN
+COORDINADORA DE LA ORGNIZACION ESPECIALIZADA DE MUJERES: Hermana Militante Piedad BOPA LOCUNA
 
-COORDINADORA LOCAL DE LA FEDERACION DE JOVENES ASHO: Hermana Militante Cecilia OBENG EYENE
+COORDINADORA DE LA FEDERACION DE JOVENES ASHO: Hermano Militante María Mercedes EHÓ RIOKO
 
-COORDINADOR LOCAL DE LA ORGANIZACIÓN DE TRABAJADORES: Hermano Militante María Yolanda AVORO MIKO –
+COORDINADOR DE LA ORGANIZACIÓN DE TRABAJADORES Hermano Militante Pedro SITE OBAMA
 
 Así lo dispongo por la presente Resolución, dada en Mongomo a veintidós días del mes de agosto del año dos mil veinticinco.
 
