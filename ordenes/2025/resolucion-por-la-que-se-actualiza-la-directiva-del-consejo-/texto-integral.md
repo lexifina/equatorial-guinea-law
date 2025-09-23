@@ -1,38 +1,36 @@
 PDGE PARTIDO DEMOCRÁTICO DE GUINEA ECUATORIAL PRESIDENCIA
 
-RESOLUCIÓN número 28, de fecha 22 de agosto de 2025, por la que se actualiza la Directiva del Consejo de Localidad Urbana de MUSOLA, Distrito de Luba.
+RESOLUCIÓN número 28-2, de fecha 22 de agosto de 2025, por la que se actualiza la Directiva del Consejo de Localidad Urbana de MOERI, Distrito de Luba.
 
 En base a lo establecido en los Estatutos Generales del Partido Democrático de Guinea Ecuatorial, en orden a actualizar permanentemente la capacidad de respuesta de esta Formación Política a los retos que se plantean en cada momento; surge la necesidad de actualizar las estructuras directivas de sus Órganos Periféricos, para imprimir nuevo dinamismo que permita la continuidad del liderazgo del PDGE en el espectro político nacional;
 
 En su virtud, y en atención a las circunstancias que concurren en sus personas, en uso de las facultades y prerrogativas que Me confieren el Artículo 30) Inciso f) de los Estatutos Generales y Reglamento Interior del Partido Democrático de Guinea Ecuatorial;
 
-A propuesta de la Oficina Nacional, Vengo en actualizar la Directiva del Consejo de Localidad Urbana de MUSOLA, Distrito de Luba, con la designación de los Hermanos Militantes que se citan y para los cargos que también se detallan:
+A propuesta de la Oficina Nacional, Vengo en actualizar la Directiva del Consejo de Localidad Urbana de MOERI, Distrito de Luba, con la designación de los Hermanos Militantes que se citan y para los cargos que también se detallan:
 
-PRESIDENTE: Hermano Militante Silvano EDON BOSARA
+PRESIDENTA: Hermana Militante Tecla TOME SOBA
 
-VICEPRESIDENTE: Hermano Militante Mauricio MBELA MENCUSE
+VICEPRESIDENTE: Hermano Militante Ramón MOCARA ESOLA
 
-SECRETARIO: Hermano Militante Jaime ALFARO NDJEMUA
+SECRETARIA: Hermana Militante Rosario BOHOSO TOME
 
-TESORERA: Hermano Militante Ana María MACOLE MASALA
+TESORERA: Hermana Militante Clementina MOPE ESOLA
 
-CONSEJEROS ESPECIALES: Hermano Militante Eladio DEVIS CAMARA Hermano Militante Petra RIVAS SIKELE Hermano Militante Simplicio MUEÑA MOSOSO Hermana Militante Cresencia MATALE FERO Hermano Militante Gregorio ABAGA
+CONSEJEROS ESPECIALES: Hermano Militante Eusebio OBIAMO LAMINA Hermano Militante Ángel VICERA ORICHI Hermana Militante Luisa CÁMARA Hermano Militante Diosdado RILEHE Hermana Militante Dolores TOMENTA MOLEILA
 
-MIEMBRO-ENCARGADO DE MOVILIZACION DE MASAS: Hermano Militante Deogracias MEDA TOBUASICHE
+MIEMBRO-ENCARGADO DE MOVILIZACION DE MASAS Hermano Militante Victoria ERIA NDIP
 
-MIEMBRO-ENCARGADO DE AFILIACION Y CONTROL DE LA MILITANCIA: Hermana Militante Severina EDÓN ADJAE
+MIEMBRO-ENCARGADO DE AFILIACION Y CONTROL DE LA MILITANCIA Hermano Militante Mauricio TOMENTA MOLEILA
 
-MIEMBRO-ENCARGADO DE CULTURA Y EDUCACION POPULAR: Hermana Militante Filiberta MESARI PITHER
+MIEMBRO ENCARGADO DE CULTURA Y EDUCACION POPULAR: Hermano Militante Francisco MITOGO ESOLA
 
-MIEMBRO-ENCARGADO DE INFORMACION Y PROPAGANDA: Hermana Militante María GLENDA PITER MESARI
+MIEMBRO-ENCARGADA DE INFORMACION Y PROPAGANDA: Hermana Militante Francisco OBIAMO BICHUMO
 
-MIEMBRO-ENCARGADO DE RELACIONES PUBLICAS Y PROTOCOLO: Hermano Militante José UDE DENIS
+MIEMBRO-ENCARGADO DE RELACIONES PUBLICAS Y PROTOCOLO: Hermano Militante Pablo CHANQUE COORDINADORA DE LA ORGNIZACION ESPECIALIZADA DE MUJERES: Hermana Militante Clara MUATETEMA KING
 
-COORDINADORA DE LA ORGNIZACION ESPECIALIZADA DE MUJERES: Hermana Militante Elfrida NDJEMUA DENIS
+COORDINADORO DE LA FEDERACIÓN DE JOVENES ASHO: Hermano Militante Pablo BANKE MOKARA
 
-COORDINADOR DE LA FEDERACIÓN DE JOVENES ASHO: Hermano Militante Eliseo OBIANG EDON
-
-COORDINADORA DE LA ORGANIZACIÓN DE TRABAJADORES: Hermano Militante Natalia SARPE PASIALO
+COORDINADOR DE LA ORGANIZACIÓN DE TRABAJADORES Hermano Militante Benjamín POPO MUERABITA
 
 Así lo dispongo por la presente Resolución, dada en Mongomo a veintidós días del mes de agosto del año dos mil veinticinco.
 
