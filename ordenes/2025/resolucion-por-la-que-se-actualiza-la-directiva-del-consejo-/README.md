@@ -1,6 +1,6 @@
-# RESOLUCIÓN por la que se actualiza la Directiva del Consejo de Localidad Urbana Nº2 del Distrito de Bata.
+# RESOLUCIÓN por la que se actualiza la Directiva del Consejo de Localidad Urbana Nº4 del Distrito de Bata.
 
-- Source: PDGE (copie) (copy: www.pdge-guineaecuatorial.com), <https://www.pdge-guineaecuatorial.com/resolucion-por-la-que-se-actualiza-la-directiva-del-consejo-de-localidad-urbana-no2-del-distrito-de-bata/>
+- Source: PDGE (copie) (copy: www.pdge-guineaecuatorial.com), <https://www.pdge-guineaecuatorial.com/resolucion-por-la-que-se-actualiza-la-directiva-del-consejo-de-localidad-urbana-no4-del-distrito-de-bata/>
 - Date: 2025-09-27 (Publication date on pdge-guineaecuatorial.com: '2025-09-27'.)
 - Text layer: html
 - Units: full text (no article headings found)
