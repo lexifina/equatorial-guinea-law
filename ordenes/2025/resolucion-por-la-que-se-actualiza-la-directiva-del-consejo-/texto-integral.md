@@ -1,38 +1,38 @@
 PDGE PARTIDO DEMOCRÁTICO DE GUINEA ECUATORIAL PRESIDENCIA
 
-RESOLUCIÓN número 29-3, de fecha 22 de agosto de 2025, por la que se actualiza la Directiva del Consejo de Localidad Urbana de HACIENDA OBIANG NGUEMA NSUE, Distrito de RIABA.
+RESOLUCIÓN número 31, de fecha 22 de agosto de 2025, por la que se actualiza la Directiva del Consejo de Localidad Urbana Nº1 del Distrito de Bata.
 
 En base a lo establecido en los Estatutos Generales del Partido Democrático de Guinea Ecuatorial, en orden a actualizar permanentemente la capacidad de respuesta de esta Formación Política a los retos que se plantean en cada momento; surge la necesidad de actualizar las estructuras directivas de sus Órganos Periféricos, para imprimir nuevo dinamismo que permita la continuidad del liderazgo del PDGE en el espectro político nacional;
 
 En su virtud, y en atención a las circunstancias que concurren en sus personas, en uso de las facultades y prerrogativas que Me confieren el Artículo 30) Inciso f) de los Estatutos Generales y Reglamento Interior del Partido Democrático de Guinea Ecuatorial;
 
-A propuesta de la Oficina Nacional, Vengo en actualizar la Directiva del Consejo de Localidad Urbana de HACIENDA OBIANG NGUEMA NSUE, Distrito de RIABA, con la designación de los Hermanos Militantes que se citan y para los cargos que también se detallan:
+A propuesta de la Oficina Nacional, Vengo en actualizar la Directiva del Consejo de Localidad Urbana Nº1 del Distrito de Bata. , con la designación de los Hermanos Militantes que se citan y para los cargos que también se detallan:
 
-PRESIDENTE: Hermano Militante Ernesto-Valentín NDONG MBA
+PRESIDENTE: Hermano Militante Juan-Bernardo NNANG NCHAMA
 
-VICEPRESIDENTE: Hermano Militante Francisco OWONO OBIANG
+VICE-PRESIDENTE: Hermano Militante Bienvenido MORO NGUEMA
 
-SECRETARIO: Hermano Militante Miguel NSUE EBANG
+SECRETARIO: Hermano Militante Dámaso OYONO MBO ANDEME
 
-TESORERO: Hermano Militante Jesús NGUEMA NDONG
+TESORERA: Hermana Militante Aida-RAISA MABOUMBA
 
-CONSEJEROS ESPECIALES: Hermano Militante Jesús MITOGO Hermano Militante Florencio NGUEMA Hermano Militante Daniel MIKO Hermano Militante Juan ESONO NKOGO Hermano Militante Damián OYONO MBO
+CONSEJEROS ESPECIALES: Hermano Militante Luis ALONSO MUSA Hermano Militante Micaela NCHAMA MBEGA Hermana Militante Josefa MBEGONO NDONG Hermano Militante Joaquín ELEMA BORENGUE Hermano Militante Crisantos MBA ONDO
 
-MIEMBRO-ENCARGADA DE MOVILIZACIÓN DE MASAS: Hermana Militante Catalina NSEGUE NSOBORO
+MIEMBRO ENCARGADO DE MOVILIZACION DE MASAS: Hermano Militante Ramón MONSUY NCHAMA
 
-MIEMBRO-ENCARGADO DE AFILIACIÓN Y CONTROL DE LA MILITANCIA Hermano Militante Emilio MBA ESI
+MIEMBRO ENCARGADO DE AFILIACION Y CONTROL DE MILITANCIA: Hermano Militante Rafael NDONG ESONO
 
-MIEMBRO ENCARGADO DE CULTURA Y EDUCACIÓN POPULAR: Hermano Militante Pablo NGUEMA MONSUY
+MIEMBRO ENCARGADO DE INFORMACION Y PROPAGANDA: Hermano Militante Juan NZE NKOGO
 
-MIEMBRO-ENCARGADO DE INFORMACIÓN Y PROPAGANDA: Hermano Militante Eningo ABESO BIKORO
+MIEMBRO ENCARGADO DE RELACIONES PÚBLICAS Y PROTOCOLO: Hermano Militante Romualdo BINDANG NSUE AFANG
 
-MIEMBRO-ENCARGADO DE RELACIONES PÚBLICAS Y PROTOCOLO: Hermano Militante Marcelino ENGONGA
+MIEMBRO ENCARGADO DE EDUCACION Y CULTURA: Hermana Militante Manuela EKO OBAMA AVOMO
 
-COORDINADORA LOCAL DE LA ORGNIZACION ESPECIALIZADA DE MUJERES: Hermana Militante Benita NDOHO OBAMA
+COORDINADORA DE LA ORGANIZACIÓN ESPECIALIZADA DE MUJRES: Hermana Militante Catalina NCHAMA ONDO
 
-COORDINADOR LOCAL DE LA FEDERACIÓN DE JÓVENES ASHO: Hermano Militante Jerónimo ENGO ABAGA
+COORDINADOR DE LA FEDERACION DE JOVENES ASHO: Hermano Militante José Antonio OVONO MBEGA MEDJA
 
-COORDINADOR LOCAL DE LA ORGANIZACIÓN DE TRABAJADORES Hermano Militante Bonifacio ONDO NSOBORO MANGUE
+COORDINADOR DE LA ORGANIZACIÓN DE TRABAJADORES Hermano Militante Pastor ENGONO NDONG
 
 Así lo dispongo por la presente Resolución, dada en Mongomo a veintidós días del mes de agosto del año dos mil veinticinco.
 
