@@ -1,6 +1,6 @@
-# RESOLUCIÓN por la que se actualiza la Directiva del Consejo de Localidad Urbana de MBOMO, Distrito de Mbini
+# RESOLUCIÓN por la que se actualiza la Directiva del Consejo de Localidad Urbana de MBAÑE, Distrito de Kogo
 
-- Source: PDGE (copie) (copy: www.pdge-guineaecuatorial.com), <https://www.pdge-guineaecuatorial.com/resolucion-por-la-que-se-actualiza-la-directiva-del-consejo-de-localidad-urbana-de-mbomo-distrito-de-mbini/>
-- Date: 2025-09-30 (Publication date on pdge-guineaecuatorial.com: '2025-09-30'.)
+- Source: PDGE (copie) (copy: www.pdge-guineaecuatorial.com), <https://www.pdge-guineaecuatorial.com/resolucion-por-la-que-se-actualiza-la-directiva-del-consejo-de-localidad-urbana-de-mbane-distrito-de-kogo/>
+- Date: 2025-10-01 (Publication date on pdge-guineaecuatorial.com: '2025-10-01'.)
 - Text layer: html
 - Units: full text (no article headings found)
