@@ -1,38 +1,38 @@
 PDGE PARTIDO DEMOCRÁTICO DE GUINEA ECUATORIAL PRESIDENCIA
 
-RESOLUCIÓN número 42, de fecha 22 de agosto de 2025, por la que se actualiza la Directiva del Consejo de Localidad Urbana de AKELAYONG MBAM, Distrito de Acurenam.
+RESOLUCIÓN número 43, de fecha 22 de agosto de 2025, por la que se actualiza la Directiva del Consejo de Localidad Urbana de EBANG, DISTRITO DE MONGOMO.
 
 En base a lo establecido en los Estatutos Generales del Partido Democrático de Guinea Ecuatorial, en orden a actualizar permanentemente la capacidad de respuesta de esta Formación Política a los retos que se plantean en cada momento; surge la necesidad de actualizar las estructuras directivas de sus Órganos Periféricos, para imprimir nuevo dinamismo que permita la continuidad del liderazgo del PDGE en el espectro político nacional;
 
 En su virtud, y en atención a las circunstancias que concurren en sus personas, en uso de las facultades y prerrogativas que Me confieren el Artículo 30) Inciso f) de los Estatutos Generales y Reglamento Interior del Partido Democrático de Guinea Ecuatorial;
 
-A propuesta de la Oficina Nacional, Vengo en actualizar la Directiva del Consejo de Localidad Urbana de AKELAYONG MBAM, Distrito de Acurenam, con la designación de los Hermanos Militantes que se citan y para los cargos que también se detallan:
+A propuesta de la Oficina Nacional, Vengo en actualizar la Directiva del Consejo de Localidad Urbana de EBANG, DISTRITO DE MONGOMO. , con la designación de los Hermanos Militantes que se citan y para los cargos que también se detallan:
 
-PRESIDENTE: Hermano Militante Antonio NDONG ANVENE
+PRESIDENTE: Hermano Militante Javier AKUE ONDO
 
-VICEPRESIDENTE: Hermano Militante Félix ESIENE ENGONGA
+VICEPRESIDENTE: Hermano Militante Aniceto OVONO MONSUY
 
-SECRETARIO: Hermano Militante José María ELO BEE
+SECRETARIO: Hermano Militante Isaak AKUE ONDO
 
-TESORERO: Hermano Militante Cristóbal ANGUE BACALE
+TESORERA: Hermana Militante Carmen OBONO NGOMO
 
-CONSEJEROS ESPECIALES Hermano Militante Eugenio NGUEMA NSUE Hermano Militante Marcial NDONG NGUA Hermano Militante José Antonio NTUTUMU MBA Hermano Militante Marcos MBA ANGUE Hermana Militante Cristina BINDANG NDONG
+CONSEJEROS ESPECIALES: Hermano Militante Domingo NFA NDONG Hermano Militante Juan MICO NDONG Hermana Militante Regina NZANG MBA Hermano Militante Serafín ONGO MONSUY Hermano Militante Manuel NVE ALU
 
-MIEMBRO-ENCARGADO DE MOVILIZACIÓN DE MASAS Hermana Militante Teresa OTUNGA OWONO
+MIEMBRO-ENCARGADO DE MOVILIZACIÓN DE MASAS Hermano Militante Baltasar OBIANG MEÑE
 
-MIEMBRO-ENCARGADO DE AFILIACIÓN Y CONTROL DE LA MILITANCIA Hermano Militante Jonás NGUEMA NDONG
+MIEMBRO-ENCARGADO DE AFILIACIÓN Y CONTROL DE LA MILITANCIA Hermano Militante Vicente NGUEMA ESONO
 
-MIEMBRO ENCARGADO DE CULTURA Y EDUCACIÓN POPULAR: Hermano Militante Octavio MBA SIMA
+MIEMBRO ENCARGADO DE CULTURA Y EDUCACIÓN POPULAR Hermana Militante Eugenia MIKUE NVE
 
-MIEMBRO-ENCARGADO DE INFORMACIÓN Y PROPAGANDA: Hermano Militante Enrique-Paulino ESONO OBAMA
+MIEMBRO-ENCARGADO DE INFORMACIÓN Y PROPAGANDA Hermano Militante Jesús MICHA ELA
 
-MIEMBRO-ENCARGADO DE RELACIONES PÚUBLICAS Y PROTOCOLO Hermano Militante Esteban ENDJEN AVA
+MIEMBRO-ENCARGADO DE RELACIONES PÚBLICAS Y PROTOCOLO Hermano Militante José Antonio ABAHA ONA
 
-COORDINADORA LOCAL DE LA ORGNAIZACIÓN ESPECIALIZADA DE MUJERES: Hermana Militante Edita MANGUE NGUEMA
+COORDINADORA DE LA ORGANIZACIÓN ESPECIALIZADA DE MUJERES Hermana Militante Cresencia NCHAMA NZE MILE
 
-COORDINADORA LOCAL DE LA FEDERACIÓN DE JÓVENES ASHO: Hermana Militante Pilar ASUE ONA
+COORDINADORA DE LA FEDERACIÓN DE JÓVENES ASHO: Hermana Militante Gema BINDANG MOKUY
 
-COORDINADOR LOCAL DE LA ORGANIZACIÓN DE TRABAJADORES: Hermano Militante Fortunato NDONG ABAGA
+COORDINADOR DE LA ORGANIZACIÓN DE TRABAJADORES Hermano Militante Dionisio NZE ONDO
 
 Así lo dispongo por la presente Resolución, dada en Mongomo a veintidós días del mes de agosto del año dos mil veinticinco.
 
