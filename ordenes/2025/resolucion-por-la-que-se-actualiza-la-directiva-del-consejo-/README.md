@@ -1,6 +1,6 @@
-# RESOLUCIÓN por la que se actualiza la Directiva del Consejo de Localidad Urbana de MEBAM, DISTRITO DE MONGOMO.
+# RESOLUCIÓN por la que se actualiza la Directiva del Consejo de Localidad Urbana de Bibara, Distrito de AÑISOK
 
-- Source: PDGE (copie) (copy: www.pdge-guineaecuatorial.com), <https://www.pdge-guineaecuatorial.com/resolucion-por-la-que-se-actualiza-la-directiva-del-consejo-de-localidad-urbana-de-mebam-distrito-de-mongomo/>
-- Date: 2025-10-21 (Publication date on pdge-guineaecuatorial.com: '2025-10-21'.)
+- Source: PDGE (copie) (copy: www.pdge-guineaecuatorial.com), <https://www.pdge-guineaecuatorial.com/resolucion-por-la-que-se-actualiza-la-directiva-del-consejo-de-localidad-urbana-de-bibara-distrito-de-anisok/>
+- Date: 2025-10-22 (Publication date on pdge-guineaecuatorial.com: '2025-10-22'.)
 - Text layer: html
 - Units: full text (no article headings found)
