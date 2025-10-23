@@ -1,6 +1,6 @@
-# RESOLUCIÓN por la que se actualiza la Directiva del Consejo de Localidad Urbana de Angonoweñ, Distrito de Añisok
+# RESOLUCIÓN por la que se actualiza la Directiva del Consejo de Localidad Urbana de DUMU, Distrito de NSORK.
 
-- Source: PDGE (copie) (copy: www.pdge-guineaecuatorial.com), <https://www.pdge-guineaecuatorial.com/resolucion-por-la-que-se-actualiza-la-directiva-del-consejo-de-localidad-urbana-de-angonowen-distrito-de-anisok/>
-- Date: 2025-10-22 (Publication date on pdge-guineaecuatorial.com: '2025-10-22'.)
+- Source: PDGE (copie) (copy: www.pdge-guineaecuatorial.com), <https://www.pdge-guineaecuatorial.com/resolucion-por-la-que-se-actualiza-la-directiva-del-consejo-de-localidad-urbana-de-dumu-distrito-de-nsork/>
+- Date: 2025-10-23 (Publication date on pdge-guineaecuatorial.com: '2025-10-23'.)
 - Text layer: html
 - Units: full text (no article headings found)
