@@ -1,6 +1,6 @@
-# Ley Fundamental de Guinea Ecuatorial de 1991
+# Constitución de Guinea Ecuatorial de 1968
 
-- Source: www.guineaecuatorialpress.com, <https://www.guineaecuatorialpress.com/pdf/Ley_Fundamental_Guinea_Ecuatorial.pdf>
-- Date: 2012-02-16 (Date stated in text: '16 de febrero de 2012')
+- Source: www.crteducazione.org (copie) (copy: www.crteducazione.org (secondary copy)), <https://www.crteducazione.org/wp-content/uploads/2026/04/GNQ_Constitucion_de_Guinea_Ecuatorial_de_1968_ES.pdf>
+- Date: 2026-04-22 (Date stated in text: '22 de abril de 2026')
 - Text layer: born-digital
-- Units: 134
+- Units: full text (no article headings found)
